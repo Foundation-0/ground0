@@ -13,7 +13,7 @@ When that happens to an anchored commit:
 - the priority claim - who published what, and when - loses its evidence;
 - and a verification receipt that names an exact SHA can no longer be replayed against the artifact it audited.
 
-A squash merge is the most common cause. It replaces a reviewed commit with a brand-new one, and the original becomes unreachable as soon as the pull-request branch is deleted. The four theorem packages in this ledger were audited at their pull-request head commits and then squash-merged to `main`; their preservation tags were re-pointed once, from the audited head to the merged `main` commit, whose package tree is byte-identical. The audited heads remain reachable at `refs/pull/<n>/head` and keep their original anchor comments, so both the audited artifact and its published form stay recoverable.
+A squash merge is the most common cause. It replaces a reviewed commit with a brand-new one, and the original becomes unreachable as soon as the pull-request branch is deleted. The five theorem packages in this ledger were audited at their pull-request head commits and then squash-merged to `main`; their preservation tags pin the merged `main` commits, whose package trees are byte-identical to the audited heads. The first four tags were re-pointed once from the audited head; the `pi-packing-covering-dichotomy` tag was created directly on its merged commit. The audited heads remain reachable at `refs/pull/<n>/head` (the first four keep their original anchor comments there; the fifth package's anchor comment sits on its merged commit), so both the audited artifact and its published form stay recoverable.
 
 ## Layer 1 - the immutable originating commit
 
