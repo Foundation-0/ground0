@@ -21,10 +21,11 @@ jobs:
         run: python3 -I -B scripts/verify_ground0.py
       - name: Isolated-mode parity
         run: |
-          python3 -I -B scripts/verify_ground0.py > a.txt
-          python3 -I -O -B scripts/verify_ground0.py > b.txt
-          python3 -I -B -W error scripts/verify_ground0.py > c.txt
-          cmp a.txt b.txt
-          cmp a.txt c.txt
+          d="$(mktemp -d)"
+          python3 -I -B scripts/verify_ground0.py > "$d/a.txt"
+          python3 -I -O -B scripts/verify_ground0.py > "$d/b.txt"
+          python3 -I -B -W error scripts/verify_ground0.py > "$d/c.txt"
+          cmp "$d/a.txt" "$d/b.txt"
+          cmp "$d/a.txt" "$d/c.txt"
       - name: Checksums
         run: sha256sum -c SHA256SUMS
