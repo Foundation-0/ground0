@@ -1,0 +1,30 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Deterministic ledger verifier
+        run: python3 -I -B scripts/verify_ground0.py
+      - name: Isolated-mode parity
+        run: |
+          python3 -I -B scripts/verify_ground0.py > a.txt
+          python3 -I -O -B scripts/verify_ground0.py > b.txt
+          python3 -I -B -W error scripts/verify_ground0.py > c.txt
+          cmp a.txt b.txt
+          cmp a.txt c.txt
+      - name: Checksums
+        run: sha256sum -c SHA256SUMS

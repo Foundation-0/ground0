@@ -1,0 +1,78 @@
+{
+  "entries": [
+    {
+      "author_date_utc": "2026-11-21T09:11:33Z",
+      "committer_date_utc": "2026-11-21T09:11:33Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/ramanujan/blob/f78857748d2c19bb0e1d23f1265d21dfa2484a61/README.md"
+      ],
+      "key_files": [
+        "README.md"
+      ],
+      "license": "MIT",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "exact-Q",
+      "origin_commit_sha": "f78857748d2c19bb0e1d23f1265d21dfa2484a61",
+      "origin_commit_url": "https://github.com/Foundation-0/ramanujan/commit/f78857748d2c19bb0e1d23f1265d21dfa2484a61",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/ramanujan",
+      "original_published_utc": "2026-11-21T09:11:33Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/ramanujan-exact-unifications",
+      "preservation_tag_url": "https://github.com/Foundation-0/ramanujan/releases/tag/preserve/ground0/ramanujan-exact-unifications",
+      "pull_request_url": null,
+      "slug": "ramanujan-exact-unifications",
+      "summary": "Bridges four verified strands of Ramanujan mathematics via Schur-complement fiber elimination, Krein inertia, PGL(2,Q[[q]]) cross-ratio invariance, Euler-Witt Hankel filtrations and exact integer orthogonality. Verified by a zero-dependency pure-stdlib suite separating classical prior art (N0) from verified unifications (N1).",
+      "theorem_count": null,
+      "title": "Ramanujan exact structural unifications under one algebraic lens",
+      "topic_folder": "10-historical-mathematics-and-heritage-bridges",
+      "verification_summary": "Bridges four verified strands of Ramanujan mathematics via Schur-complement fiber elimination, Krein inertia, PGL(2,Q[[q]]) cross-ratio invariance, Euler-Witt Hankel filtrations and exact integer orthogonality. Verified by a zero-dependency pure-stdlib suite separating classical prior art (N0) from verified unifications (N1)."
+    },
+    {
+      "author_date_utc": "2026-11-22T06:47:10Z",
+      "committer_date_utc": "2026-11-22T06:47:10Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/bayt-al-hikma/blob/0cd12f8b8ceb08180cb023209527a31954e9ee95/arabic-continuum/ARABIC_CONTINUUM_AUDIT_REPORT.md",
+        "https://github.com/Foundation-0/bayt-al-hikma/blob/0cd12f8b8ceb08180cb023209527a31954e9ee95/arabic-continuum/arabic_continuum_audit.py",
+        "https://github.com/Foundation-0/bayt-al-hikma/blob/0cd12f8b8ceb08180cb023209527a31954e9ee95/arabic-continuum/arabic_continuum_certificate.json",
+        "https://github.com/Foundation-0/bayt-al-hikma/blob/0cd12f8b8ceb08180cb023209527a31954e9ee95/arabic-continuum/arabic_continuum_oracle.py",
+        "https://github.com/Foundation-0/bayt-al-hikma/blob/0cd12f8b8ceb08180cb023209527a31954e9ee95/arabic-continuum/test_arabic_continuum_r5.py"
+      ],
+      "key_files": [
+        "arabic-continuum/ARABIC_CONTINUUM_AUDIT_REPORT.md",
+        "arabic-continuum/arabic_continuum_audit.py",
+        "arabic-continuum/arabic_continuum_certificate.json",
+        "arabic-continuum/arabic_continuum_oracle.py",
+        "arabic-continuum/test_arabic_continuum_r5.py"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "0cd12f8b8ceb08180cb023209527a31954e9ee95",
+      "origin_commit_url": "https://github.com/Foundation-0/bayt-al-hikma/commit/0cd12f8b8ceb08180cb023209527a31954e9ee95",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/bayt-al-hikma",
+      "original_published_utc": "2026-11-22T06:47:10Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/bayt-al-hikma-heritage-operators",
+      "preservation_tag_url": "https://github.com/Foundation-0/bayt-al-hikma/releases/tag/preserve/ground0/bayt-al-hikma-heritage-operators",
+      "pull_request_url": null,
+      "slug": "bayt-al-hikma-heritage-operators",
+      "summary": "Pins a primary-corpus atlas and K_10 operator mesh across ten classical scholars (17 theorems) and formalizes five crown engines (20 theorems): al-Tusi curl annihilation, al-Kashi L=1/625 cubic Banach contraction, al-Khayyam cubic discriminant, Ibn al-Haytham quartic rainbow caustic and grounded-Laplacian Schur complements. Verified by pure-Init Lean 4.36 theorems and pure-Q certifiers.",
+      "theorem_count": null,
+      "title": "Classical Arabic heritage exact-operator atlas and crown engines",
+      "topic_folder": "10-historical-mathematics-and-heritage-bridges",
+      "verification_summary": "Pins a primary-corpus atlas and K_10 operator mesh across ten classical scholars (17 theorems) and formalizes five crown engines (20 theorems): al-Tusi curl annihilation, al-Kashi L=1/625 cubic Banach contraction, al-Khayyam cubic discriminant, Ibn al-Haytham quartic rainbow caustic and grounded-Laplacian Schur complements. Verified by pure-Init Lean 4.36 theorems and pure-Q certifiers."
+    }
+  ],
+  "entry_count": 2,
+  "ledger_repo": "Foundation-0/ground0",
+  "schema": "ground0-topic-provenance/1",
+  "theorem_count_total": 0,
+  "topic_folder": "10-historical-mathematics-and-heritage-bridges",
+  "topic_title": "Historical Mathematics and Heritage Bridges"
+}

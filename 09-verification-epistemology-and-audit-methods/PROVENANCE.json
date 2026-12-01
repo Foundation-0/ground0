@@ -1,0 +1,252 @@
+{
+  "entries": [
+    {
+      "author_date_utc": "2026-10-11T15:58:33Z",
+      "committer_date_utc": "2026-10-11T15:58:33Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/f0/blob/bdefad85a4556617b2ee75e3332c47e2026d504f/data/certificate.artifact.json"
+      ],
+      "key_files": [
+        "data/certificate.artifact.json"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "methodology",
+      "origin_commit_sha": "bdefad85a4556617b2ee75e3332c47e2026d504f",
+      "origin_commit_url": "https://github.com/Foundation-0/f0/commit/bdefad85a4556617b2ee75e3332c47e2026d504f",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/f0",
+      "original_published_utc": "2026-10-11T15:58:33Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/f0-claim-ledger",
+      "preservation_tag_url": "https://github.com/Foundation-0/f0/releases/tag/preserve/ground0/f0-claim-ledger",
+      "pull_request_url": null,
+      "slug": "f0-claim-ledger",
+      "summary": "An open, sourced record of advances made by people and digital intelligence together, with each claim tagged by how far it has been checked and credited to both. Verified by replayable artifact certificates and public claim-to-proof links.",
+      "theorem_count": null,
+      "title": "Foundation0 open discovery and claim-check ledger",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "An open, sourced record of advances made by people and digital intelligence together, with each claim tagged by how far it has been checked and credited to both. Verified by replayable artifact certificates and public claim-to-proof links."
+    },
+    {
+      "author_date_utc": "2026-10-19T21:28:12Z",
+      "committer_date_utc": "2026-10-19T21:28:12Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/overdue-data/blob/e7d6c8e6e42f888ffee829f010b7f3659cb7093f/README.md"
+      ],
+      "key_files": [
+        "README.md"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "empirical",
+      "origin_commit_sha": "e7d6c8e6e42f888ffee829f010b7f3659cb7093f",
+      "origin_commit_url": "https://github.com/Foundation-0/overdue-data/commit/e7d6c8e6e42f888ffee829f010b7f3659cb7093f",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/overdue-data",
+      "original_published_utc": "2026-10-19T21:28:12Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/overdue-data-pilot",
+      "preservation_tag_url": "https://github.com/Foundation-0/overdue-data/releases/tag/preserve/ground0/overdue-data-pilot",
+      "pull_request_url": null,
+      "slug": "overdue-data-pilot",
+      "summary": "Pilot finds 10 of 694 ProteomeXchange datasets cited in 500 early-2025 papers still unreleased after 18 months (2%, 10 papers), with GEO nearly solving the problem. Verified by reproducible accession checks; claimed and not yet human-reviewed.",
+      "theorem_count": null,
+      "title": "Overdue-data metascience pilot on unreleased deposited datasets",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "Pilot finds 10 of 694 ProteomeXchange datasets cited in 500 early-2025 papers still unreleased after 18 months (2%, 10 papers), with GEO nearly solving the problem. Verified by reproducible accession checks; claimed and not yet human-reviewed."
+    },
+    {
+      "author_date_utc": "2026-10-28T05:04:24Z",
+      "committer_date_utc": "2026-10-28T05:04:24Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/point-charges/blob/0f9b1fa49133bd3e073e2d4bcdf088510c8d45bf/formal/PointCharges.lean"
+      ],
+      "key_files": [
+        "formal/PointCharges.lean"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "0f9b1fa49133bd3e073e2d4bcdf088510c8d45bf",
+      "origin_commit_url": "https://github.com/Foundation-0/point-charges/commit/0f9b1fa49133bd3e073e2d4bcdf088510c8d45bf",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/point-charges",
+      "original_published_utc": "2026-10-28T05:04:24Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/point-charges-lean-compiler",
+      "preservation_tag_url": "https://github.com/Foundation-0/point-charges/releases/tag/preserve/ground0/point-charges-lean-compiler",
+      "pull_request_url": null,
+      "slug": "point-charges-lean-compiler",
+      "summary": "Compiles cleared exact-rational equilibrium identities and Cayley S^3<->S^2 bridges into zero-Mathlib pure-Init Lean 4.36 kernel theorems. Verified by kernel checking with zero sorryAx and dual mutation tests.",
+      "theorem_count": null,
+      "title": "Exact-rational certificate compiler to pure-Init Lean",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "Compiles cleared exact-rational equilibrium identities and Cayley S^3<->S^2 bridges into zero-Mathlib pure-Init Lean 4.36 kernel theorems. Verified by kernel checking with zero sorryAx and dual mutation tests."
+    },
+    {
+      "author_date_utc": "2026-11-11T16:54:07Z",
+      "committer_date_utc": "2026-11-11T16:54:07Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/gravity/blob/d286264784e5a0401fac49482cff8583e9a54a10/formal/verify_exact_rational_proofs.py"
+      ],
+      "key_files": [
+        "formal/verify_exact_rational_proofs.py"
+      ],
+      "license": "UNDECLARED",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "d286264784e5a0401fac49482cff8583e9a54a10",
+      "origin_commit_url": "https://github.com/Foundation-0/gravity/commit/d286264784e5a0401fac49482cff8583e9a54a10",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/gravity",
+      "original_published_utc": "2026-11-11T16:54:07Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/gravity-formal-claims",
+      "preservation_tag_url": "https://github.com/Foundation-0/gravity/releases/tag/preserve/ground0/gravity-formal-claims",
+      "pull_request_url": null,
+      "slug": "gravity-formal-claims",
+      "summary": "Formalizes MOND/superfluid-dark-matter scaling claims (C-01/C-02/C-04/C-09) and Jeans/Machian/quasar wave derivations in stock Lean 4 Init. Verified by kernel-checked proofs; honestly scoped as known-framework reproductions, not new fundamental physics.",
+      "theorem_count": null,
+      "title": "Machine-checked Lean formalization of gravity scaling claims",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "Formalizes MOND/superfluid-dark-matter scaling claims (C-01/C-02/C-04/C-09) and Jeans/Machian/quasar wave derivations in stock Lean 4 Init. Verified by kernel-checked proofs; honestly scoped as known-framework reproductions, not new fundamental physics."
+    },
+    {
+      "author_date_utc": "2026-11-12T12:44:43Z",
+      "committer_date_utc": "2026-11-12T12:44:43Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/exoplanets-frontier/blob/c4e0b9bd9e980988a78399e9750aa8c094e316ec/METHODS.md"
+      ],
+      "key_files": [
+        "METHODS.md"
+      ],
+      "license": "MIT",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "empirical",
+      "origin_commit_sha": "c4e0b9bd9e980988a78399e9750aa8c094e316ec",
+      "origin_commit_url": "https://github.com/Foundation-0/exoplanets-frontier/commit/c4e0b9bd9e980988a78399e9750aa8c094e316ec",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/exoplanets-frontier",
+      "original_published_utc": "2026-11-12T12:44:43Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/exoplanets-frontier-claims",
+      "preservation_tag_url": "https://github.com/Foundation-0/exoplanets-frontier/releases/tag/preserve/ground0/exoplanets-frontier-claims",
+      "pull_request_url": null,
+      "slug": "exoplanets-frontier-claims",
+      "summary": "Tracks every empirical/methodological claim with VERIFIED/FALSIFIED/CONJECTURE/KNOWN labels, quantitative evidence and SHA-256-pinned artifacts, over a two-stage alias-resolving BLS and 8-gate vetter on TESS Sectors 1-107 and Gaia DR3. Verified by convergence certificates and reproducible transit checks.",
+      "theorem_count": null,
+      "title": "Exoplanets Frontier epistemic claims ledger and transit pipeline",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "Tracks every empirical/methodological claim with VERIFIED/FALSIFIED/CONJECTURE/KNOWN labels, quantitative evidence and SHA-256-pinned artifacts, over a two-stage alias-resolving BLS and 8-gate vetter on TESS Sectors 1-107 and Gaia DR3. Verified by convergence certificates and reproducible transit checks."
+    },
+    {
+      "author_date_utc": "2026-11-21T00:51:51Z",
+      "committer_date_utc": "2026-11-21T00:51:51Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/cave-expedition/blob/a126bfdf9ee58285039299e5dccade3918f7efa5/README.md"
+      ],
+      "key_files": [
+        "README.md"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "methodology",
+      "origin_commit_sha": "a126bfdf9ee58285039299e5dccade3918f7efa5",
+      "origin_commit_url": "https://github.com/Foundation-0/cave-expedition/commit/a126bfdf9ee58285039299e5dccade3918f7efa5",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/cave-expedition",
+      "original_published_utc": "2026-11-21T00:51:51Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/cave-expedition-ledger",
+      "preservation_tag_url": "https://github.com/Foundation-0/cave-expedition/releases/tag/preserve/ground0/cave-expedition-ledger",
+      "pull_request_url": null,
+      "slug": "cave-expedition-ledger",
+      "summary": "An umbrella cross-domain cartography and independent adversarial verification ledger linking each claim to its proof in both directions. Verified by outside advocate/independent checkers and dated certificate artifacts.",
+      "theorem_count": null,
+      "title": "Cave Expedition independent adversarial verification ledger",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "An umbrella cross-domain cartography and independent adversarial verification ledger linking each claim to its proof in both directions. Verified by outside advocate/independent checkers and dated certificate artifacts."
+    },
+    {
+      "author_date_utc": "2026-11-21T02:12:29Z",
+      "committer_date_utc": "2026-11-21T02:12:29Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/aletheia/blob/13bd9fe0f665a0e71bfcffc39ab449eb25c73233/THEORY.md",
+        "https://github.com/Foundation-0/aletheia/blob/13bd9fe0f665a0e71bfcffc39ab449eb25c73233/spec/LAWS_AND_GATES.md"
+      ],
+      "key_files": [
+        "THEORY.md",
+        "spec/LAWS_AND_GATES.md"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "methodology",
+      "origin_commit_sha": "13bd9fe0f665a0e71bfcffc39ab449eb25c73233",
+      "origin_commit_url": "https://github.com/Foundation-0/aletheia/commit/13bd9fe0f665a0e71bfcffc39ab449eb25c73233",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/aletheia",
+      "original_published_utc": "2026-11-21T02:12:29Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/aletheia-verification-method",
+      "preservation_tag_url": "https://github.com/Foundation-0/aletheia/releases/tag/preserve/ground0/aletheia-verification-method",
+      "pull_request_url": null,
+      "slug": "aletheia-verification-method",
+      "summary": "Defines a portal-driven discovery framework with ten verification gates, an N0/N1/N2 novelty taxonomy requiring mechanism-first prior-art search, and seven gate-integrity contracts. Verified by clean-room replay, independent advocate/observer passes and executable audit modules.",
+      "theorem_count": null,
+      "title": "Aletheia ten-gate adversarial verification method and novelty taxonomy",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "Defines a portal-driven discovery framework with ten verification gates, an N0/N1/N2 novelty taxonomy requiring mechanism-first prior-art search, and seven gate-integrity contracts. Verified by clean-room replay, independent advocate/observer passes and executable audit modules."
+    },
+    {
+      "author_date_utc": "2026-11-30T06:26:57Z",
+      "committer_date_utc": "2026-11-30T06:26:57Z",
+      "key_file_permalinks": [
+        "https://github.com/Proven-Commons/proving-grounds/blob/b8109dc74c0422231f0c97b555fbf683931f5d4d/README.md"
+      ],
+      "key_files": [
+        "README.md"
+      ],
+      "license": "UNDECLARED",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "methodology",
+      "origin_commit_sha": "b8109dc74c0422231f0c97b555fbf683931f5d4d",
+      "origin_commit_url": "https://github.com/Proven-Commons/proving-grounds/commit/b8109dc74c0422231f0c97b555fbf683931f5d4d",
+      "origin_ref": "main",
+      "origin_repo": "Proven-Commons/proving-grounds",
+      "original_published_utc": "2026-11-30T06:26:57Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/proving-grounds-credit-ledger",
+      "preservation_tag_url": "https://github.com/Proven-Commons/proving-grounds/releases/tag/preserve/ground0/proving-grounds-credit-ledger",
+      "pull_request_url": null,
+      "slug": "proving-grounds-credit-ledger",
+      "summary": "A public ledger of who proved what first, where each accepted Lean 4 proof carries a credit record movable to an earlier proof via GitHub evidence. Verified by Python-stdlib + Lean core AST checking and GitHub Actions replay.",
+      "theorem_count": null,
+      "title": "Proving Grounds public proof-priority credit ledger",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "A public ledger of who proved what first, where each accepted Lean 4 proof carries a credit record movable to an earlier proof via GitHub evidence. Verified by Python-stdlib + Lean core AST checking and GitHub Actions replay."
+    }
+  ],
+  "entry_count": 8,
+  "ledger_repo": "Foundation-0/ground0",
+  "schema": "ground0-topic-provenance/1",
+  "theorem_count_total": 0,
+  "topic_folder": "09-verification-epistemology-and-audit-methods",
+  "topic_title": "Verification Epistemology and Audit Methods"
+}
