@@ -1,10 +1,12 @@
 # Pi-Base Polytopes and Lattices
 
-> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 6 verified public entries.
+> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 7 verified public entries.
 
 Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
+
+**Pure-Init Lean 4.36.0 theorems in this topic: 203.**
 
 ## Contents
 
@@ -16,6 +18,7 @@ Every result below is published in its own originating public repository. Ground
 | 4 | [All 880 complex realizations of the L880 framework made real](#rigid-realizations-l880-all-real) | `2026-11-11T14:24:27Z` | `N2` | `exact-Q` |
 | 5 | [Occupied fraction versus unbounded access in sphere-octahedral frameworks](#vitruvian3d-access-geometry) | `2026-11-12T23:11:09Z` | `N1` | `exact-Q` |
 | 6 | [Continuum CFRP truss homogenization and specific-rigidity limits](#fibral-rigidity-cfrp) | `2026-11-15T03:53:23Z` | `N1` | `exact-Q` |
+| 7 | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](#pi-packing-covering-dichotomy) | `2026-12-01T10:02:47Z` | `N1` | `Lean4` |
 
 ---
 
@@ -190,6 +193,45 @@ Every result below is published in its own originating public repository. Ground
 **Key files at the originating commit.**
 
 - [`PROOF.md`](https://github.com/aska-physical/fibral-rigidity/blob/4a6f5bfe9a53888ee94147917f52b337ef0bc40b/PROOF.md)
+
+---
+
+## Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)
+
+- **Slug:** `pi-packing-covering-dichotomy`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-01T10:02:47Z`
+- **Author date (UTC):** `2026-12-01T10:02:47Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-01T10:02:47Z`
+- **Originating commit:** [`d02c95b9885e0f3af26aae043f353433c181da2f`](https://github.com/Foundation-0/continuum/commit/d02c95b9885e0f3af26aae043f353433c181da2f)
+- **Preservation tag:** [`preserve/ground0/pi-packing-covering-dichotomy`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pi-packing-covering-dichotomy)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** published on `main`
+- **Originating license (SPDX):** `MIT`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 203
+
+**Discovery.** Pure-Init formalization of the packing-versus-covering pi-rationality dichotomy: complete degree-1 and degree-2 Niven-Chebyshev rational-iff theorems with Z[phi] and Z[phi,sqrt(2)] norm obstructions and ordered Z[sqrt(2)] Galois-escape proofs; algebraic dichotomies for regular N-gons, all-d regular families alpha_d/beta_d/gamma_d, Platonic solids and H_4 shells (V_120, V_600, V_720); the simply-laced root-shell covering dichotomy from the alcove formula t_cov^2 = min_k 2 m_k^2/(A^-1)_kk isolating exactly {A_2, A_3, D_4, A_7, D_8, E_8} as Class I; and a Leech degree-9 spherical-design certificate (E_{S^23}[f] = 5/4368 > 0) with a conditional Euclidean-vs-spherical decoupling theorem for Lambda_24(4), unified by an atlas theorem with a non-vacuity witness.
+
+**Verification.** Lean 4.36.0 pure Init (lake-manifest.json packages: []); lake build with 0 errors and 0 warnings. VerifyAxioms.lean runs a live #print axioms audit across all 203 exported public theorems: every theorem depends on at most [propext, Quot.sound], with 0 sorryAx and 0 Classical.choice. A zero-float exact-arithmetic Python verifier (verify_pi_dichotomy.py) independently recomputes the geometric certificates, and a dedicated boundary/negative-control suite (test_pi_dichotomy_r5.py) replays under python3 -I -B, -I -O -B and -I -B -W error. Squash-merged to main as d02c95b9885e0f3af26aae043f353433c181da2f at 2026-12-01T10:02:47Z after an approving review; all CI checks green on the audited pull-request head, whose package tree is byte-identical to the merged commit.
+
+**Law-4 novelty and scope.** Tier N1 as assigned by the public provenance catalog under Law 4 (honest novelty and mechanism-first prior art). Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them. Honest boundary: pure Init formalizes the exact algebraic Niven-Chebyshev, norm and Galois-conjugate obstruction theory, the all-n A_n/D_n alcove-formula classifications, the E_6/E_7/E_8 Cartan-inverse minima and the Leech degree-9 certificate; the geometric derivations (convex-hull facet enumeration, root/hole enumeration, Leech shell histograms) are replayed independently in exact arithmetic by the Python verifier, and the classical bridges (Niven's criterion, the Coxeter fundamental-domain theorem, Fazekas-Levenshtein linear programming) are credited prior art.
+
+**Key files at the originating commit.**
+
+- [`packages/pi-packing-covering-dichotomy/LICENSE`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/LICENSE)
+- [`packages/pi-packing-covering-dichotomy/PiDichotomy.lean`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/PiDichotomy.lean)
+- [`packages/pi-packing-covering-dichotomy/PiDichotomy/ChebyshevObstruction.lean`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/PiDichotomy/ChebyshevObstruction.lean)
+- [`packages/pi-packing-covering-dichotomy/PiDichotomy/LeechDecoupling.lean`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/PiDichotomy/LeechDecoupling.lean)
+- [`packages/pi-packing-covering-dichotomy/PiDichotomy/Polytopes.lean`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/PiDichotomy/Polytopes.lean)
+- [`packages/pi-packing-covering-dichotomy/PiDichotomy/RootSystems.lean`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/PiDichotomy/RootSystems.lean)
+- [`packages/pi-packing-covering-dichotomy/PiDichotomy/UniversalTheorem.lean`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/PiDichotomy/UniversalTheorem.lean)
+- [`packages/pi-packing-covering-dichotomy/README.md`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/README.md)
+- [`packages/pi-packing-covering-dichotomy/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/VerifyAxioms.lean)
+- [`packages/pi-packing-covering-dichotomy/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/lake-manifest.json)
+- [`packages/pi-packing-covering-dichotomy/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/lakefile.toml)
+- [`packages/pi-packing-covering-dichotomy/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/lean-toolchain)
+- [`packages/pi-packing-covering-dichotomy/test_pi_dichotomy_r5.py`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/test_pi_dichotomy_r5.py)
+- [`packages/pi-packing-covering-dichotomy/verify_pi_dichotomy.py`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/verify_pi_dichotomy.py)
 
 ---
 

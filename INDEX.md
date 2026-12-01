@@ -1,10 +1,10 @@
 # Ground Zero - Master Index
 
-77 verified public entries - 1,000 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
+78 verified public entries - 1,203 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
 
 All timestamps are the originating commit's author date in ISO-8601 UTC, which is the first-publication timestamp recorded for the result. Committer dates are preserved separately in the provenance metadata. Every commit link below is a full 40-character SHA.
 
-Every entry is anchored at a commit on its originating repository's `main` branch. The four theorem packages were squash-merged to `main` and are pinned at their merged commits.
+Every entry is anchored at a commit on its originating repository's `main` branch. The five theorem packages were squash-merged to `main` and are pinned at their merged commits.
 
 ## Chronological index
 
@@ -87,12 +87,13 @@ Every entry is anchored at a commit on its originating repository's `main` branc
 | `2026-12-01T09:10:36Z` | [Exact Boltzmann 2-block Markov lumpability, polymatroid fibring and formal axiom-firewall certificates (212 pure-Init Lean 4.36.0 theorems)](05-strassen-tensors-open-systems-and-lumpability/README.md#boltzmann-lumpability-metashield) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/formal-claims-audit`](https://github.com/Foundation-0/formal-claims-audit) | [`6b1347dd72201e31c724f8684cba6c341bae793b`](https://github.com/Foundation-0/formal-claims-audit/commit/6b1347dd72201e31c724f8684cba6c341bae793b) | [`preserve/ground0/boltzmann-lumpability-metashield`](https://github.com/Foundation-0/formal-claims-audit/releases/tag/preserve/ground0/boltzmann-lumpability-metashield) | `N1` | `Lean4` | main |
 | `2026-12-01T09:11:17Z` | [Exact algebraic Kahler-Schur-Plucker and PT-symmetric Krein-space invariants (266 pure-Init Lean 4.36.0 theorems)](04-kahler-geometry-bregman-and-pt-krein/README.md#kahler-schur-ptkrein) | [`04`](04-kahler-geometry-bregman-and-pt-krein/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`43f4e0a8e83d2ccb0096b3efd0e8438bacec78dd`](https://github.com/Foundation-0/continuum/commit/43f4e0a8e83d2ccb0096b3efd0e8438bacec78dd) | [`preserve/ground0/kahler-schur-ptkrein`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/kahler-schur-ptkrein) | `N1` | `Lean4` | main |
 | `2026-12-01T09:43:29Z` | [Strassen asymptotic spectrum certificates and discrete spectral-invariant open-system bath obstructions (292 pure-Init Lean 4.36.0 declarations)](05-strassen-tensors-open-systems-and-lumpability/README.md#strassen-spectrum-dsi) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`df559baf3167ea8a11d01676673445474a88f3d9`](https://github.com/Foundation-0/math0/commit/df559baf3167ea8a11d01676673445474a88f3d9) | [`preserve/ground0/strassen-spectrum-dsi`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/strassen-spectrum-dsi) | `N1` | `Lean4` | main |
+| `2026-12-01T10:02:47Z` | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](01-pi-base-polytopes-and-lattices/README.md#pi-packing-covering-dichotomy) | [`01`](01-pi-base-polytopes-and-lattices/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`d02c95b9885e0f3af26aae043f353433c181da2f`](https://github.com/Foundation-0/continuum/commit/d02c95b9885e0f3af26aae043f353433c181da2f) | [`preserve/ground0/pi-packing-covering-dichotomy`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pi-packing-covering-dichotomy) | `N1` | `Lean4` | main |
 
 ## Topical index
 
 ### 01 - Pi-Base Polytopes and Lattices
 
-Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md) - 6 entries.
+Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md) - 7 entries - 203 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -102,6 +103,7 @@ Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattic
 | `2026-11-11T14:24:27Z` | [All 880 complex realizations of the L880 framework made real](01-pi-base-polytopes-and-lattices/README.md#rigid-realizations-l880-all-real) | [`Foundation-0/rigid-realizations`](https://github.com/Foundation-0/rigid-realizations) | [`4940596e3b3e11ac2a7dce0eb3a3d85f9f3958c3`](https://github.com/Foundation-0/rigid-realizations/commit/4940596e3b3e11ac2a7dce0eb3a3d85f9f3958c3) | [`preserve/ground0/rigid-realizations-l880-all-real`](https://github.com/Foundation-0/rigid-realizations/releases/tag/preserve/ground0/rigid-realizations-l880-all-real) | `N2` | `exact-Q` |
 | `2026-11-12T23:11:09Z` | [Occupied fraction versus unbounded access in sphere-octahedral frameworks](01-pi-base-polytopes-and-lattices/README.md#vitruvian3d-access-geometry) | [`Foundation-0/vitruvian3d`](https://github.com/Foundation-0/vitruvian3d) | [`0c6f0e7fc0d696cd10bd5d0648a53cbd1c2f3076`](https://github.com/Foundation-0/vitruvian3d/commit/0c6f0e7fc0d696cd10bd5d0648a53cbd1c2f3076) | [`preserve/ground0/vitruvian3d-access-geometry`](https://github.com/Foundation-0/vitruvian3d/releases/tag/preserve/ground0/vitruvian3d-access-geometry) | `N1` | `exact-Q` |
 | `2026-11-15T03:53:23Z` | [Continuum CFRP truss homogenization and specific-rigidity limits](01-pi-base-polytopes-and-lattices/README.md#fibral-rigidity-cfrp) | [`aska-physical/fibral-rigidity`](https://github.com/aska-physical/fibral-rigidity) | [`4a6f5bfe9a53888ee94147917f52b337ef0bc40b`](https://github.com/aska-physical/fibral-rigidity/commit/4a6f5bfe9a53888ee94147917f52b337ef0bc40b) | [`preserve/ground0/fibral-rigidity-cfrp`](https://github.com/aska-physical/fibral-rigidity/releases/tag/preserve/ground0/fibral-rigidity-cfrp) | `N1` | `exact-Q` |
+| `2026-12-01T10:02:47Z` | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](01-pi-base-polytopes-and-lattices/README.md#pi-packing-covering-dichotomy) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`d02c95b9885e0f3af26aae043f353433c181da2f`](https://github.com/Foundation-0/continuum/commit/d02c95b9885e0f3af26aae043f353433c181da2f) | [`preserve/ground0/pi-packing-covering-dichotomy`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pi-packing-covering-dichotomy) | `N1` | `Lean4` |
 
 ### 02 - Continuum Foundations and Constructive Limits
 
@@ -253,7 +255,7 @@ All 52 repositories below were confirmed public (`isPrivate == false`) before be
 | [`Foundation-0/aletheia`](https://github.com/Foundation-0/aletheia) | 1 | 1 |
 | [`Foundation-0/bayt-al-hikma`](https://github.com/Foundation-0/bayt-al-hikma) | 1 | 1 |
 | [`Foundation-0/cave-expedition`](https://github.com/Foundation-0/cave-expedition) | 4 | 4 |
-| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 10 | 10 |
+| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 11 | 11 |
 | [`Foundation-0/exoplanets-frontier`](https://github.com/Foundation-0/exoplanets-frontier) | 1 | 1 |
 | [`Foundation-0/f0`](https://github.com/Foundation-0/f0) | 1 | 1 |
 | [`Foundation-0/finite-state-proofs`](https://github.com/Foundation-0/finite-state-proofs) | 1 | 1 |
