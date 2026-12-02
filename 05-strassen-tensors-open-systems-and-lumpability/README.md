@@ -1,12 +1,12 @@
 # Strassen Tensors, Open Systems and Lumpability
 
-> Topic `05-strassen-tensors-open-systems-and-lumpability` of [Ground Zero](https://github.com/Foundation-0/ground0). 8 verified public entries.
+> Topic `05-strassen-tensors-open-systems-and-lumpability` of [Ground Zero](https://github.com/Foundation-0/ground0). 9 verified public entries.
 
 Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 1,516.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 1,916.**
 
 ## Contents
 
@@ -20,6 +20,7 @@ Every result below is published in its own originating public repository. Ground
 | 6 | [Pure-Init neural DAG cumulant sign laws, bilinear gated curl and gauge obstructions (191 pure-Init Lean 4.36.0 declarations)](#transverse-dag-smooth-theory) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
 | 7 | [Pure-Init bilinear GL(d) gauge obstructions, Vandermonde/periodic Hankel rank lower bounds, and Kronecker Fourier-Walsh PMI spectra (315 pure-Init Lean 4.36.0 declarations)](#gl-gauge-theory) (pending merge) | `2026-12-02T21:41:44Z` | `N1` | `Lean4` |
 | 8 | [Pure-Init Kato tangent algebra, Abelian-Higgs Bogomolny bounds, constructive LogModel Pinsker, and continuous/discrete TUR (506 pure-Init Lean 4.36.0 declarations)](#pure-init-physics-pack) (pending merge) | `2026-12-02T22:08:36Z` | `N1` | `Lean4` |
+| 9 | [Pure-Init non-ergodic belief-simplex regrouping, affine-bias SAE collapse, prefix-KV attention bypass, and periodic harmonic quantization warp (400 pure-Init Lean 4.36.0 declarations)](#polymer-lean) (pending merge) | `2026-12-02T23:27:14Z` | `N1` | `Lean4` |
 
 ---
 
@@ -310,6 +311,45 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/pure-init-physics-pack/STAGE1_REPORT.md`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/STAGE1_REPORT.md)
 - [`packages/pure-init-physics-pack/STAGE1_VERDICT.json`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/STAGE1_VERDICT.json)
 - [`packages/pure-init-physics-pack/verify_physics_theorems.py`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/verify_physics_theorems.py)
+
+---
+## Pure-Init non-ergodic belief-simplex regrouping, affine-bias SAE collapse, prefix-KV attention bypass, and periodic harmonic quantization warp (400 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `polymer-lean`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T23:27:14Z`
+- **Author date (UTC):** `2026-12-02T23:27:14Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T23:27:14Z`
+- **Originating commit:** [`963f68850683ffd0dfed56f55f84a14731adff23`](https://github.com/Foundation-0/continuum/commit/963f68850683ffd0dfed56f55f84a14731adff23)
+- **Preservation tag:** [`preserve/ground0/polymer-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/polymer-lean)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#38`](https://github.com/Foundation-0/continuum/pull/38), ref `pull/38/head`)
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 400
+
+**Discovery.** Self-contained pure-Init Lean 4.36.0 interpretability and quantization geometry library across five modules (FieldQ 228, NonergodicBeliefSimplex 45, AffineBiasCollapse 24, PrefixAttentionBypass 29, PeriodicHarmonicQuantizationWarp 74; 400 public declarations including 266 theorems): constructs OrderedCharZeroField, zero-choice QRat := Quot QFrac.eqv, qLeBool, exact qRelu/qAbs/qFloorInt/qUniformFloorQuant, finite sums, Lagrange/Cauchy-Schwarz, and quadratic extension ExtSqrt2 F; proves simplex preservation, non-ergodic block-diagonal zero cross-leakage and face/belief invariance, r = w - c reparametrization, Law of Total Variance and exact regrouping variance redistribution (asymmetric shift -275/168), and parallel-branch kappa_2 >= 0; proves ReLU/TopK dead-support collapse to b_dec, dead-zone MSE irreducible target variance floor, bimodal chart splitting obstruction versus unbiased linear projection preservation, and threshold-independent 2nd-order finite-difference jumps; proves autoregressive multi-token prefix-KV bypass invariance, last-token conflict exact identity and strict lower bound, redundant multi-anchor partial mask obstruction (rd_last and rd_older both nonzero), selective prefix-subset KV patching decomposition and zero-conflict iff characterization, rd_all arbitrary-prefix weight zeroing versus readout-aligned orthogonal-donor full-prefix (FP) cancellation, and exact 2x2 causal stitching diagnostic identity; and proves exact P=2/4 (F) and P=8 (F[sqrt(2)]) periodic DFT Parseval identities, Block-H4 and Sylvester H_16 exact orthogonal invariance, two-sided Cauchy-Schwarz quantization DFT distortion bounds, aligned dyadic exactness versus non-aligned P=8 -> P=4/2 cross-harmonic leakage (E_4=4, E_2=4), and exact (M/sigma)^2 outlier group variance amplification (100x vs. 1x protected control), paired with an exact-Fraction Python verifier, 18 live kernel-pinned milestone signatures, 4 R5 scientific controls, and 28 adversarial tamper controls.
+
+**Verification.** Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean runs a live 1-to-1 #print axioms sweep across all 400 public declarations (278 axiom-free, 36 [propext], 2 [Quot.sound], 84 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit (640/640 constants, 0 unaudited, 0 forbidden) and 18/18 live kernel-pinned milestone type signatures. verify_polymer_lean.py --standalone --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (4/4 exact-Q scientific oracles, 4/4 R5 scientific controls, 28/28 negative/tamper controls, 0 floats, 0 bare asserts). Pinned at open pull-request head Foundation-0/continuum#38 (963f68850683ffd0dfed56f55f84a14731adff23); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Belief-state simplex geometry and non-ergodic composition in transformers (Shai et al. 2024; Piotrowski, Riechers, Filan & Shai 2025; Ray, Riechers & Shai 2026), non-linear curved feature manifolds and TopK sparse autoencoders (Engels et al. 2025; Gao et al. 2024), causal activation patching (Meng et al. 2022; Zhang & Nanda 2024; Heimersheim & Nanda 2024), outlier-aware and Hadamard-rotated LLM quantization (Dettmers et al. 2022; Lin et al. 2024; Tseng et al. 2024; Ashkboos et al. 2024; Liu et al. 2024), and classical Law of Total Variance, discrete Fourier Parseval, and Sylvester-Hadamard algebra are credited prior art. Honest boundaries: all formal proofs are exact finite-dimensional algebraic and rational theorems over OrderedCharZeroField, constructive QRat, and ExtSqrt2 F in pure-Init Lean 4.36.0 (no continuous-state measure theory, SGD training convergence, end-to-end softmax nonlinearity, or empirical LLM benchmark claim is made inside this formal package); FieldQ.lean is self-contained under namespace PolymerLean with zero full-name collisions across all twelve sibling continuum packages. No N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/polymer-lean/LICENSE`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/LICENSE)
+- [`packages/polymer-lean/README.md`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/README.md)
+- [`packages/polymer-lean/STAGE1_REPORT.md`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/STAGE1_REPORT.md)
+- [`packages/polymer-lean/STAGE1_VERDICT.json`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/STAGE1_VERDICT.json)
+- [`packages/polymer-lean/lean/PolymerLean.lean`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/PolymerLean.lean)
+- [`packages/polymer-lean/lean/PolymerLean/AffineBiasCollapse.lean`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/PolymerLean/AffineBiasCollapse.lean)
+- [`packages/polymer-lean/lean/PolymerLean/FieldQ.lean`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/PolymerLean/FieldQ.lean)
+- [`packages/polymer-lean/lean/PolymerLean/NonergodicBeliefSimplex.lean`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/PolymerLean/NonergodicBeliefSimplex.lean)
+- [`packages/polymer-lean/lean/PolymerLean/PeriodicHarmonicQuantizationWarp.lean`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/PolymerLean/PeriodicHarmonicQuantizationWarp.lean)
+- [`packages/polymer-lean/lean/PolymerLean/PrefixAttentionBypass.lean`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/PolymerLean/PrefixAttentionBypass.lean)
+- [`packages/polymer-lean/lean/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/VerifyAxioms.lean)
+- [`packages/polymer-lean/lean/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/lake-manifest.json)
+- [`packages/polymer-lean/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/lakefile.toml)
+- [`packages/polymer-lean/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/lean/lean-toolchain)
+- [`packages/polymer-lean/verify_polymer_lean.py`](https://github.com/Foundation-0/continuum/blob/963f68850683ffd0dfed56f55f84a14731adff23/packages/polymer-lean/verify_polymer_lean.py)
 
 ---
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
