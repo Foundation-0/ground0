@@ -217,6 +217,78 @@
       "verification_summary": "An MCP server and C++20 verification/search/prover toolkit implementing the Proven-Commons verified bar across arbitrary discrete state systems, certifying all 66 original PuzzleScript rooms. Verified by dated certificate evidence and trilogy corpus-parity replay."
     },
     {
+      "author_date_utc": "2026-11-15T09:54:19Z",
+      "committer_date_utc": "2026-11-15T09:54:19Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/PROOF.md",
+        "https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/certificate.json",
+        "https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/improved_cells.csv",
+        "https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/summary.json",
+        "https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/verify.py"
+      ],
+      "key_files": [
+        "results/gf789-delsarte-table-scan/PROOF.md",
+        "results/gf789-delsarte-table-scan/certificate.json",
+        "results/gf789-delsarte-table-scan/improved_cells.csv",
+        "results/gf789-delsarte-table-scan/summary.json",
+        "results/gf789-delsarte-table-scan/verify.py"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "pull-request-head-pending-merge",
+      "novelty_scope": "Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "exact-Q",
+      "origin_commit_sha": "7310a39ef5b010e0834999dd68049fe4e2099214",
+      "origin_commit_url": "https://github.com/Foundation-0/gfq-codes/commit/7310a39ef5b010e0834999dd68049fe4e2099214",
+      "origin_ref": "pull/19/head",
+      "origin_repo": "Foundation-0/gfq-codes",
+      "original_published_utc": "2026-11-15T09:54:19Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/gfq-delsarte-table-scan",
+      "preservation_tag_url": "https://github.com/Foundation-0/gfq-codes/releases/tag/preserve/ground0/gfq-delsarte-table-scan",
+      "pull_request_url": "https://github.com/Foundation-0/gfq-codes/pull/19",
+      "slug": "gfq-delsarte-table-scan",
+      "summary": "A scan in an open pull request runs the classical Delsarte linear-programming bound over the open entries of the GF(7), GF(8) and GF(9) tables of linear codes. It reports 94, 1,408 and 916 improved upper bounds, backed by 1,519 exact certificates, with three GF(9) entries settled. No code is constructed.",
+      "theorem_count": null,
+      "title": "Delsarte upper bounds across the open GF(7), GF(8) and GF(9) code-table entries",
+      "topic_folder": "06-combinatorics-quotient-lp-and-formal-mathematics",
+      "verification_summary": "The pull request states that every certificate is accepted by five exact checkers and that the entry lists pass a bookkeeping check. It labels the scan a claimed research result with human review pending. Nothing has been sent to the table's maintainer, and it is not merged."
+    },
+    {
+      "author_date_utc": "2026-11-15T10:07:02Z",
+      "committer_date_utc": "2026-11-15T10:07:02Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/finite-state-proofs/blob/dd810d4078e9b3969a9ed9c2abf272bbbbf69015/FIRST-PASS-211.md",
+        "https://github.com/Foundation-0/finite-state-proofs/blob/dd810d4078e9b3969a9ed9c2abf272bbbbf69015/README.md",
+        "https://github.com/Foundation-0/finite-state-proofs/blob/dd810d4078e9b3969a9ed9c2abf272bbbbf69015/SQUARE-LAW.md"
+      ],
+      "key_files": [
+        "FIRST-PASS-211.md",
+        "README.md",
+        "SQUARE-LAW.md"
+      ],
+      "license": "UNDECLARED",
+      "merge_status": "pull-request-head-pending-merge",
+      "novelty_scope": "Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "exact-Q",
+      "origin_commit_sha": "dd810d4078e9b3969a9ed9c2abf272bbbbf69015",
+      "origin_commit_url": "https://github.com/Foundation-0/finite-state-proofs/commit/dd810d4078e9b3969a9ed9c2abf272bbbbf69015",
+      "origin_ref": "pull/5/head",
+      "origin_repo": "Foundation-0/finite-state-proofs",
+      "original_published_utc": "2026-11-15T10:07:02Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/finite-state-oeis-recurrence-sweep",
+      "preservation_tag_url": "https://github.com/Foundation-0/finite-state-proofs/releases/tag/preserve/ground0/finite-state-oeis-recurrence-sweep",
+      "pull_request_url": "https://github.com/Foundation-0/finite-state-proofs/pull/5",
+      "slug": "finite-state-oeis-recurrence-sweep",
+      "summary": "A pull request runs the repository's finite-certificate method over OEIS sequences A268622 to A270054: 211 certificates, of which 200 are new and 11 redo the main branch's own recurrences as controls, plus a square-law theorem with a written proof that brings the total to 238 computer-assisted proofs. These are proofs of existing empirical formulas, not new sequences.",
+      "theorem_count": null,
+      "title": "Finite certificates for 211 more OEIS array recurrences, and a square-law theorem",
+      "topic_folder": "06-combinatorics-quotient-lp-and-formal-mathematics",
+      "verification_summary": "Exact integer certificates checked by the repository's verifiers. The pull request also reports that the zero-vector test on the main branch is sufficient and not necessary. It states that independent human review is pending, and it is not merged."
+    },
+    {
       "author_date_utc": "2026-11-19T21:25:34Z",
       "committer_date_utc": "2026-11-19T21:39:11Z",
       "key_file_permalinks": [
@@ -501,7 +573,7 @@
       "verification_summary": "Builds a Lean atlas of open problems with a typed taxonomy, atlas graph and axiom-verification module. Verified by kernel-checked proofs and a standalone atlas verifier."
     }
   ],
-  "entry_count": 14,
+  "entry_count": 16,
   "ledger_repo": "Foundation-0/ground0",
   "schema": "ground0-topic-provenance/1",
   "theorem_count_total": 0,

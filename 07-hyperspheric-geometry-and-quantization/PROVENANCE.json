@@ -37,6 +37,80 @@
       "verification_summary": "Certifies 44/44 equilibria for n=7 and 51>49 for n=8 via 384-bit Krawczyk and Bareiss exact arithmetic with an axial Milnor-8 flat-point unfolding, isolating the float64 cancellation collapse. Verified by pure Z/Q certification with independent replay."
     },
     {
+      "author_date_utc": "2026-11-15T10:04:59Z",
+      "committer_date_utc": "2026-11-15T10:04:59Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/certificates/cc-a1-n10.json",
+        "https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/certificates/cc-a1-n8.json",
+        "https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/certificates/cc-a1-n9.json",
+        "https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/results/cc-equal-masses/README.md",
+        "https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/results/cc-equal-masses/verify_rational.py"
+      ],
+      "key_files": [
+        "certificates/cc-a1-n10.json",
+        "certificates/cc-a1-n8.json",
+        "certificates/cc-a1-n9.json",
+        "results/cc-equal-masses/README.md",
+        "results/cc-equal-masses/verify_rational.py"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "pull-request-head-pending-merge",
+      "novelty_scope": "Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "exact-Q",
+      "origin_commit_sha": "d1fb6e713b08b45c3ec3687adb0109cf6eb6a257",
+      "origin_commit_url": "https://github.com/Foundation-0/relative-equilibria/commit/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257",
+      "origin_ref": "pull/16/head",
+      "origin_repo": "Foundation-0/relative-equilibria",
+      "original_published_utc": "2026-11-15T10:04:59Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/relative-equilibria-equal-mass-existence",
+      "preservation_tag_url": "https://github.com/Foundation-0/relative-equilibria/releases/tag/preserve/ground0/relative-equilibria-equal-mass-existence",
+      "pull_request_url": "https://github.com/Foundation-0/relative-equilibria/pull/16",
+      "slug": "relative-equilibria-equal-mass-existence",
+      "summary": "A draft pull request gives existence certificates for at least 20, 42 and 67 classes of central configurations of 8, 9 and 10 equal masses. Completeness is not proved; by the pull request's account the lists match published numerical ones.",
+      "theorem_count": null,
+      "title": "Existence certificates for central configurations of 8, 9 and 10 equal masses",
+      "topic_folder": "07-hyperspheric-geometry-and-quantization",
+      "verification_summary": "An exact-rational verifier in the pull request accepts each certificate, and corruption tests are included. The pull request labels each result claimed. No person has reviewed it; it is a draft, and it is not merged."
+    },
+    {
+      "author_date_utc": "2026-11-15T15:03:56Z",
+      "committer_date_utc": "2026-11-15T15:03:56Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/point-charges/blob/da0aaa4f44780e27eef1ca44d80f4d743592095a/certificates/n4-eleven-flat.json",
+        "https://github.com/Foundation-0/point-charges/blob/da0aaa4f44780e27eef1ca44d80f4d743592095a/certificates/n4-eleven-jet.json",
+        "https://github.com/Foundation-0/point-charges/blob/da0aaa4f44780e27eef1ca44d80f4d743592095a/certificates/n4-eleven-short.json",
+        "https://github.com/Foundation-0/point-charges/blob/da0aaa4f44780e27eef1ca44d80f4d743592095a/certificates/n4-second-family.json"
+      ],
+      "key_files": [
+        "certificates/n4-eleven-flat.json",
+        "certificates/n4-eleven-jet.json",
+        "certificates/n4-eleven-short.json",
+        "certificates/n4-second-family.json"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "pull-request-head-pending-merge",
+      "novelty_scope": "Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "exact-Q",
+      "origin_commit_sha": "da0aaa4f44780e27eef1ca44d80f4d743592095a",
+      "origin_commit_url": "https://github.com/Foundation-0/point-charges/commit/da0aaa4f44780e27eef1ca44d80f4d743592095a",
+      "origin_ref": "pull/22/head",
+      "origin_repo": "Foundation-0/point-charges",
+      "original_published_utc": "2026-11-15T15:03:56Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/point-charges-four-charges-eleven",
+      "preservation_tag_url": "https://github.com/Foundation-0/point-charges/releases/tag/preserve/ground0/point-charges-four-charges-eleven",
+      "pull_request_url": "https://github.com/Foundation-0/point-charges/pull/22",
+      "slug": "point-charges-four-charges-eleven",
+      "summary": "A draft pull request adds configurations of four positive point charges with exactly 11 non-degenerate equilibria, against Maxwell's bound of 9, built by two different methods. It also adds certificates for eight charges with exactly 49 equilibria and nine with exactly 64, which meet the bound and do not beat it.",
+      "theorem_count": null,
+      "title": "Four point charges with eleven equilibria, above Maxwell's bound of nine",
+      "topic_folder": "07-hyperspheric-geometry-and-quantization",
+      "verification_summary": "Each certificate is in the repository's format and, by the pull request's account, is accepted by its interval-arithmetic verifier, by a separately written counter, and by a checker that proves at least 11. The pull request states that the status is claimed and that both examples are very narrow: a relative change of 1e-5 destroys them. It is a draft, and it is not merged."
+    },
+    {
       "author_date_utc": "2026-11-15T21:22:52Z",
       "committer_date_utc": "2026-11-15T21:22:52Z",
       "key_file_permalinks": [
@@ -151,7 +225,7 @@
       "verification_summary": "Cross-checks NASA Juno JIRAM PJ4 circumpolar vortex polygons against spherical Riesz E_1 and Fekete equilibria. Verified by pure-Q S^2(Q) Euler/symmetry verification."
     }
   ],
-  "entry_count": 4,
+  "entry_count": 6,
   "ledger_repo": "Foundation-0/ground0",
   "schema": "ground0-topic-provenance/1",
   "theorem_count_total": 0,
