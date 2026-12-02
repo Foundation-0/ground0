@@ -1,10 +1,12 @@
 # Inference Kernels and Silicon Architectures
 
-> Topic `08-inference-kernels-and-silicon-architectures` of [Ground Zero](https://github.com/Foundation-0/ground0). 11 verified public entries.
+> Topic `08-inference-kernels-and-silicon-architectures` of [Ground Zero](https://github.com/Foundation-0/ground0). 12 verified public entries.
 
 Measured inference kernels, quantized model releases, verified compilers and the silicon and telemetry constraints that bound them.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
+
+**Pure-Init Lean 4.36.0 theorems in this topic: 152.**
 
 ## Contents
 
@@ -21,6 +23,7 @@ Every result below is published in its own originating public repository. Ground
 | 9 | [Zero-backpropagation evolutionary-strategies training and prefix hoisting](#silitrain-zero-backprop-es) | `2026-11-28T11:46:51Z` | `N1` | `empirical` |
 | 10 | [Fail-closed tokenizer contracts and 262K CPU-PLE DMA](#silitok-fail-closed-contracts) | `2026-11-28T11:48:08Z` | `N1` | `C11` |
 | 11 | [Moissanite Labs stack reproducibility manifest and DAG planner](#silistack-reproducibility-dag) | `2026-11-28T12:00:46Z` | `N1` | `methodology` |
+| 12 | [Pure-Init persistent GPU work-queue safety, bounded EF epoch-drain liveness, 6/6 reachable protocol mutations, and Ampere sm_86 static SASS/PTX auditor (152 pure-Init Lean 4.36.0 declarations)](#sm86-workqueue-verifier) (pending merge) | `2026-12-02T21:41:44Z` | `N1` | `Lean4` |
 
 ---
 
@@ -329,6 +332,46 @@ Every result below is published in its own originating public repository. Ground
 
 ---
 
+## Pure-Init persistent GPU work-queue safety, bounded EF epoch-drain liveness, 6/6 reachable protocol mutations, and Ampere sm_86 static SASS/PTX auditor (152 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `sm86-workqueue-verifier`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T21:41:44Z`
+- **Author date (UTC):** `2026-12-02T21:41:44Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T21:41:44Z`
+- **Originating commit:** [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a)
+- **Preservation tag:** [`preserve/ground0/sm86-workqueue-verifier`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/sm86-workqueue-verifier)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#36`](https://github.com/Foundation-0/continuum/pull/36), ref `pull/36/head`)
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 152
+
+**Discovery.** Self-contained pure-Init Lean 4.36.0 concurrency library (S262WorkQueue: Model 51, Invariants 34, FiniteExhaustive 33, Mutations 34; 152 public declarations) paired with a zero-dependency Ampere sm_86 static SASS/PTX auditor (sm_86_sass_audit.py, 23 R5 controls): formalizes a lock-free persistent GPU work-queue and last-arriver epoch-drain protocol with relational Step and computable step? equivalence (step?_iff_Step); proves parametric universal safety for all capacities T >= 1 and workers W >= 1 (conservation, no-double-claim, epoch monotonicity, drain safety, last-arriver uniqueness, deadlock freedom, 1-step CTA claim/finish enabledness, and bounded existential EF epoch drain within 3T + 1 steps via workMeasure s <= 3 * s.capacity); verifies 6 exhaustive finite-state BFS suites via pure kernel decide (zero native_decide); proves 6/6 broken/deadlock protocol mutations (missing GPU atomic, missing release fence, premature epoch drain, unbounded ticket claims, ABA epoch reset, predicated-barrier deadlock) both reachable from initState and caught by safety/deadlock counterexamples; and pairs with a static Ampere sm_86 SASS/PTX auditor closing strong GPU-scope atomics/MMA, LDL/STL spill and 4-bank GPR conflict, dual-issue/predicated-barrier, and orthogonal cache-hint blind spots plus an exact-Fraction multi-metric Pareto gate.
+
+**Verification.** Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean executes a live 1-to-1 #print axioms sweep across all 152 public declarations (31 axiom-free, 91 [propext], 30 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit (423/423 constants, 0 forbidden). sm_86_sass_audit.py --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (23/23 R5 controls, O_NOFOLLOW ancestor-walked I/O, strict JSON, 6/6 broken mutations caught and proved reachable). Pinned at open pull-request head Foundation-0/continuum#36 (e3486ec1455e4f202a0cbda199dd8d47241e261a); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Lock-free GPU-scope persistent work-queue atomics, streaming cache hints, multi-metric Pareto governance, and static SASS auditing (dgx-station-autoresearch, sm103_static_audit.ts), TLA+ mutation-testing methodology (everystate), and prior GPU kernel verification tools (GPUVerify, Faial, Coq PTX semantics, Lean 4 GPU DSLs) are credited prior art. Honest boundaries: all claims are strictly static (Ampere sm_86 SASS/PTX analysis anchored to offline ptxas V13.4.92 / cuobjdump reference syntax) and mathematical (pure-Init Lean 4.36.0 transition system); no live GPU silicon speedup or NVML energy measurement is claimed; parametric liveness establishes 1-step claim/finish enabledness and bounded existential EF epoch drain within 3T + 1 steps rather than fair-scheduled per-CTA starvation freedom under an adversarial scheduler; headerless PTX snippets without .version/.entry headers are a documented non-blocking parser edge. No N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/sm86-workqueue-verifier/LICENSE`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/LICENSE)
+- [`packages/sm86-workqueue-verifier/PRIOR_ART.md`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/PRIOR_ART.md)
+- [`packages/sm86-workqueue-verifier/PROTOCOL.md`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/PROTOCOL.md)
+- [`packages/sm86-workqueue-verifier/README.md`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/README.md)
+- [`packages/sm86-workqueue-verifier/STAGE1_REPORT.md`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/STAGE1_REPORT.md)
+- [`packages/sm86-workqueue-verifier/STAGE1_VERDICT.json`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/STAGE1_VERDICT.json)
+- [`packages/sm86-workqueue-verifier/lean/S262WorkQueue.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/S262WorkQueue.lean)
+- [`packages/sm86-workqueue-verifier/lean/S262WorkQueue/FiniteExhaustive.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/S262WorkQueue/FiniteExhaustive.lean)
+- [`packages/sm86-workqueue-verifier/lean/S262WorkQueue/Invariants.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/S262WorkQueue/Invariants.lean)
+- [`packages/sm86-workqueue-verifier/lean/S262WorkQueue/Model.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/S262WorkQueue/Model.lean)
+- [`packages/sm86-workqueue-verifier/lean/S262WorkQueue/Mutations.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/S262WorkQueue/Mutations.lean)
+- [`packages/sm86-workqueue-verifier/lean/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/VerifyAxioms.lean)
+- [`packages/sm86-workqueue-verifier/lean/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/lake-manifest.json)
+- [`packages/sm86-workqueue-verifier/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/lakefile.toml)
+- [`packages/sm86-workqueue-verifier/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/lean-toolchain)
+- [`packages/sm86-workqueue-verifier/sm_86_sass_audit.py`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/sm_86_sass_audit.py)
+
+---
 
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
