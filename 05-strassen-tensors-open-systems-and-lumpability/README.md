@@ -1,12 +1,12 @@
 # Strassen Tensors, Open Systems and Lumpability
 
-> Topic `05-strassen-tensors-open-systems-and-lumpability` of [Ground Zero](https://github.com/Foundation-0/ground0). 7 verified public entries.
+> Topic `05-strassen-tensors-open-systems-and-lumpability` of [Ground Zero](https://github.com/Foundation-0/ground0). 8 verified public entries.
 
 Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 1,010.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 1,516.**
 
 ## Contents
 
@@ -19,6 +19,7 @@ Every result below is published in its own originating public repository. Ground
 | 5 | [Strassen asymptotic spectrum certificates and discrete spectral-invariant open-system bath obstructions (292 pure-Init Lean 4.36.0 declarations)](#strassen-spectrum-dsi) | `2026-12-01T09:43:29Z` | `N1` | `Lean4` |
 | 6 | [Pure-Init neural DAG cumulant sign laws, bilinear gated curl and gauge obstructions (191 pure-Init Lean 4.36.0 declarations)](#transverse-dag-smooth-theory) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
 | 7 | [Pure-Init bilinear GL(d) gauge obstructions, Vandermonde/periodic Hankel rank lower bounds, and Kronecker Fourier-Walsh PMI spectra (315 pure-Init Lean 4.36.0 declarations)](#gl-gauge-theory) (pending merge) | `2026-12-02T21:41:44Z` | `N1` | `Lean4` |
+| 8 | [Pure-Init Kato tangent algebra, Abelian-Higgs Bogomolny bounds, constructive LogModel Pinsker, and continuous/discrete TUR (506 pure-Init Lean 4.36.0 declarations)](#pure-init-physics-pack) (pending merge) | `2026-12-02T22:08:36Z` | `N1` | `Lean4` |
 
 ---
 
@@ -269,6 +270,46 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/gl-gauge-theory/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/lakefile.toml)
 - [`packages/gl-gauge-theory/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/lean-toolchain)
 - [`packages/gl-gauge-theory/verify_gl_gauge.py`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/verify_gl_gauge.py)
+
+---
+
+## Pure-Init Kato tangent algebra, Abelian-Higgs Bogomolny bounds, constructive LogModel Pinsker, and continuous/discrete TUR (506 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `pure-init-physics-pack`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T22:08:36Z`
+- **Author date (UTC):** `2026-12-02T22:08:36Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T22:08:36Z`
+- **Originating commit:** [`264d4a1741011b8d0b3445c229282136bd86ac73`](https://github.com/Foundation-0/continuum/commit/264d4a1741011b8d0b3445c229282136bd86ac73)
+- **Preservation tag:** [`preserve/ground0/pure-init-physics-pack`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pure-init-physics-pack)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#37`](https://github.com/Foundation-0/continuum/pull/37), ref `pull/37/head`)
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 506
+
+**Discovery.** Self-contained pure-Init Lean 4.36.0 mathematical physics library across five modules (RatQ 217, TangentAlgebra 95, Bogomolny 62, LogBounds 99, CycleRate 33; 506 public declarations including 326 theorems): constructs zero-choice quotient rationals RatQ and finite sums/products; proves noncommutative Lie commutator/Jacobi, Kato orthogonal-projection tangent algebra (P D P = 0, [[D, P], P] = D), reduced-resolvent uniqueness and Sylvester adiabatic equation [H, R D P - P D R] = D, arbitrary-dimension Mat n cyclic and orthogonal trace invariance, n=1 projection collapse (proj_n1_trivial), and concrete n=2/n=3 witnesses; proves arbitrary-lattice Bogomolny splitting and saturation, discrete 1D BPS soliton chain telescoping (phi_k = 3^k phi_0, n=3 -> E = Q = 728), and the division-free 2D Abelian-Higgs Bogomolny identity over any CommDerivRing witnessed by genuine bivariate Poly2D (dx o dy = dy o dx != 0, B != 0, all four covD* != 0, 1 - |phi|^2 != 0, curlCurrent != 0); constructs a zero-choice Bernoulli-limit LogModel witness (canonicalLogModel) with universal secant bridges, Pade [1,1] and atanh rational brackets (log 2, log 3, log 9), unconditional Gibbs, full Pinsker, and Jeffreys-Pinsker inequalities; and proves continuous-time quadratic and full two-step LogModel TUR, unbaked stationary uniqueness and exact saturation on arbitrary n >= 2 uniform rings, bidirectional kolmogorov_cycle_criterion_iff (w i j > 0), discrete-time corrected identity (Var_DT + mu^2) Sigma_quad = 2 mu^2, and unconditional strict discrete-time factor-2 TUR obstruction over every LogModel (p+ = 9/10, p- = 1/10 => 0 < Sigma_DT and Var_DT * Sigma_DT <= 96/125 < 32/25), paired with an exact-Fraction Python verifier, 22 live kernel-pinned milestone signatures, and 22 R5 controls.
+
+**Verification.** Lean 4.36.0 pure Init (Lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). Lean/VerifyAxioms.lean runs a live 1-to-1 #print axioms sweep across all 506 public declarations (120 axiom-free, propext on 385, Quot.sound on 382; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit (1,063/1,063 constants, 736 non-internal, 341 zero-axiom, 0 forbidden) and 22/22 live kernel-pinned milestone type signatures. verify_physics_theorems.py --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (exact-Fraction oracle cross-checks, 22/22 R5 negative/tamper controls, 0 floats, 0 bare asserts). Pinned at open pull-request head Foundation-0/continuum#37 (264d4a1741011b8d0b3445c229282136bd86ac73); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Kato adiabatic projection algebra and reduced resolvents (Kato 1950, 1966; Avron, Seiler & Yaffe 1987), Bogomolny energy splitting and 2D Abelian-Higgs vortices (Prasad & Sommerfield 1975; Bogomolny 1976; Jaffe & Taubes 1980; Manton & Sutcliffe 2004), KL/Gibbs/Pinsker/Jeffreys inequalities (Jeffreys 1946; Kullback & Leibler 1951; Pinsker 1964), Kolmogorov cycle criterion (Kolmogorov 1936), Schnakenberg network affinities (Schnakenberg 1976), continuous-time TUR (Barato & Seifert 2015; Gingrich, Horowitz, Perunov & England 2016), and discrete-time TUR violations/corrections (Proesmans & Van den Broeck 2017) are credited prior art. Honest boundaries: all formal proofs are algebraic, finite-dimensional, or constructive ordered-vector-space theorems in Pure-Init Lean 4.36.0 (no infinite-dimensional Hilbert-space PDE adiabatic convergence, Sobolev PDE existence, Radon-Nikodym measure theory, or continuous diffusion path-integral claim is made); RatQ.lean is self-contained under namespace PhysicsPack with zero full-name collisions across all eleven sibling continuum packages. No N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/pure-init-physics-pack/LICENSE`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/LICENSE)
+- [`packages/pure-init-physics-pack/Lean/PhysicsPack.lean`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/PhysicsPack.lean)
+- [`packages/pure-init-physics-pack/Lean/PhysicsPack/Bogomolny.lean`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/PhysicsPack/Bogomolny.lean)
+- [`packages/pure-init-physics-pack/Lean/PhysicsPack/CycleRate.lean`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/PhysicsPack/CycleRate.lean)
+- [`packages/pure-init-physics-pack/Lean/PhysicsPack/LogBounds.lean`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/PhysicsPack/LogBounds.lean)
+- [`packages/pure-init-physics-pack/Lean/PhysicsPack/RatQ.lean`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/PhysicsPack/RatQ.lean)
+- [`packages/pure-init-physics-pack/Lean/PhysicsPack/TangentAlgebra.lean`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/PhysicsPack/TangentAlgebra.lean)
+- [`packages/pure-init-physics-pack/Lean/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/VerifyAxioms.lean)
+- [`packages/pure-init-physics-pack/Lean/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/lake-manifest.json)
+- [`packages/pure-init-physics-pack/Lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/lakefile.toml)
+- [`packages/pure-init-physics-pack/Lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/Lean/lean-toolchain)
+- [`packages/pure-init-physics-pack/README.md`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/README.md)
+- [`packages/pure-init-physics-pack/STAGE1_REPORT.md`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/STAGE1_REPORT.md)
+- [`packages/pure-init-physics-pack/STAGE1_VERDICT.json`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/STAGE1_VERDICT.json)
+- [`packages/pure-init-physics-pack/verify_physics_theorems.py`](https://github.com/Foundation-0/continuum/blob/264d4a1741011b8d0b3445c229282136bd86ac73/packages/pure-init-physics-pack/verify_physics_theorems.py)
 
 ---
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
