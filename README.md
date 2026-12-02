@@ -8,13 +8,13 @@ Ground Zero hosts no research of its own. It indexes work that is already public
 
 | Measure | Count |
 | --- | ---: |
-| Verified public breakthroughs indexed | **78** |
+| Verified public breakthroughs indexed | **86** |
 | Pure-Init Lean 4.36.0 theorems indexed | **1,203** |
 | Topic directories | 11 |
-| Originating public repositories | 52 |
+| Originating public repositories | 56 |
 | Originating organizations | 6 |
-| Annotated preservation tags | 78 |
-| Novelty tiers | `N1` x 65, `N2` x 13 |
+| Annotated preservation tags | 78 created, 8 to be created (see below) |
+| Novelty tiers | `N1` x 73, `N2` x 13 |
 
 The 1,203 indexed theorems are kernel-checked in Lean 4.36.0 with **no Mathlib and no external Lean packages**: every declaration depends on at most `[propext, Quot.sound]`, with zero `sorryAx` and zero `Classical.choice`. They are distributed across five packages:
 
@@ -26,7 +26,7 @@ The 1,203 indexed theorems are kernel-checked in Lean 4.36.0 with **no Mathlib a
 
 ### Publication state of the theorem packages
 
-All five theorem packages are **squash-merged to `main`** in their originating repositories, each landing as one clean commit after an approving review and green CI. Every package is anchored at its merged `main` commit, whose package tree is byte-identical to the audited pull-request head. The audited heads remain reachable at `refs/pull/<n>/head` in each repository; the first four keep their original anchor comments there, while the `pi-packing-covering-dichotomy` anchor comment sits on its merged commit. All 78 entries are published on their repository's `main` branch.
+All five theorem packages are **squash-merged to `main`** in their originating repositories, each landing as one clean commit after an approving review and green CI. Every package is anchored at its merged `main` commit, whose package tree is byte-identical to the audited pull-request head. The audited heads remain reachable at `refs/pull/<n>/head` in each repository; the first four keep their original anchor comments there, while the `pi-packing-covering-dichotomy` anchor comment sits on its merged commit. 81 of the 86 entries are published on their repository's `main` branch; the other 5 are pinned at the head of an open pull request and are marked pending.
 
 | Package | Pull request | Merged main commit |
 | --- | --- | --- |
@@ -38,19 +38,36 @@ All five theorem packages are **squash-merged to `main`** in their originating r
 
 Each merge was a squash, so the annotated `preserve/ground0/<slug>` tags pin the merged `main` commits recorded above. The first four tags were re-pointed once from the audited pull-request head; the `pi-packing-covering-dichotomy` tag was created directly on its merged commit. The audited heads stay reachable through GitHub's pull-request refs, so both the audited artifact and its published form are permanently recoverable.
 
+### Entries registered on 2 December 2026, anchors still to be created
+
+8 entries were added on 2 December 2026 from a reading of every public Foundation-0 repository. Their Layer 1 and Layer 4 records are complete: full commit SHA, UTC timestamps, key-file permalinks, manifest and checksums. Their Layer 2 and Layer 3 anchors do not exist yet: the annotated tag `preserve/ground0/<slug>`, the `preservation-critical` label on four repositories new to this ledger, and the `PRESERVATION ANCHOR` commit comment. Those are writes to the originating repositories and are made when the registration is approved. Until then the tag links for these entries do not resolve.
+
+Each of these entries is tier `N1`, the floor tier, set at registration from the repository's own status line. No prior-art audit was made for them, and none has been reviewed by a person; every entry says so in its own words. 5 are the heads of open pull requests and are marked pending in every index.
+
+| Slug | Origin repository | State |
+| --- | --- | --- |
+| `plate-eclipses-asassn21co` | [`Foundation-0/plate-eclipses`](https://github.com/Foundation-0/plate-eclipses) | `main` |
+| `rism-anon-incipit-match-pilot` | [`Foundation-0/rism-anon`](https://github.com/Foundation-0/rism-anon) | `main` |
+| `plate-novae-known-eruption-pilot` | [`Foundation-0/plate-novae`](https://github.com/Foundation-0/plate-novae) | `main` |
+| `gfq-delsarte-table-scan` | [`Foundation-0/gfq-codes`](https://github.com/Foundation-0/gfq-codes) | pending: [Foundation-0/gfq-codes#19](https://github.com/Foundation-0/gfq-codes/pull/19) |
+| `relative-equilibria-equal-mass-existence` | [`Foundation-0/relative-equilibria`](https://github.com/Foundation-0/relative-equilibria) | pending: [Foundation-0/relative-equilibria#16](https://github.com/Foundation-0/relative-equilibria/pull/16) |
+| `finite-state-oeis-recurrence-sweep` | [`Foundation-0/finite-state-proofs`](https://github.com/Foundation-0/finite-state-proofs) | pending: [Foundation-0/finite-state-proofs#5](https://github.com/Foundation-0/finite-state-proofs/pull/5) |
+| `point-charges-four-charges-eleven` | [`Foundation-0/point-charges`](https://github.com/Foundation-0/point-charges) | pending: [Foundation-0/point-charges#22](https://github.com/Foundation-0/point-charges/pull/22) |
+| `incentre-dn-e8-folds` | [`Foundation-0/incentre-lattices`](https://github.com/Foundation-0/incentre-lattices) | pending: [Foundation-0/incentre-lattices#106](https://github.com/Foundation-0/incentre-lattices/pull/106) |
+
 ## Topic directory
 
 | Topic | Scope | Entries | Theorems |
 | --- | --- | ---: | ---: |
-| [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md)<br>**Pi-Base Polytopes and Lattices** | Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate. | 7 | 203 |
+| [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md)<br>**Pi-Base Polytopes and Lattices** | Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate. | 8 | 203 |
 | [`02-continuum-foundations-and-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md)<br>**Continuum Foundations and Constructive Limits** | Foundational continuum results and their constructive limits: invariant tables, shadow dualities, curvature-triad crossovers and exact positive-definiteness certificates. | 5 | - |
 | [`03-steklov-schur-and-spectral-galois-descent`](03-steklov-schur-and-spectral-galois-descent/README.md)<br>**Steklov-Schur and Spectral Galois Descent** | Steklov and Schur-complement analysis, spectral inertia envelopes, and the algebraic Galois-descent classification of odd-harmonic coupling rings. | 7 | 230 |
 | [`04-kahler-geometry-bregman-and-pt-krein`](04-kahler-geometry-bregman-and-pt-krein/README.md)<br>**Kahler Geometry, Bregman and PT-Krein** | Kahler and Bregman geometry, exact Hermitian positivity certificates, and PT-symmetric Krein-space phase structure. | 2 | 266 |
 | [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tensors-open-systems-and-lumpability/README.md)<br>**Strassen Tensors, Open Systems and Lumpability** | Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants. | 5 | 504 |
-| [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md)<br>**Combinatorics, Quotient LP and Formal Mathematics** | Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora. | 14 | - |
-| [`07-hyperspheric-geometry-and-quantization`](07-hyperspheric-geometry-and-quantization/README.md)<br>**Hyperspheric Geometry and Quantization** | Spherical and hyperspherical equilibrium geometry, charge certification, lattice quantization and rotation parameterizations. | 4 | - |
+| [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md)<br>**Combinatorics, Quotient LP and Formal Mathematics** | Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora. | 16 | - |
+| [`07-hyperspheric-geometry-and-quantization`](07-hyperspheric-geometry-and-quantization/README.md)<br>**Hyperspheric Geometry and Quantization** | Spherical and hyperspherical equilibrium geometry, charge certification, lattice quantization and rotation parameterizations. | 6 | - |
 | [`08-inference-kernels-and-silicon-architectures`](08-inference-kernels-and-silicon-architectures/README.md)<br>**Inference Kernels and Silicon Architectures** | Measured inference kernels, quantized model releases, verified compilers and the silicon and telemetry constraints that bound them. | 11 | - |
-| [`09-verification-epistemology-and-audit-methods`](09-verification-epistemology-and-audit-methods/README.md)<br>**Verification Epistemology and Audit Methods** | The verification method itself: claim ledgers, adversarial audit protocols, certificate compilers and honest novelty accounting. | 8 | - |
+| [`09-verification-epistemology-and-audit-methods`](09-verification-epistemology-and-audit-methods/README.md)<br>**Verification Epistemology and Audit Methods** | The verification method itself: claim ledgers, adversarial audit protocols, certificate compilers and honest novelty accounting. | 11 | - |
 | [`10-historical-mathematics-and-heritage-bridges`](10-historical-mathematics-and-heritage-bridges/README.md)<br>**Historical Mathematics and Heritage Bridges** | Exact structural reconstructions of historical mathematics and classical heritage operator traditions, treated as mathematics rather than as attribution claims. | 2 | - |
 | [`11-bio-digital-swarms-and-collaborative-fabrics`](11-bio-digital-swarms-and-collaborative-fabrics/README.md)<br>**Bio-Digital Swarms and Collaborative Fabrics** | Biological and bio-hybrid measurement, identifiability proofs, structural engineering certificates, and the agent and collaboration substrates that carry the work. | 13 | - |
 
@@ -71,7 +88,7 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 ## Reading the record
 
 - [`INDEX.md`](INDEX.md) - master chronological and topical index.
-- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 78 entries.
+- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 86 entries.
 - `<topic>/PROVENANCE.json` - per-topic machine-readable metadata.
 - `<topic>/README.md` - per-result narrative, verification detail and key-file permalinks.
 
@@ -82,8 +99,8 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 | `C11` | compiled and executed C11 reference implementation (4 entries) |
 | `CUDA` | measured on GPU hardware (5 entries) |
 | `Lean4` | machine-checked by the Lean kernel (27 entries) |
-| `empirical` | measured against real-world data or instrumentation (9 entries) |
-| `exact-Q` | exact rational / integer certificate, no floating point (24 entries) |
+| `empirical` | measured against real-world data or instrumentation (12 entries) |
+| `exact-Q` | exact rational / integer certificate, no floating point (29 entries) |
 | `methodology` | documented, replayable process rather than a numeric oracle (9 entries) |
 
 ### Novelty tiers
