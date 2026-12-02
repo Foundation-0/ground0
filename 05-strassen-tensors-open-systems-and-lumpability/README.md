@@ -1,12 +1,12 @@
 # Strassen Tensors, Open Systems and Lumpability
 
-> Topic `05-strassen-tensors-open-systems-and-lumpability` of [Ground Zero](https://github.com/Foundation-0/ground0). 5 verified public entries.
+> Topic `05-strassen-tensors-open-systems-and-lumpability` of [Ground Zero](https://github.com/Foundation-0/ground0). 6 verified public entries.
 
 Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 504.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 695.**
 
 ## Contents
 
@@ -15,8 +15,9 @@ Every result below is published in its own originating public repository. Ground
 | 1 | [Weft v2 pure-Init weight-space invariants](#weft-v2-weight-invariants) | `2026-11-11T10:44:30Z` | `N1` | `Lean4` |
 | 2 | [Zero-KV recurrent looping, Riccati-Cayley damping and ultrametric MoE cache](#sililoop-loop-dynamics) | `2026-11-28T11:48:15Z` | `N1` | `C11` |
 | 3 | [Ultrametric, 2-adic and tensor-rank exact witnesses](#math0-ultrametric-tensor-rank-witnesses) | `2026-11-28T20:30:25Z` | `N2` | `exact-Q` |
-| 4 | [Strassen asymptotic spectrum certificates and discrete spectral-invariant open-system bath obstructions (292 pure-Init Lean 4.36.0 declarations)](#strassen-spectrum-dsi) | `2026-12-01T09:43:29Z` | `N1` | `Lean4` |
-| 5 | [Exact Boltzmann 2-block Markov lumpability, polymatroid fibring and formal axiom-firewall certificates (212 pure-Init Lean 4.36.0 theorems)](#boltzmann-lumpability-metashield) | `2026-12-01T09:10:36Z` | `N1` | `Lean4` |
+| 4 | [Exact Boltzmann 2-block Markov lumpability, polymatroid fibring and formal axiom-firewall certificates (212 pure-Init Lean 4.36.0 theorems)](#boltzmann-lumpability-metashield) | `2026-12-01T09:10:36Z` | `N1` | `Lean4` |
+| 5 | [Strassen asymptotic spectrum certificates and discrete spectral-invariant open-system bath obstructions (292 pure-Init Lean 4.36.0 declarations)](#strassen-spectrum-dsi) | `2026-12-01T09:43:29Z` | `N1` | `Lean4` |
+| 6 | [Pure-Init neural DAG cumulant sign laws, bilinear gated curl and gauge obstructions (191 pure-Init Lean 4.36.0 declarations)](#transverse-dag-smooth-theory) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
 
 ---
 
@@ -195,6 +196,41 @@ Every result below is published in its own originating public repository. Ground
 ---
 
 
+## Pure-Init neural DAG cumulant sign laws, bilinear gated curl and gauge obstructions (191 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `transverse-dag-smooth-theory`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T16:09:06Z`
+- **Author date (UTC):** `2026-12-02T16:09:06Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T16:09:06Z`
+- **Originating commit:** [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c)
+- **Preservation tag:** [`preserve/ground0/transverse-dag-smooth-theory`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/transverse-dag-smooth-theory)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#33`](https://github.com/Foundation-0/continuum/pull/33), ref `pull/33/head`)
+- **Originating license (SPDX):** `MIT`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 191
+
+**Discovery.** Pure-Init formalization of algebraic neural-DAG invariants and gauge obstructions across four modules (FieldQ, DirectedDAGCumulant, BilinearCurl, GaugeObstructions): arbitrary-depth/width structural-induction proofs on recursive series-parallel neural DAGs (SPNeuralDAG) establishing series kappa_2 <= 0 versus parallel kappa_2 >= 0, strict series-vs-parallel separation, clone-splitting invariance, and a constructive acyclic FiniteDAG (-1, 0, +1) triple witness; arbitrary-dimension Fin n antisymmetric Jacobian curl (jacCurl) with exact algebraic directional-derivative and 2nd-difference cross-Hessian derivations for bilinear gated blocks (SwiGLU/GeGLU), collinearity collapse necessity, non-collinear hyperplane non-vanishing, and a 3D separating witness against tied zero-curl MLPs; plus exact clone-splitting, SwiGLU value-vs-gate rescaling, and projective/RMSNorm Euler radial annihilation obstructions.
+
+**Verification.** Lean 4.36.0 pure Init (lake-manifest.json packages: []); lake build RC=0 with 0 errors and 0 warnings. VerifyAxioms.lean runs a live #print axioms audit across all 191 explicit source declarations: 151 axiom-free, 6 [propext], and 34 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). Pinned at open pull-request head Foundation-0/continuum#33 (0994c4c7fe93b0b28c472fd537c94f9ef9f7736c); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Neural identifiability and bent-hyperplane theory (Rolnick & Kording 2020; Phuong & Lampert 2020; Carlini et al. 2020; Grigsby & Lindsey 2022/2023), single-block SwiGLU Hessian extraction (Shi & Fu 2026), scalar-loss HVP attribution (Zhang & Wang 2026), Transformer Wilson loops (Chang & Chang 2025), residual-stream Jacobian non-normality (Fernando & Guitchounts 2026), r=2 resistive LLM circuits (Chen et al. 2025; Jin et al. 2026), and wall-breaker-adelic-dtn are credited prior art. Honest boundary: scope is purely algebraic/constructive over finite Lists and recursive series-parallel DAGs with stipulated smooth derivative/quotient formulas; no general non-series-parallel DAG enumeration theorem or empirical LLM benchmark claim is made inside this formal package. No N2 claim.
+
+**Key files at the originating commit.**
+
+- [`packages/transverse-dag-theory/LICENSE`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/LICENSE)
+- [`packages/transverse-dag-theory/README.md`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/README.md)
+- [`packages/transverse-dag-theory/TransverseDAG.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/TransverseDAG.lean)
+- [`packages/transverse-dag-theory/TransverseDAG/BilinearCurl.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/TransverseDAG/BilinearCurl.lean)
+- [`packages/transverse-dag-theory/TransverseDAG/DirectedDAGCumulant.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/TransverseDAG/DirectedDAGCumulant.lean)
+- [`packages/transverse-dag-theory/TransverseDAG/FieldQ.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/TransverseDAG/FieldQ.lean)
+- [`packages/transverse-dag-theory/TransverseDAG/GaugeObstructions.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/TransverseDAG/GaugeObstructions.lean)
+- [`packages/transverse-dag-theory/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/VerifyAxioms.lean)
+- [`packages/transverse-dag-theory/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/lake-manifest.json)
+- [`packages/transverse-dag-theory/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/lakefile.toml)
+- [`packages/transverse-dag-theory/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/lean-toolchain)
+
+---
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
 Back to the [master index](../INDEX.md).

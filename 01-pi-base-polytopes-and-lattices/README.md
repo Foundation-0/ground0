@@ -1,12 +1,12 @@
 # Pi-Base Polytopes and Lattices
 
-> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 7 verified public entries.
+> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 8 verified public entries.
 
 Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 203.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 458.**
 
 ## Contents
 
@@ -19,6 +19,7 @@ Every result below is published in its own originating public repository. Ground
 | 5 | [Occupied fraction versus unbounded access in sphere-octahedral frameworks](#vitruvian3d-access-geometry) | `2026-11-12T23:11:09Z` | `N1` | `exact-Q` |
 | 6 | [Continuum CFRP truss homogenization and specific-rigidity limits](#fibral-rigidity-cfrp) | `2026-11-15T03:53:23Z` | `N1` | `exact-Q` |
 | 7 | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](#pi-packing-covering-dichotomy) | `2026-12-01T10:02:47Z` | `N1` | `Lean4` |
+| 8 | [Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations)](#coxeter-pi-dichotomy-nonade) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
 
 ---
 
@@ -236,6 +237,41 @@ Every result below is published in its own originating public repository. Ground
 ---
 
 
+## Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `coxeter-pi-dichotomy-nonade`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T16:09:06Z`
+- **Author date (UTC):** `2026-12-02T16:09:06Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T16:09:06Z`
+- **Originating commit:** [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c)
+- **Preservation tag:** [`preserve/ground0/coxeter-pi-dichotomy-nonade`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/coxeter-pi-dichotomy-nonade)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#33`](https://github.com/Foundation-0/continuum/pull/33), ref `pull/33/head`)
+- **Originating license (SPDX):** `MIT`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 255
+
+**Discovery.** Upgrades pi-packing-covering-dichotomy (Foundation-0/continuum @ d02c95b9885e0f3af26aae043f353433c181da2f) from algebraic Chebyshev predicates to unconditional constructive CReal angles via sibling TrigCReal (59 directly upgraded theorems plus 1 explicitly scoped Leech decoupling upgrade, transparently keeping 143 already-unconditional algebraic theorems separate), and adds 102 new theorems completing 100% of irreducible finite Coxeter root shells via branch-free constructive Weyl-chamber Voronoi optimality: I_2(m)/G_2 (Class I), B_n=C_n (Class I iff n in {2,4,8}), F_4=D_4 U D_4* (unconditional Class II), H_3 (unconditional Class II with exact ordering theta_edge < theta_tri < theta_pent correcting swapped hole identification), and H_4 (unconditional Class II).
+
+**Verification.** Lean 4.36.0 pure Init (lake-manifest.json packages: [], referencing sibling local source trees ../trig-creal and ../pi-packing-covering-dichotomy via srcDir in lakefile.toml with zero external packages); lake build RC=0 with 0 errors and 0 warnings. VerifyAxioms.lean runs a live #print axioms audit across all 255 public declarations: 35 axiom-free, 15 [propext], and 205 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). Upgrades pi-packing-covering-dichotomy (d02c95b9885e0f3af26aae043f353433c181da2f) without altering the original anchor. Pinned at open pull-request head Foundation-0/continuum#33 (0994c4c7fe93b0b28c472fd537c94f9ef9f7736c); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Classical Coxeter groups, regular polytopes, spherical Voronoi/deep-hole geometry (Coxeter 1948; Humphreys 1990; Conway & Sloane 1999), Niven's theorem (1956), and the prior anchored algebraic package pi-packing-covering-dichotomy (d02c95b9885e0f3af26aae043f353433c181da2f) are credited prior art. Honest boundary: leech_conditional_spherical_pi_defect upgrades the Niven step unconditionally to CReal while preserving spherical 11-design and Voronoi facet-rationality hypotheses explicitly; no N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeter.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeter.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeterGeo.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeterGeo.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeterVoronoi.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeterVoronoi.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/PiDichotomyUpgrade.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/PiDichotomyUpgrade.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/LICENSE`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/LICENSE)
+- [`packages/coxeter-pi-dichotomy-nonade/README.md`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/README.md)
+- [`packages/coxeter-pi-dichotomy-nonade/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/VerifyAxioms.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/lake-manifest.json)
+- [`packages/coxeter-pi-dichotomy-nonade/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/lakefile.toml)
+- [`packages/coxeter-pi-dichotomy-nonade/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/lean-toolchain)
+
+---
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
 Back to the [master index](../INDEX.md).
