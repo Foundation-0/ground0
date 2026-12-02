@@ -1,10 +1,10 @@
 # Ground Zero - Master Index
 
-83 verified public entries - 2,610 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
+84 verified public entries - 3,054 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
 
 All timestamps are the originating commit's author date in ISO-8601 UTC, which is the first-publication timestamp recorded for the result. Committer dates are preserved separately in the provenance metadata. Every commit link below is a full 40-character SHA.
 
-78 of the 83 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 5 are pinned at open pull-request heads and marked pending merge.
+78 of the 84 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 6 are pinned at open pull-request heads and marked pending merge.
 
 ## Chronological index
 
@@ -93,6 +93,7 @@ All timestamps are the originating commit's author date in ISO-8601 UTC, which i
 | `2026-12-02T16:09:06Z` | [Pure-Init constructive real trigonometric library and universal Niven irrationality engine (702 pure-Init Lean 4.36.0 declarations) (pending merge)](02-continuum-foundations-and-constructive-limits/README.md#trig-creal-niven-engine) | [`02`](02-continuum-foundations-and-constructive-limits/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | [`preserve/ground0/trig-creal-niven-engine`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/trig-creal-niven-engine) | `N1` | `Lean4` | pending - pull/33/head |
 | `2026-12-02T16:09:06Z` | [Nonlinear DtN Y-Delta Farkas obstruction, Bruhat-Tits phase transition, global slope injectivity and transverse cumulants (228 pure-Init Lean 4.36.0 declarations) (pending merge)](02-continuum-foundations-and-constructive-limits/README.md#wall-breaker-adelic-dtn) | [`02`](02-continuum-foundations-and-constructive-limits/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | [`preserve/ground0/wall-breaker-adelic-dtn`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/wall-breaker-adelic-dtn) | `N1` | `Lean4` | pending - pull/33/head |
 | `2026-12-02T16:09:16Z` | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#series-parallel-resistance-lean) | [`06`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`4b6a0cca23e8a88b92fae69f5203f6d035671904`](https://github.com/Foundation-0/math0/commit/4b6a0cca23e8a88b92fae69f5203f6d035671904) | [`preserve/ground0/series-parallel-resistance-lean`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/series-parallel-resistance-lean) | `N1` | `Lean4` | pending - pull/76/head |
+| `2026-12-02T16:29:27Z` | [Pure-Init constructive real limits, Maclaurin sine enclosure, Steklov-Riesz and Bruhat-Tits convergence moduli, and two-tier axiom firewall (444 pure-Init Lean 4.36.0 declarations) (pending merge)](02-continuum-foundations-and-constructive-limits/README.md#continuum-core-constructive-limits) | [`02`](02-continuum-foundations-and-constructive-limits/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`82c1ffa8065502ece915cbf0e17d1928134d576f`](https://github.com/Foundation-0/continuum/commit/82c1ffa8065502ece915cbf0e17d1928134d576f) | [`preserve/ground0/continuum-core-constructive-limits`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/continuum-core-constructive-limits) | `N1` | `Lean4` | pending - pull/34/head |
 
 ## Topical index
 
@@ -113,7 +114,7 @@ Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattic
 
 ### 02 - Continuum Foundations and Constructive Limits
 
-Directory: [`02-continuum-foundations-and-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md) - 7 entries, 930 pure-Init Lean 4.36.0 theorems.
+Directory: [`02-continuum-foundations-and-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md) - 8 entries, 1,374 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -124,6 +125,7 @@ Directory: [`02-continuum-foundations-and-constructive-limits`](02-continuum-fou
 | `2026-12-01T01:35:10Z` | [Exact Bareiss certificate that diagonal dominance implies PSD](02-continuum-foundations-and-constructive-limits/README.md#continuum-exact-bareiss-psd) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`7b2858f9b2f36b61c8c611e212b3f9a4e10999e2`](https://github.com/Foundation-0/continuum/commit/7b2858f9b2f36b61c8c611e212b3f9a4e10999e2) | [`preserve/ground0/continuum-exact-bareiss-psd`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/continuum-exact-bareiss-psd) | `N1` | `Lean4` |
 | `2026-12-02T16:09:06Z` | [Pure-Init constructive real trigonometric library and universal Niven irrationality engine (702 pure-Init Lean 4.36.0 declarations) (pending merge)](02-continuum-foundations-and-constructive-limits/README.md#trig-creal-niven-engine) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | [`preserve/ground0/trig-creal-niven-engine`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/trig-creal-niven-engine) | `N1` | `Lean4` |
 | `2026-12-02T16:09:06Z` | [Nonlinear DtN Y-Delta Farkas obstruction, Bruhat-Tits phase transition, global slope injectivity and transverse cumulants (228 pure-Init Lean 4.36.0 declarations) (pending merge)](02-continuum-foundations-and-constructive-limits/README.md#wall-breaker-adelic-dtn) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | [`preserve/ground0/wall-breaker-adelic-dtn`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/wall-breaker-adelic-dtn) | `N1` | `Lean4` |
+| `2026-12-02T16:29:27Z` | [Pure-Init constructive real limits, Maclaurin sine enclosure, Steklov-Riesz and Bruhat-Tits convergence moduli, and two-tier axiom firewall (444 pure-Init Lean 4.36.0 declarations) (pending merge)](02-continuum-foundations-and-constructive-limits/README.md#continuum-core-constructive-limits) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`82c1ffa8065502ece915cbf0e17d1928134d576f`](https://github.com/Foundation-0/continuum/commit/82c1ffa8065502ece915cbf0e17d1928134d576f) | [`preserve/ground0/continuum-core-constructive-limits`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/continuum-core-constructive-limits) | `N1` | `Lean4` |
 
 ### 03 - Steklov-Schur and Spectral Galois Descent
 
@@ -265,7 +267,7 @@ All 52 repositories below were confirmed public (`isPrivate == false`) before be
 | [`Foundation-0/aletheia`](https://github.com/Foundation-0/aletheia) | 1 | 1 |
 | [`Foundation-0/bayt-al-hikma`](https://github.com/Foundation-0/bayt-al-hikma) | 1 | 1 |
 | [`Foundation-0/cave-expedition`](https://github.com/Foundation-0/cave-expedition) | 4 | 4 |
-| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 15 | 15 |
+| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 16 | 16 |
 | [`Foundation-0/exoplanets-frontier`](https://github.com/Foundation-0/exoplanets-frontier) | 1 | 1 |
 | [`Foundation-0/f0`](https://github.com/Foundation-0/f0) | 1 | 1 |
 | [`Foundation-0/finite-state-proofs`](https://github.com/Foundation-0/finite-state-proofs) | 1 | 1 |
