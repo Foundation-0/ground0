@@ -1,12 +1,12 @@
 # Strassen Tensors, Open Systems and Lumpability
 
-> Topic `05-strassen-tensors-open-systems-and-lumpability` of [Ground Zero](https://github.com/Foundation-0/ground0). 6 verified public entries.
+> Topic `05-strassen-tensors-open-systems-and-lumpability` of [Ground Zero](https://github.com/Foundation-0/ground0). 7 verified public entries.
 
 Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 695.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 1,010.**
 
 ## Contents
 
@@ -18,6 +18,7 @@ Every result below is published in its own originating public repository. Ground
 | 4 | [Exact Boltzmann 2-block Markov lumpability, polymatroid fibring and formal axiom-firewall certificates (212 pure-Init Lean 4.36.0 theorems)](#boltzmann-lumpability-metashield) | `2026-12-01T09:10:36Z` | `N1` | `Lean4` |
 | 5 | [Strassen asymptotic spectrum certificates and discrete spectral-invariant open-system bath obstructions (292 pure-Init Lean 4.36.0 declarations)](#strassen-spectrum-dsi) | `2026-12-01T09:43:29Z` | `N1` | `Lean4` |
 | 6 | [Pure-Init neural DAG cumulant sign laws, bilinear gated curl and gauge obstructions (191 pure-Init Lean 4.36.0 declarations)](#transverse-dag-smooth-theory) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
+| 7 | [Pure-Init bilinear GL(d) gauge obstructions, Vandermonde/periodic Hankel rank lower bounds, and Kronecker Fourier-Walsh PMI spectra (315 pure-Init Lean 4.36.0 declarations)](#gl-gauge-theory) (pending merge) | `2026-12-02T21:41:44Z` | `N1` | `Lean4` |
 
 ---
 
@@ -229,6 +230,45 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/transverse-dag-theory/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/lake-manifest.json)
 - [`packages/transverse-dag-theory/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/lakefile.toml)
 - [`packages/transverse-dag-theory/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/transverse-dag-theory/lean-toolchain)
+
+---
+
+## Pure-Init bilinear GL(d) gauge obstructions, Vandermonde/periodic Hankel rank lower bounds, and Kronecker Fourier-Walsh PMI spectra (315 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `gl-gauge-theory`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T21:41:44Z`
+- **Author date (UTC):** `2026-12-02T21:41:44Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T21:41:44Z`
+- **Originating commit:** [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a)
+- **Preservation tag:** [`preserve/ground0/gl-gauge-theory`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/gl-gauge-theory)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#36`](https://github.com/Foundation-0/continuum/pull/36), ref `pull/36/head`)
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 315
+
+**Discovery.** Self-contained pure-Init Lean 4.36.0 formalization across four modules (FieldQ 169, BilinearGLGaugeObstruction 37, HankelRankLowerBound 40, KroneckerWalshSpectral 69; 315 public declarations including 220 theorems): constructs OrderedCharZeroField, zero-choice QRat := Quot QFrac.eqv, and finite-dimensional Mat F m n orthogonal Frobenius invariance; proves exact GL(d) dual and left readout invariance, symmetric Gram PSD versus indefinite sign-flip obstruction, diagonal balance collapse to O(d), arbitrary-dimension unscaled and scaled O(d) Procrustes lower bounds (2||sR - A||_F^2 >= (sigma_p - sigma_q)^2) lifted to SVD-factored gauges versus zero-error oblique/whitened quotient recovery, and parametric plus concrete qField isotropic 1-NN inversion (mKNN mechanism witness) versus readout-pullback sensitivity separation; proves constructive zero-choice rank-nullity, factorization dimension lower bound m <= d, Vandermonde/exponential Hankel lower bounds versus the repeated-node rank <= 1 sharpness boundary, periodic mod-P character-count lower bounds (P <= d), and nonergodic direct-sum rank additivity (P=4 + P=8 -> d >= 12); and proves arbitrary-dimension Boolean Walsh-Hadamard orthogonality/inversion/Parseval, binary-spin factorization, Kronecker Fourier x Walsh orthogonality/Parseval, combined seasonal x binary-attribute PMI eigenvector diagonalization, and concrete Fourier_4 x Walsh_d eigenbasis instantiation, paired with a zero-float exact-Fraction Python verifier and 27-control tamper suite.
+
+**Verification.** Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean runs a live 1-to-1 #print axioms sweep across all 315 public declarations (185 axiom-free, 23 [propext], 1 [Quot.sound], 106 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit (657/657 constants, 0 unaudited, 0 forbidden). verify_gl_gauge.py --standalone --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (4/4 exact-Q scientific oracles, 27/27 negative/tamper controls, 0 floats, 0 bare asserts). Pinned at open pull-request head Foundation-0/continuum#36 (e3486ec1455e4f202a0cbda199dd8d47241e261a); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Bilinear GL(d) representation symmetry, binary-spin factorization, and combined seasonal x binary-attribute PMI spectral diagonalization (Karkada, Korchinski, Nava, Wyart & Bahri 2026, arXiv:2602.15029v3), periodic character-count feature manifolds (Michaud, Ray, Chaudhari & Shai 2026), nonergodic predictive-state direct sums (Ray, Riechers & Shai 2026), Plato's Key Procrustes/mKNN geometry (Cheng, Liu, Yau & Re 2026), Orthogonal Procrustes (Schonemann 1966), and classical Vandermonde/Hankel/Walsh-Hadamard/Fourier algebra are credited prior art. Honest boundaries: all formal proofs are finite-dimensional and algebraic over OrderedCharZeroField / constructive QRat (SVD factors are hypotheses where used in the Procrustes lift; no real-analysis spectral theorem or empirical LLM benchmark claim is made inside this formal package); FieldQ.lean is self-contained under namespace GLGaugeTheory with zero full-name collisions against sibling packages. No N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/gl-gauge-theory/LICENSE`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/LICENSE)
+- [`packages/gl-gauge-theory/README.md`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/README.md)
+- [`packages/gl-gauge-theory/STAGE1_REPORT.md`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/STAGE1_REPORT.md)
+- [`packages/gl-gauge-theory/STAGE1_VERDICT.json`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/STAGE1_VERDICT.json)
+- [`packages/gl-gauge-theory/lean/GLGaugeTheory.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/GLGaugeTheory.lean)
+- [`packages/gl-gauge-theory/lean/GLGaugeTheory/BilinearGLGaugeObstruction.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/GLGaugeTheory/BilinearGLGaugeObstruction.lean)
+- [`packages/gl-gauge-theory/lean/GLGaugeTheory/FieldQ.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/GLGaugeTheory/FieldQ.lean)
+- [`packages/gl-gauge-theory/lean/GLGaugeTheory/HankelRankLowerBound.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/GLGaugeTheory/HankelRankLowerBound.lean)
+- [`packages/gl-gauge-theory/lean/GLGaugeTheory/KroneckerWalshSpectral.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/GLGaugeTheory/KroneckerWalshSpectral.lean)
+- [`packages/gl-gauge-theory/lean/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/VerifyAxioms.lean)
+- [`packages/gl-gauge-theory/lean/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/lake-manifest.json)
+- [`packages/gl-gauge-theory/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/lakefile.toml)
+- [`packages/gl-gauge-theory/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/lean/lean-toolchain)
+- [`packages/gl-gauge-theory/verify_gl_gauge.py`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/gl-gauge-theory/verify_gl_gauge.py)
 
 ---
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
