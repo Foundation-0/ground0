@@ -1,12 +1,12 @@
 # Combinatorics, Quotient LP and Formal Mathematics
 
-> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 15 verified public entries.
+> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 16 verified public entries.
 
 Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 31.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 466.**
 
 ## Contents
 
@@ -27,6 +27,7 @@ Every result below is published in its own originating public repository. Ground
 | 13 | [Minimal P4-blowup spectral refuters and chromatic log-concavity failures](#math0-spectral-combinatorial-witnesses) | `2026-11-28T20:30:25Z` | `N2` | `exact-Q` |
 | 14 | [Formal open-problem atlas with axiom verification](#formal-open-problem-atlas) | `2026-12-01T02:02:08Z` | `N1` | `Lean4` |
 | 15 | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems)](#series-parallel-resistance-lean) (pending merge) | `2026-12-02T16:09:16Z` | `N1` | `Lean4` |
+| 16 | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations)](#nimbus-sheaf-lean) (pending merge) | `2026-12-02T23:56:51Z` | `N1` | `Lean4` |
 
 ---
 
@@ -451,6 +452,44 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/series-parallel-resistance-lean/lakefile.toml`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/lakefile.toml)
 - [`packages/series-parallel-resistance-lean/lean-toolchain`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/lean-toolchain)
 - [`packages/series-parallel-resistance-lean/test_series_parallel_resistance.py`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/test_series_parallel_resistance.py)
+
+---
+## Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `nimbus-sheaf-lean`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T23:56:51Z`
+- **Author date (UTC):** `2026-12-02T23:56:51Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T23:56:51Z`
+- **Originating commit:** [`63d879bc9f5f831979c5395be2a6a6c1e9ffd991`](https://github.com/Foundation-0/continuum/commit/63d879bc9f5f831979c5395be2a6a6c1e9ffd991)
+- **Preservation tag:** [`preserve/ground0/nimbus-sheaf-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/nimbus-sheaf-lean)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#39`](https://github.com/Foundation-0/continuum/pull/39), ref `pull/39/head`)
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 435
+
+**Discovery.** Self-contained pure-Init Lean 4.36.0 exact rational algebra, cellular sheaf, and finite quadratic-form library across four modules (RatQ 271, NimbusVietaCollapse 63, CellularSheafNormality 60, StepanovWeilToy 41; 435 public declarations including 300 theorems): constructs zero-choice ordered rationals RatQ := Quot PreRat.eqv with decidable equality/order, Bernoulli inequality, Archimedean property, finite sums/products, and finite rational vector, matrix, commutator, Frobenius norm, and Kronecker product algebra; proves duplicate-free binomial multi-index enumeration (chooseMasks), face-centroid peak normalization, the Exact Vieta Collapse Theorem (summing normalized degree-r face Bezier simplex polynomials with shared control point P_r collapses identically to r^r * e_r(w) * P_r for general n,r and explicit r=1,2,3), Vieta generating polynomial, Newton O(N) power-sum identities, rank-<=3 subspace equivalence, exact vertex interpolation, and curved-simplex strict non-affineness witnesses; proves finite cellular sheaf coboundary and symmetric Laplacian Delta = B^T B PSD, zero commutator, zero Henrici non-normality defect, and zero skew curl versus directed non-normal Jordan shear and 3-node chain obstructions with spectral radius 0 and transient norm amplification (1 -> 4 -> 16 -> 0, proving nonnormal_not_sheafLaplacian), rational Cayley SO(2) orthogonality, gauge conjugacy and flatness invariance of C_3/C_4 cycle holonomy, and flat vs. non-flat harmonic-section obstruction witnesses; and proves strictly finite-dimensional rational Weil-type quadratic self-pairing 2x2 Hodge-index / Cauchy-Schwarz determinant equivalence, Kronecker tensor-power PSD preservation and exact power-tower determinant identity (ad)^k - (b^2)^k with constructive Bernoulli crossing threshold (k*=49), and indefinite signature (1,n)/(2,n) minor obstruction witnesses, paired with an exact-Fraction Python verifier, 18 live kernel-pinned milestone signatures, 4 R5 scientific controls, and 27 adversarial tamper controls.
+
+**Verification.** Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean runs a live 1-to-1 #print axioms sweep across all 435 public declarations (61 axiom-free, 6 [propext], 2 [Quot.sound], 366 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit (742/742 constants, 0 unaudited, 0 forbidden) and 18/18 live kernel-pinned milestone type signatures. verify_nimbus_sheaf.py --standalone --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (3/3 exact-Q scientific oracles, 4/4 R5 scientific controls, 27/27 negative/tamper controls, 0 floats, 0 bare asserts). Pinned at open pull-request head Foundation-0/continuum#39 (63d879bc9f5f831979c5395be2a6a6c1e9ffd991); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Triangular and multivariate Bernstein-Bezier simplices (de Casteljau 1959; Farin 1986; DeRose 1988), classical Vieta and Newton-Girard symmetric polynomial algebra, cellular sheaf Laplacians and sheaf diffusion (Curry 2014; Hansen & Ghrist 2019; Bodnar et al. 2022), Henrici non-normality and pseudospectral transient amplification (Henrici 1962; Trefethen & Embree 2005), Cayley SO(2) rational rotations, and classical Weil positivity / Hodge-index / Stepanov-Bombieri arithmetic geometry (Weil 1940/1948; Stepanov 1969; Bombieri 1974; Connes 1999) are credited prior art. Strict Law-5 finite scope: all theorems in StepanovWeilToy are strictly finite-dimensional rational algebraic results over RatQ (2x2 Gram determinant positivity, finite Kronecker power-tower amplification, and explicit (1,n)/(2,n) indefinite-signature minor obstructions) with zero claim regarding the analytic Riemann Hypothesis, infinite-dimensional adelic automorphic forms, or convergence of infinite period determinants; CellularSheafNormality covers finite-graph rational cellular sheaves and finite-dimensional matrices; NimbusVietaCollapse is derived 100% clean-room under Apache-2.0 with zero copied non-commercial content; RatQ.lean is self-contained under namespace NimbusSheaf with zero full-name collisions across all thirteen sibling continuum packages. No N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/nimbus-sheaf-lean/LICENSE`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/LICENSE)
+- [`packages/nimbus-sheaf-lean/README.md`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/README.md)
+- [`packages/nimbus-sheaf-lean/STAGE1_REPORT.md`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/STAGE1_REPORT.md)
+- [`packages/nimbus-sheaf-lean/STAGE1_VERDICT.json`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/STAGE1_VERDICT.json)
+- [`packages/nimbus-sheaf-lean/lean/NimbusSheaf.lean`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/NimbusSheaf.lean)
+- [`packages/nimbus-sheaf-lean/lean/NimbusSheaf/CellularSheafNormality.lean`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/NimbusSheaf/CellularSheafNormality.lean)
+- [`packages/nimbus-sheaf-lean/lean/NimbusSheaf/NimbusVietaCollapse.lean`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/NimbusSheaf/NimbusVietaCollapse.lean)
+- [`packages/nimbus-sheaf-lean/lean/NimbusSheaf/RatQ.lean`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/NimbusSheaf/RatQ.lean)
+- [`packages/nimbus-sheaf-lean/lean/NimbusSheaf/StepanovWeilToy.lean`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/NimbusSheaf/StepanovWeilToy.lean)
+- [`packages/nimbus-sheaf-lean/lean/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/VerifyAxioms.lean)
+- [`packages/nimbus-sheaf-lean/lean/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/lake-manifest.json)
+- [`packages/nimbus-sheaf-lean/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/lakefile.toml)
+- [`packages/nimbus-sheaf-lean/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/lean-toolchain)
+- [`packages/nimbus-sheaf-lean/verify_nimbus_sheaf.py`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/verify_nimbus_sheaf.py)
 
 ---
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
