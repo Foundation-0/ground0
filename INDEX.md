@@ -1,10 +1,10 @@
 # Ground Zero - Master Index
 
-88 verified public entries - 4,160 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
+89 verified public entries - 4,666 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
 
 All timestamps are the originating commit's author date in ISO-8601 UTC, which is the first-publication timestamp recorded for the result. Committer dates are preserved separately in the provenance metadata. Every commit link below is a full 40-character SHA.
 
-78 of the 88 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 10 are pinned at open pull-request heads and marked pending merge.
+78 of the 89 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 11 are pinned at open pull-request heads and marked pending merge.
 
 ## Chronological index
 
@@ -99,6 +99,7 @@ All timestamps are the originating commit's author date in ISO-8601 UTC, which i
 | `2026-12-02T17:45:52Z` | [Unconditional constructive-real CReal analytic upgrades of SchurSteklov Galois descent and LatticeIsotropy V120/V600/V720 angles (190 pure-Init Lean 4.36.0 declarations) (pending merge)](03-steklov-schur-and-spectral-galois-descent/README.md#schur-lattice-creal-upgrade) | [`03`](03-steklov-schur-and-spectral-galois-descent/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea) | [`preserve/ground0/schur-lattice-creal-upgrade`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/schur-lattice-creal-upgrade) | `N1` | `Lean4` | pending - pull/35/head |
 | `2026-12-02T21:41:44Z` | [Pure-Init bilinear GL(d) gauge obstructions, Vandermonde/periodic Hankel rank lower bounds, and Kronecker Fourier-Walsh PMI spectra (315 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#gl-gauge-theory) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a) | [`preserve/ground0/gl-gauge-theory`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/gl-gauge-theory) | `N1` | `Lean4` | pending - pull/36/head |
 | `2026-12-02T21:41:44Z` | [Pure-Init persistent GPU work-queue safety, bounded EF epoch-drain liveness, 6/6 reachable protocol mutations, and Ampere sm_86 static SASS/PTX auditor (152 pure-Init Lean 4.36.0 declarations) (pending merge)](08-inference-kernels-and-silicon-architectures/README.md#sm86-workqueue-verifier) | [`08`](08-inference-kernels-and-silicon-architectures/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a) | [`preserve/ground0/sm86-workqueue-verifier`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/sm86-workqueue-verifier) | `N1` | `Lean4` | pending - pull/36/head |
+| `2026-12-02T22:08:36Z` | [Pure-Init Kato tangent algebra, Abelian-Higgs Bogomolny bounds, constructive LogModel Pinsker, and continuous/discrete TUR (506 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#pure-init-physics-pack) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`264d4a1741011b8d0b3445c229282136bd86ac73`](https://github.com/Foundation-0/continuum/commit/264d4a1741011b8d0b3445c229282136bd86ac73) | [`preserve/ground0/pure-init-physics-pack`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pure-init-physics-pack) | `N1` | `Lean4` | pending - pull/37/head |
 
 ## Topical index
 
@@ -159,7 +160,7 @@ Directory: [`04-kahler-geometry-bregman-and-pt-krein`](04-kahler-geometry-bregma
 
 ### 05 - Strassen Tensors, Open Systems and Lumpability
 
-Directory: [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tensors-open-systems-and-lumpability/README.md) - 7 entries, 1,010 pure-Init Lean 4.36.0 theorems.
+Directory: [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tensors-open-systems-and-lumpability/README.md) - 8 entries, 1,516 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -170,6 +171,7 @@ Directory: [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tens
 | `2026-12-01T09:43:29Z` | [Strassen asymptotic spectrum certificates and discrete spectral-invariant open-system bath obstructions (292 pure-Init Lean 4.36.0 declarations)](05-strassen-tensors-open-systems-and-lumpability/README.md#strassen-spectrum-dsi) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`df559baf3167ea8a11d01676673445474a88f3d9`](https://github.com/Foundation-0/math0/commit/df559baf3167ea8a11d01676673445474a88f3d9) | [`preserve/ground0/strassen-spectrum-dsi`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/strassen-spectrum-dsi) | `N1` | `Lean4` |
 | `2026-12-02T16:09:06Z` | [Pure-Init neural DAG cumulant sign laws, bilinear gated curl and gauge obstructions (191 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#transverse-dag-smooth-theory) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | [`preserve/ground0/transverse-dag-smooth-theory`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/transverse-dag-smooth-theory) | `N1` | `Lean4` |
 | `2026-12-02T21:41:44Z` | [Pure-Init bilinear GL(d) gauge obstructions, Vandermonde/periodic Hankel rank lower bounds, and Kronecker Fourier-Walsh PMI spectra (315 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#gl-gauge-theory) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a) | [`preserve/ground0/gl-gauge-theory`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/gl-gauge-theory) | `N1` | `Lean4` |
+| `2026-12-02T22:08:36Z` | [Pure-Init Kato tangent algebra, Abelian-Higgs Bogomolny bounds, constructive LogModel Pinsker, and continuous/discrete TUR (506 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#pure-init-physics-pack) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`264d4a1741011b8d0b3445c229282136bd86ac73`](https://github.com/Foundation-0/continuum/commit/264d4a1741011b8d0b3445c229282136bd86ac73) | [`preserve/ground0/pure-init-physics-pack`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pure-init-physics-pack) | `N1` | `Lean4` |
 
 ### 06 - Combinatorics, Quotient LP and Formal Mathematics
 
@@ -275,7 +277,7 @@ All 52 repositories below were confirmed public (`isPrivate == false`) before be
 | [`Foundation-0/aletheia`](https://github.com/Foundation-0/aletheia) | 1 | 1 |
 | [`Foundation-0/bayt-al-hikma`](https://github.com/Foundation-0/bayt-al-hikma) | 1 | 1 |
 | [`Foundation-0/cave-expedition`](https://github.com/Foundation-0/cave-expedition) | 4 | 4 |
-| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 20 | 20 |
+| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 21 | 21 |
 | [`Foundation-0/exoplanets-frontier`](https://github.com/Foundation-0/exoplanets-frontier) | 1 | 1 |
 | [`Foundation-0/f0`](https://github.com/Foundation-0/f0) | 1 | 1 |
 | [`Foundation-0/finite-state-proofs`](https://github.com/Foundation-0/finite-state-proofs) | 1 | 1 |
