@@ -1,10 +1,10 @@
 # Ground Zero - Master Index
 
-84 verified public entries - 3,054 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
+86 verified public entries - 3,693 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
 
 All timestamps are the originating commit's author date in ISO-8601 UTC, which is the first-publication timestamp recorded for the result. Committer dates are preserved separately in the provenance metadata. Every commit link below is a full 40-character SHA.
 
-78 of the 84 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 6 are pinned at open pull-request heads and marked pending merge.
+78 of the 86 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 8 are pinned at open pull-request heads and marked pending merge.
 
 ## Chronological index
 
@@ -94,12 +94,14 @@ All timestamps are the originating commit's author date in ISO-8601 UTC, which i
 | `2026-12-02T16:09:06Z` | [Nonlinear DtN Y-Delta Farkas obstruction, Bruhat-Tits phase transition, global slope injectivity and transverse cumulants (228 pure-Init Lean 4.36.0 declarations) (pending merge)](02-continuum-foundations-and-constructive-limits/README.md#wall-breaker-adelic-dtn) | [`02`](02-continuum-foundations-and-constructive-limits/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | [`preserve/ground0/wall-breaker-adelic-dtn`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/wall-breaker-adelic-dtn) | `N1` | `Lean4` | pending - pull/33/head |
 | `2026-12-02T16:09:16Z` | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#series-parallel-resistance-lean) | [`06`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`4b6a0cca23e8a88b92fae69f5203f6d035671904`](https://github.com/Foundation-0/math0/commit/4b6a0cca23e8a88b92fae69f5203f6d035671904) | [`preserve/ground0/series-parallel-resistance-lean`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/series-parallel-resistance-lean) | `N1` | `Lean4` | pending - pull/76/head |
 | `2026-12-02T16:29:27Z` | [Pure-Init constructive real limits, Maclaurin sine enclosure, Steklov-Riesz and Bruhat-Tits convergence moduli, and two-tier axiom firewall (444 pure-Init Lean 4.36.0 declarations) (pending merge)](02-continuum-foundations-and-constructive-limits/README.md#continuum-core-constructive-limits) | [`02`](02-continuum-foundations-and-constructive-limits/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`82c1ffa8065502ece915cbf0e17d1928134d576f`](https://github.com/Foundation-0/continuum/commit/82c1ffa8065502ece915cbf0e17d1928134d576f) | [`preserve/ground0/continuum-core-constructive-limits`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/continuum-core-constructive-limits) | `N1` | `Lean4` | pending - pull/34/head |
+| `2026-12-02T17:45:52Z` | [Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations) (pending merge)](01-pi-base-polytopes-and-lattices/README.md#lattice-isotropy-v120-four-design) | [`01`](01-pi-base-polytopes-and-lattices/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea) | [`preserve/ground0/lattice-isotropy-v120-four-design`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/lattice-isotropy-v120-four-design) | `N1` | `Lean4` | pending - pull/35/head |
+| `2026-12-02T17:45:52Z` | [Unconditional constructive-real CReal analytic upgrades of SchurSteklov Galois descent and LatticeIsotropy V120/V600/V720 angles (190 pure-Init Lean 4.36.0 declarations) (pending merge)](03-steklov-schur-and-spectral-galois-descent/README.md#schur-lattice-creal-upgrade) | [`03`](03-steklov-schur-and-spectral-galois-descent/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea) | [`preserve/ground0/schur-lattice-creal-upgrade`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/schur-lattice-creal-upgrade) | `N1` | `Lean4` | pending - pull/35/head |
 
 ## Topical index
 
 ### 01 - Pi-Base Polytopes and Lattices
 
-Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md) - 8 entries, 458 pure-Init Lean 4.36.0 theorems.
+Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md) - 9 entries, 907 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -111,6 +113,7 @@ Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattic
 | `2026-11-15T03:53:23Z` | [Continuum CFRP truss homogenization and specific-rigidity limits](01-pi-base-polytopes-and-lattices/README.md#fibral-rigidity-cfrp) | [`aska-physical/fibral-rigidity`](https://github.com/aska-physical/fibral-rigidity) | [`4a6f5bfe9a53888ee94147917f52b337ef0bc40b`](https://github.com/aska-physical/fibral-rigidity/commit/4a6f5bfe9a53888ee94147917f52b337ef0bc40b) | [`preserve/ground0/fibral-rigidity-cfrp`](https://github.com/aska-physical/fibral-rigidity/releases/tag/preserve/ground0/fibral-rigidity-cfrp) | `N1` | `exact-Q` |
 | `2026-12-01T10:02:47Z` | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](01-pi-base-polytopes-and-lattices/README.md#pi-packing-covering-dichotomy) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`d02c95b9885e0f3af26aae043f353433c181da2f`](https://github.com/Foundation-0/continuum/commit/d02c95b9885e0f3af26aae043f353433c181da2f) | [`preserve/ground0/pi-packing-covering-dichotomy`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pi-packing-covering-dichotomy) | `N1` | `Lean4` |
 | `2026-12-02T16:09:06Z` | [Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations) (pending merge)](01-pi-base-polytopes-and-lattices/README.md#coxeter-pi-dichotomy-nonade) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | [`preserve/ground0/coxeter-pi-dichotomy-nonade`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/coxeter-pi-dichotomy-nonade) | `N1` | `Lean4` |
+| `2026-12-02T17:45:52Z` | [Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations) (pending merge)](01-pi-base-polytopes-and-lattices/README.md#lattice-isotropy-v120-four-design) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea) | [`preserve/ground0/lattice-isotropy-v120-four-design`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/lattice-isotropy-v120-four-design) | `N1` | `Lean4` |
 
 ### 02 - Continuum Foundations and Constructive Limits
 
@@ -129,7 +132,7 @@ Directory: [`02-continuum-foundations-and-constructive-limits`](02-continuum-fou
 
 ### 03 - Steklov-Schur and Spectral Galois Descent
 
-Directory: [`03-steklov-schur-and-spectral-galois-descent`](03-steklov-schur-and-spectral-galois-descent/README.md) - 7 entries, 230 pure-Init Lean 4.36.0 theorems.
+Directory: [`03-steklov-schur-and-spectral-galois-descent`](03-steklov-schur-and-spectral-galois-descent/README.md) - 8 entries, 420 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -140,6 +143,7 @@ Directory: [`03-steklov-schur-and-spectral-galois-descent`](03-steklov-schur-and
 | `2026-12-01T01:36:43Z` | [Two-loop omitted-variable Schur defect and orthogonal gauge invariance](03-steklov-schur-and-spectral-galois-descent/README.md#continuum-schur-omitted-gauge-invariance) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`40c5a6ee8e0d467a3efbc15a226673f866544a13`](https://github.com/Foundation-0/continuum/commit/40c5a6ee8e0d467a3efbc15a226673f866544a13) | [`preserve/ground0/continuum-schur-omitted-gauge-invariance`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/continuum-schur-omitted-gauge-invariance) | `N2` | `Lean4` |
 | `2026-12-01T01:52:01Z` | [Taylor-tower AD Schur inertia challenge](03-steklov-schur-and-spectral-galois-descent/README.md#continuum-taylor-ad-schur-inertia) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`eec07fc48c2ace5c7c0ef52526c70aa4925bdccc`](https://github.com/Foundation-0/continuum/commit/eec07fc48c2ace5c7c0ef52526c70aa4925bdccc) | [`preserve/ground0/continuum-taylor-ad-schur-inertia`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/continuum-taylor-ad-schur-inertia) | `N1` | `Lean4` |
 | `2026-12-01T09:10:31Z` | [All-even-N Schur-Steklov-pi Galois descent (230 pure-Init Lean 4.36.0 theorems)](03-steklov-schur-and-spectral-galois-descent/README.md#schur-steklov-galois) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`d12fcf82f43f3469941b46ed742c32fb6355cc4a`](https://github.com/Foundation-0/continuum/commit/d12fcf82f43f3469941b46ed742c32fb6355cc4a) | [`preserve/ground0/schur-steklov-galois`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/schur-steklov-galois) | `N1` | `Lean4` |
+| `2026-12-02T17:45:52Z` | [Unconditional constructive-real CReal analytic upgrades of SchurSteklov Galois descent and LatticeIsotropy V120/V600/V720 angles (190 pure-Init Lean 4.36.0 declarations) (pending merge)](03-steklov-schur-and-spectral-galois-descent/README.md#schur-lattice-creal-upgrade) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea) | [`preserve/ground0/schur-lattice-creal-upgrade`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/schur-lattice-creal-upgrade) | `N1` | `Lean4` |
 
 ### 04 - Kahler Geometry, Bregman and PT-Krein
 
@@ -267,7 +271,7 @@ All 52 repositories below were confirmed public (`isPrivate == false`) before be
 | [`Foundation-0/aletheia`](https://github.com/Foundation-0/aletheia) | 1 | 1 |
 | [`Foundation-0/bayt-al-hikma`](https://github.com/Foundation-0/bayt-al-hikma) | 1 | 1 |
 | [`Foundation-0/cave-expedition`](https://github.com/Foundation-0/cave-expedition) | 4 | 4 |
-| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 16 | 16 |
+| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 18 | 18 |
 | [`Foundation-0/exoplanets-frontier`](https://github.com/Foundation-0/exoplanets-frontier) | 1 | 1 |
 | [`Foundation-0/f0`](https://github.com/Foundation-0/f0) | 1 | 1 |
 | [`Foundation-0/finite-state-proofs`](https://github.com/Foundation-0/finite-state-proofs) | 1 | 1 |
