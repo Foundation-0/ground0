@@ -1,12 +1,12 @@
 # Combinatorics, Quotient LP and Formal Mathematics
 
-> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 16 verified public entries.
+> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 17 verified public entries.
 
 Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 466.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 1,008.**
 
 ## Contents
 
@@ -28,6 +28,7 @@ Every result below is published in its own originating public repository. Ground
 | 14 | [Formal open-problem atlas with axiom verification](#formal-open-problem-atlas) | `2026-12-01T02:02:08Z` | `N1` | `Lean4` |
 | 15 | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems)](#series-parallel-resistance-lean) (pending merge) | `2026-12-02T16:09:16Z` | `N1` | `Lean4` |
 | 16 | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations)](#nimbus-sheaf-lean) (pending merge) | `2026-12-02T23:56:51Z` | `N1` | `Lean4` |
+| 17 | [Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations)](#isp-pure-init) (pending merge) | `2026-12-03T00:42:26Z` | `N1` | `Lean4` |
 
 ---
 
@@ -490,6 +491,44 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/nimbus-sheaf-lean/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/lakefile.toml)
 - [`packages/nimbus-sheaf-lean/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/lean/lean-toolchain)
 - [`packages/nimbus-sheaf-lean/verify_nimbus_sheaf.py`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/verify_nimbus_sheaf.py)
+
+---
+## Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `isp-pure-init`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-03T00:42:26Z`
+- **Author date (UTC):** `2026-12-03T00:42:26Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-03T00:42:26Z`
+- **Originating commit:** [`774595ab27b5b74457477d387fa7394bbfe6c49f`](https://github.com/Foundation-0/continuum/commit/774595ab27b5b74457477d387fa7394bbfe6c49f)
+- **Preservation tag:** [`preserve/ground0/isp-pure-init`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/isp-pure-init)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#40`](https://github.com/Foundation-0/continuum/pull/40), ref `pull/40/head`)
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 542
+
+**Discovery.** Self-contained pure-Init Lean 4.36.0 constructive invariant-subspace, Krylov-obstruction, and unilateral shift operator library across four modules (RatQ 258, InvariantSubspaceLattice 92, CyclicKrylovObstruction 82, ShiftSequenceOperator 110; 542 public declarations including 376 theorems): constructs zero-choice ordered rationals RatQ := Quot PreRat.eqv with finite sums finSum, rational vectors Vec n, matrices Mat m n, inner product dot, squared norm normSq, transpose adjointness, matPow, and polyEvalMat; proves constructive Subspace n and Lat(T) lattice closure (inter, sum, ker(p(T)), im(p(T)), U^perp under T^T, and reducing complements for symmetric T), Lomonosov commutant invariance (S T = T S implies ker(S - lambda I) and im(S - lambda I) are T-invariant), commuting involution projection splitting (Z^2 +- XZ = 2 X^2 E_+-), exact block-triangular reduction and block-diagonal reducing equivalences (P^-1 T P), and rational 2D rotation irreducibility (rotMat2 = [[0,-1],[1,0]] has Lat(rotMat2) = {bot, top} with zero rational 1D or proper invariant subspaces, contrasted with split reflection reflMat2); proves constructive Krylov subspaces K_m(T, v), general 2D and 3D companion/diagonal Cayley-Hamilton, exact 2D and 3D cyclic-vector determinant dichotomies (IsCyclic T v <-> det(krylovMat T v n) != 0), constructive cross-product non-cyclic proper invariant subspace witnesses, and complete nilpotent J_3 unichain lattice classification (4 nested subspaces, no 5th arbitrary subspace U : Subspace 3, finitely-generated disjunction corollary, no invariant complement for span{e_0}), contrasted with 2^3 = 8 coordinate invariant subspaces for normal diag3; and constructs the finitely-supported rational sequence space c_00(Q) (SeqQ := Quot PreSeqQ.eqv) with unilateral right shift R, left shift L, weighted shifts W_w / W_w^*, rank-1 projection P_0, exact adjoint (R^* = L), isometry (||Rx||^2 = ||x||^2), left-inverse / non-invertibility (L o R = id, R o L = I - P_0 != id), rank-1 commutator non-normality ([L, R] = P_0 != 0), Beurling-type strictly descending non-reducing tail invariant chain T_k = im(R^k) with trivial intersection and cyclic vector e_0, and exact finite-support zero-eigenvalue obstructions, paired with an exact-Fraction Python verifier, 31 live kernel-pinned milestone signatures, 4 R5 scientific controls, and 27 adversarial tamper controls.
+
+**Verification.** Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean runs a live 1-to-1 #print axioms sweep across all 542 public declarations (58 axiom-free, 11 [propext], 7 [Quot.sound], 466 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit via env.constants.fold (906/906 constants, 0 unaudited, 0 unexpected, 0 forbidden) and 31/31 live kernel-pinned milestone type signatures. verify_isp_pure_init.py --standalone --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (3/3 exact-Q scientific oracles, 4/4 R5 scientific controls, 27/27 negative/tamper controls = 31/31, 0 floats, 0 bare asserts). Pinned at open pull-request head Foundation-0/continuum#40 (774595ab27b5b74457477d387fa7394bbfe6c49f); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Classical invariant-subspace, operator-theory, Krylov, Jordan, and shift results (Beurling 1949; Aronszajn & Smith 1954; Bernstein & Robinson 1966; Lomonosov 1973; Enflo 1976/1987; Read 1984/1985; Halmos 1967/1982; Radjavi & Rosenthal 1973; Krylov 1931; Trefethen & Embree 2005), Mathlib4's classical Module.End.invtSubmodule infrastructure, and Anthropic's formal-math isp-hilbert-spaces (Lean 4.34.1 + Mathlib + Classical.choice targeting infinite-dimensional complex l^2) are credited prior art. Strict Law-5 finite and c_00(Q) scope: every theorem in ISPPureInit operates strictly within constructive finite-dimensional rational vector spaces (Vec n, Mat m n over RatQ) and the finitely-supported sequence space c_00(Q) (SeqQ := Quot PreSeqQ.eqv) using only {propext, Quot.sound} with zero Classical.choice and zero Mathlib; zero claim is made regarding infinite-dimensional l^2 Hilbert-space completeness, Enflo/Read Banach-space counterexamples, or the Fundamental Theorem of Algebra over C; RatQ.lean is self-contained under namespace ISPPureInit with zero full-name collisions across all fourteen sibling continuum packages. No N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/isp-pure-init/LICENSE`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/LICENSE)
+- [`packages/isp-pure-init/README.md`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/README.md)
+- [`packages/isp-pure-init/STAGE1_REPORT.md`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/STAGE1_REPORT.md)
+- [`packages/isp-pure-init/STAGE1_VERDICT.json`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/STAGE1_VERDICT.json)
+- [`packages/isp-pure-init/lean/ISPPureInit.lean`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/ISPPureInit.lean)
+- [`packages/isp-pure-init/lean/ISPPureInit/CyclicKrylovObstruction.lean`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/ISPPureInit/CyclicKrylovObstruction.lean)
+- [`packages/isp-pure-init/lean/ISPPureInit/InvariantSubspaceLattice.lean`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/ISPPureInit/InvariantSubspaceLattice.lean)
+- [`packages/isp-pure-init/lean/ISPPureInit/RatQ.lean`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/ISPPureInit/RatQ.lean)
+- [`packages/isp-pure-init/lean/ISPPureInit/ShiftSequenceOperator.lean`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/ISPPureInit/ShiftSequenceOperator.lean)
+- [`packages/isp-pure-init/lean/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/VerifyAxioms.lean)
+- [`packages/isp-pure-init/lean/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/lake-manifest.json)
+- [`packages/isp-pure-init/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/lakefile.toml)
+- [`packages/isp-pure-init/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/lean/lean-toolchain)
+- [`packages/isp-pure-init/verify_isp_pure_init.py`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/verify_isp_pure_init.py)
 
 ---
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).

@@ -1,10 +1,10 @@
 # Ground Zero - Master Index
 
-91 verified public entries - 5,501 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
+92 verified public entries - 6,043 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
 
 All timestamps are the originating commit's author date in ISO-8601 UTC, which is the first-publication timestamp recorded for the result. Committer dates are preserved separately in the provenance metadata. Every commit link below is a full 40-character SHA.
 
-78 of the 91 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 13 are pinned at open pull-request heads and marked pending merge.
+78 of the 92 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 14 are pinned at open pull-request heads and marked pending merge.
 
 ## Chronological index
 
@@ -102,6 +102,7 @@ All timestamps are the originating commit's author date in ISO-8601 UTC, which i
 | `2026-12-02T22:08:36Z` | [Pure-Init Kato tangent algebra, Abelian-Higgs Bogomolny bounds, constructive LogModel Pinsker, and continuous/discrete TUR (506 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#pure-init-physics-pack) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`264d4a1741011b8d0b3445c229282136bd86ac73`](https://github.com/Foundation-0/continuum/commit/264d4a1741011b8d0b3445c229282136bd86ac73) | [`preserve/ground0/pure-init-physics-pack`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pure-init-physics-pack) | `N1` | `Lean4` | pending - pull/37/head |
 | `2026-12-02T23:27:14Z` | [Pure-Init non-ergodic belief-simplex regrouping, affine-bias SAE collapse, prefix-KV attention bypass, and periodic harmonic quantization warp (400 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#polymer-lean) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`963f68850683ffd0dfed56f55f84a14731adff23`](https://github.com/Foundation-0/continuum/commit/963f68850683ffd0dfed56f55f84a14731adff23) | [`preserve/ground0/polymer-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/polymer-lean) | `N1` | `Lean4` | pending - pull/38/head |
 | `2026-12-02T23:56:51Z` | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#nimbus-sheaf-lean) | [`06`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`63d879bc9f5f831979c5395be2a6a6c1e9ffd991`](https://github.com/Foundation-0/continuum/commit/63d879bc9f5f831979c5395be2a6a6c1e9ffd991) | [`preserve/ground0/nimbus-sheaf-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/nimbus-sheaf-lean) | `N1` | `Lean4` | pending - pull/39/head |
+| `2026-12-03T00:42:26Z` | [Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#isp-pure-init) | [`06`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`774595ab27b5b74457477d387fa7394bbfe6c49f`](https://github.com/Foundation-0/continuum/commit/774595ab27b5b74457477d387fa7394bbfe6c49f) | [`preserve/ground0/isp-pure-init`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/isp-pure-init) | `N1` | `Lean4` | pending - pull/40/head |
 
 ## Topical index
 
@@ -178,7 +179,7 @@ Directory: [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tens
 
 ### 06 - Combinatorics, Quotient LP and Formal Mathematics
 
-Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) - 16 entries, 466 pure-Init Lean 4.36.0 theorems.
+Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) - 17 entries, 1,008 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -198,6 +199,7 @@ Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinator
 | `2026-12-01T02:02:08Z` | [Formal open-problem atlas with axiom verification](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#formal-open-problem-atlas) | [`Foundation-0/cave-expedition`](https://github.com/Foundation-0/cave-expedition) | [`4ae533e541440c2a7551d7a9cb44c7a08dc2c44b`](https://github.com/Foundation-0/cave-expedition/commit/4ae533e541440c2a7551d7a9cb44c7a08dc2c44b) | [`preserve/ground0/formal-open-problem-atlas`](https://github.com/Foundation-0/cave-expedition/releases/tag/preserve/ground0/formal-open-problem-atlas) | `N1` | `Lean4` |
 | `2026-12-02T16:09:16Z` | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#series-parallel-resistance-lean) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`4b6a0cca23e8a88b92fae69f5203f6d035671904`](https://github.com/Foundation-0/math0/commit/4b6a0cca23e8a88b92fae69f5203f6d035671904) | [`preserve/ground0/series-parallel-resistance-lean`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/series-parallel-resistance-lean) | `N1` | `Lean4` |
 | `2026-12-02T23:56:51Z` | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#nimbus-sheaf-lean) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`63d879bc9f5f831979c5395be2a6a6c1e9ffd991`](https://github.com/Foundation-0/continuum/commit/63d879bc9f5f831979c5395be2a6a6c1e9ffd991) | [`preserve/ground0/nimbus-sheaf-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/nimbus-sheaf-lean) | `N1` | `Lean4` |
+| `2026-12-03T00:42:26Z` | [Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#isp-pure-init) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`774595ab27b5b74457477d387fa7394bbfe6c49f`](https://github.com/Foundation-0/continuum/commit/774595ab27b5b74457477d387fa7394bbfe6c49f) | [`preserve/ground0/isp-pure-init`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/isp-pure-init) | `N1` | `Lean4` |
 
 ### 07 - Hyperspheric Geometry and Quantization
 
