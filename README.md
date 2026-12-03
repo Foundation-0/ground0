@@ -8,17 +8,18 @@ Ground Zero hosts no research of its own. It indexes work that is already public
 
 | Measure | Count |
 | --- | ---: |
-| Verified public breakthroughs indexed | **83** |
-| Pure-Init Lean 4.36.0 theorems indexed | **2,610** |
+| Verified public breakthroughs indexed | **84** |
+| Pure-Init Lean 4.36.0 theorems indexed | **3,054** |
 | Topic directories | 11 |
 | Originating public repositories | 52 |
 | Originating organizations | 6 |
-| Annotated preservation tags | 83 |
-| Novelty tiers | `N1` x 70, `N2` x 13 |
+| Annotated preservation tags | 84 |
+| Novelty tiers | `N1` x 71, `N2` x 13 |
 
-The 2,610 indexed declarations are kernel-checked in Lean 4.36.0 with **no Mathlib and no external Lake packages**: every declaration depends on at most `[propext, Quot.sound]`, with zero `sorryAx` and zero `Classical.choice`. They are distributed across ten packages:
+The 3,054 indexed declarations are kernel-checked in Lean 4.36.0 with **no Mathlib and no external Lake packages**: every declaration depends on at most `[propext, Quot.sound]`, with zero `sorryAx` and zero `Classical.choice`. They are distributed across eleven packages:
 
 - **212** - [`boltzmann-lumpability-metashield`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/formal-claims-audit`
+- **444** - [`continuum-core-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md) in `Foundation-0/continuum` (pending merge)
 - **255** - [`coxeter-pi-dichotomy-nonade`](01-pi-base-polytopes-and-lattices/README.md) in `Foundation-0/continuum` (pending merge)
 - **266** - [`kahler-schur-ptkrein`](04-kahler-geometry-bregman-and-pt-krein/README.md) in `Foundation-0/continuum`
 - **203** - [`pi-packing-covering-dichotomy`](01-pi-base-polytopes-and-lattices/README.md) in `Foundation-0/continuum`
@@ -31,7 +32,7 @@ The 2,610 indexed declarations are kernel-checked in Lean 4.36.0 with **no Mathl
 
 ### Publication state of the theorem packages
 
-Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in their originating repositories, each anchored at its merged `main` commit. Five additional theorem packages (`1,407` net distinct declarations; `trig-creal-niven-engine` incorporates and supersedes the earlier 416-declaration Pisot-period baseline with zero double-counting) are anchored at their audited **open pull-request heads** (`pull-request-head-pending-merge`) with Layer 2 annotated tags and Layer 3 anchor comments in place. Overall, 78 of 83 entries are published on `main` and 5 are pinned at open pull-request heads.
+Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in their originating repositories, each anchored at its merged `main` commit. Six additional theorem packages (`1,851` net distinct declarations; `trig-creal-niven-engine` incorporates and supersedes the earlier 416-declaration Pisot-period baseline with zero double-counting) are anchored at their audited **open pull-request heads** (`pull-request-head-pending-merge`) with Layer 2 annotated tags and Layer 3 anchor comments in place. Overall, 78 of 84 entries are published on `main` and 6 are pinned at open pull-request heads.
 
 | Package | Pull request | Anchored commit | State |
 | --- | --- | --- | --- |
@@ -40,20 +41,21 @@ Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in 
 | `pi-packing-covering-dichotomy` | [Foundation-0/continuum#32](https://github.com/Foundation-0/continuum/pull/32) | [`d02c95b9885e0f3af26aae043f353433c181da2f`](https://github.com/Foundation-0/continuum/commit/d02c95b9885e0f3af26aae043f353433c181da2f) | on `main` |
 | `schur-steklov-galois` | [Foundation-0/continuum#30](https://github.com/Foundation-0/continuum/pull/30) | [`d12fcf82f43f3469941b46ed742c32fb6355cc4a`](https://github.com/Foundation-0/continuum/commit/d12fcf82f43f3469941b46ed742c32fb6355cc4a) | on `main` |
 | `strassen-spectrum-dsi` | [Foundation-0/math0#74](https://github.com/Foundation-0/math0/pull/74) | [`df559baf3167ea8a11d01676673445474a88f3d9`](https://github.com/Foundation-0/math0/commit/df559baf3167ea8a11d01676673445474a88f3d9) | on `main` |
+| `continuum-core-constructive-limits` | [Foundation-0/continuum#34](https://github.com/Foundation-0/continuum/pull/34) | [`82c1ffa8065502ece915cbf0e17d1928134d576f`](https://github.com/Foundation-0/continuum/commit/82c1ffa8065502ece915cbf0e17d1928134d576f) | pending (`pull/34/head`) |
 | `coxeter-pi-dichotomy-nonade` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
 | `series-parallel-resistance-lean` | [Foundation-0/math0#76](https://github.com/Foundation-0/math0/pull/76) | [`4b6a0cca23e8a88b92fae69f5203f6d035671904`](https://github.com/Foundation-0/math0/commit/4b6a0cca23e8a88b92fae69f5203f6d035671904) | pending (`pull/76/head`) |
 | `transverse-dag-smooth-theory` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
 | `trig-creal-niven-engine` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
 | `wall-breaker-adelic-dtn` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
 
-Each merged package landed by squash, so its annotated `preserve/ground0/<slug>` tag pins the merged `main` commit recorded above; the five pending packages are pinned at their audited pull-request heads and carry annotated `preserve/ground0/<slug>` tags and `PRESERVATION ANCHOR` commit comments so their permalinks remain permanently recoverable.
+Each merged package landed by squash, so its annotated `preserve/ground0/<slug>` tag pins the merged `main` commit recorded above; the six pending packages are pinned at their audited pull-request heads and carry annotated `preserve/ground0/<slug>` tags and `PRESERVATION ANCHOR` commit comments so their permalinks remain permanently recoverable.
 
 ## Topic directory
 
 | Topic | Scope | Entries | Theorems |
 | --- | --- | ---: | ---: |
 | [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md)<br>**Pi-Base Polytopes and Lattices** | Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate. | 8 | 458 |
-| [`02-continuum-foundations-and-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md)<br>**Continuum Foundations and Constructive Limits** | Foundational continuum results and their constructive limits: invariant tables, shadow dualities, curvature-triad crossovers and exact positive-definiteness certificates. | 7 | 930 |
+| [`02-continuum-foundations-and-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md)<br>**Continuum Foundations and Constructive Limits** | Foundational continuum results and their constructive limits: invariant tables, shadow dualities, curvature-triad crossovers and exact positive-definiteness certificates. | 8 | 1,374 |
 | [`03-steklov-schur-and-spectral-galois-descent`](03-steklov-schur-and-spectral-galois-descent/README.md)<br>**Steklov-Schur and Spectral Galois Descent** | Steklov and Schur-complement analysis, spectral inertia envelopes, and the algebraic Galois-descent classification of odd-harmonic coupling rings. | 7 | 230 |
 | [`04-kahler-geometry-bregman-and-pt-krein`](04-kahler-geometry-bregman-and-pt-krein/README.md)<br>**Kahler Geometry, Bregman and PT-Krein** | Kahler and Bregman geometry, exact Hermitian positivity certificates, and PT-symmetric Krein-space phase structure. | 2 | 266 |
 | [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tensors-open-systems-and-lumpability/README.md)<br>**Strassen Tensors, Open Systems and Lumpability** | Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants. | 6 | 695 |
@@ -81,7 +83,7 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 ## Reading the record
 
 - [`INDEX.md`](INDEX.md) - master chronological and topical index.
-- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 83 entries.
+- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 84 entries.
 - `<topic>/PROVENANCE.json` - per-topic machine-readable metadata.
 - `<topic>/README.md` - per-result narrative, verification detail and key-file permalinks.
 
@@ -91,7 +93,7 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 | --- | --- |
 | `C11` | compiled and executed C11 reference implementation (4 entries) |
 | `CUDA` | measured on GPU hardware (5 entries) |
-| `Lean4` | machine-checked by the Lean kernel (32 entries) |
+| `Lean4` | machine-checked by the Lean kernel (33 entries) |
 | `empirical` | measured against real-world data or instrumentation (9 entries) |
 | `exact-Q` | exact rational / integer certificate, no floating point (24 entries) |
 | `methodology` | documented, replayable process rather than a numeric oracle (9 entries) |
@@ -114,7 +116,7 @@ The Ground Zero ledger itself - its index text, metadata and verification toolin
 - `UNDECLARED` - GitHub reports no license for the originating repository. No reuse permission is implied; consult the repository and its authors.
 - `NOASSERTION` - GitHub detected a license file it could not map to a single SPDX identifier. Read the file at the pinned commit.
 
-The ten theorem packages ship their own `LICENSE` inside the package directory, and the first four also ship an `ATTRIBUTION.md`; those files, pinned at the originating commit, govern the packages.
+The eleven theorem packages ship their own `LICENSE` inside the package directory, and the first four also ship an `ATTRIBUTION.md`; those files, pinned at the originating commit, govern the packages.
 
 ## Verification
 

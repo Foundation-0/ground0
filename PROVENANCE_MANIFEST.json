@@ -649,6 +649,74 @@
       "verification_summary": "Lean 4.36.0 pure Init (lake-manifest.json packages: []); lake build RC=0 with 0 errors and 0 warnings. VerifyAxioms.lean runs a live #print axioms audit across all 228 public declarations: 146 axiom-free, 18 [propext], and 64 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). Pinned at open pull-request head Foundation-0/continuum#33 (0994c4c7fe93b0b28c472fd537c94f9ef9f7736c); pending merge."
     },
     {
+      "author_date_utc": "2026-12-02T16:29:27Z",
+      "committer_date_utc": "2026-12-02T16:29:27Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/CONTINUUM_CORE_RECEIPT.md",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/LICENSE",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/README.md",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/analytic-bridge/BRIDGE_SPEC.md",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/analytic-bridge/README.md",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/analytic-bridge/TIER1_MANIFEST.json",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/analytic-bridge/lakefile.toml.spec",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/analytic-bridge/lean-toolchain",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/ContinuumCore.lean",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/ContinuumCore/ConstructiveReal.lean",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/ContinuumCore/ContinuumBridge.lean",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/ContinuumCore/RatQ.lean",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/ContinuumCore/SinEnclosure.lean",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/VerifyAxioms.lean",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/continuum_core_gate.py",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/lake-manifest.json",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/lakefile.toml",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/lean-toolchain",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/test_continuum_core_gate.py",
+        "https://github.com/Foundation-0/continuum/blob/82c1ffa8065502ece915cbf0e17d1928134d576f/packages/continuum-core/core/verify_continuum_core.py"
+      ],
+      "key_files": [
+        "packages/continuum-core/CONTINUUM_CORE_RECEIPT.md",
+        "packages/continuum-core/LICENSE",
+        "packages/continuum-core/README.md",
+        "packages/continuum-core/analytic-bridge/BRIDGE_SPEC.md",
+        "packages/continuum-core/analytic-bridge/README.md",
+        "packages/continuum-core/analytic-bridge/TIER1_MANIFEST.json",
+        "packages/continuum-core/analytic-bridge/lakefile.toml.spec",
+        "packages/continuum-core/analytic-bridge/lean-toolchain",
+        "packages/continuum-core/core/ContinuumCore.lean",
+        "packages/continuum-core/core/ContinuumCore/ConstructiveReal.lean",
+        "packages/continuum-core/core/ContinuumCore/ContinuumBridge.lean",
+        "packages/continuum-core/core/ContinuumCore/RatQ.lean",
+        "packages/continuum-core/core/ContinuumCore/SinEnclosure.lean",
+        "packages/continuum-core/core/VerifyAxioms.lean",
+        "packages/continuum-core/core/continuum_core_gate.py",
+        "packages/continuum-core/core/lake-manifest.json",
+        "packages/continuum-core/core/lakefile.toml",
+        "packages/continuum-core/core/lean-toolchain",
+        "packages/continuum-core/core/test_continuum_core_gate.py",
+        "packages/continuum-core/core/verify_continuum_core.py"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "pull-request-head-pending-merge",
+      "novelty_scope": "Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Moore interval arithmetic (1966), Bishop modulated constructive reals (1967), Madhava-Gregory-Leibniz arctangent and sine Maclaurin series, Machin's formula (1706), Archimedes' pi bracket, Euler-Steklov asymptotics, Bruhat-Tits Schur recurrences, Kemeny-Snell strong Markov lumpability (1976), Lagrange-Plucker / Provost-Vallee QGT identities, and existing classical/Mathlib numerical packages (Mathlib Real/CauSeq, LeanCert, ComputableReal, Coq CoRN/CoqInterval) are credited prior art. Honest boundaries: inside core/, pi denotes the constructive Machin rational interval tower (equivalence with classical Real.pi and Real.sin is deferred to the isolated specification-only analytic-bridge/ blueprint, which contains zero Lean files claiming live Mathlib compilation); ImportGraph in ContinuumBridge.lean models the one-way import policy formally while continuum_core_gate.py enforces actual source imports externally; zero double-counting with sibling packages. No N2 claim is made.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "82c1ffa8065502ece915cbf0e17d1928134d576f",
+      "origin_commit_url": "https://github.com/Foundation-0/continuum/commit/82c1ffa8065502ece915cbf0e17d1928134d576f",
+      "origin_ref": "pull/34/head",
+      "origin_repo": "Foundation-0/continuum",
+      "original_published_utc": "2026-12-02T16:29:27Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/continuum-core-constructive-limits",
+      "preservation_tag_url": "https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/continuum-core-constructive-limits",
+      "pull_request_url": "https://github.com/Foundation-0/continuum/pull/34",
+      "slug": "continuum-core-constructive-limits",
+      "summary": "Self-contained pure-Init Lean 4.36.0 constructive continuum foundation across four library modules (RatQ 213, ConstructiveReal 122, SinEnclosure 18, ContinuumBridge 91; 444 public declarations total): builds quotient ordered field RatQ with Bool-lifted decidability, computable ceilNat, Bishop epsilon-squeeze, and Bernoulli inequality; exact 4-corner RatInterval arithmetic, modulated Bishop RegReal/CReal, and a nested Machin pi interval tower proving Archimedes 223/71 < lo, hi < 22/7 and 5-digit bounds; constructive Maclaurin sine (sinTerm, sinPartial, sinReg), alternating enclosure sinPartial_bracket, steklovCouplingAt_mem, and steklov_coupling_converges_constructive with explicit computable modulus steklovModulus; Bruhat-Tits Schur recurrence convergence modulus (bruhatModulus) and critical pinch divergence; unified non-vacuous ContinuumTower and RegimeCertificate across 7 observer categories and 4 limit regimes; formal AxiomTier/ImportGraph two-tier firewall model; N=10 and V120 quadratic irrationality obstructions, D4 fourth-moment isotropy, 2D Plucker SOS, Krein boost invariance, and all-k induction for 2-block Markov lumpability (two_block_markov_lumpability_exact), paired with a zero-shared-code exact-Fraction Python oracle, mutation-hardened gate, and isolated specification-only Tier-1 companion blueprint.",
+      "theorem_count": 444,
+      "title": "Pure-Init constructive real limits, Maclaurin sine enclosure, Steklov-Riesz and Bruhat-Tits convergence moduli, and two-tier axiom firewall (444 pure-Init Lean 4.36.0 declarations)",
+      "topic_folder": "02-continuum-foundations-and-constructive-limits",
+      "verification_summary": "Lean 4.36.0 pure Init (core/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 with 0 errors and 0 warnings. core/VerifyAxioms.lean executes a live 1-for-1 #print axioms audit across all 444 public declarations: 40 axiom-free, 18 [propext], 1 [Quot.sound], and 385 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). core/verify_continuum_core.py passes byte-identically across -I -B, -I -O -B, and -I -B -W error (14/14 deep negative controls caught, exact 444-decl name-set and import-graph parity), and uncapped mutation testing on core/continuum_core_gate.py via core/test_continuum_core_gate.py kills 176/176 mutants (100.0%, 0 survivors). Pinned at open pull-request head Foundation-0/continuum#34 (82c1ffa8065502ece915cbf0e17d1928134d576f); pending merge."
+    },
+    {
       "author_date_utc": "2026-11-21T00:01:39Z",
       "committer_date_utc": "2026-11-21T00:01:39Z",
       "key_file_permalinks": [
@@ -3175,18 +3243,18 @@
       "verification_summary": "Records four empirical tomography and cave-shadow falsification arcs alongside exact zero-float Z/Q operators for natural-pattern error feedback. Verified by a CPU-only pure-stdlib offline verifier and receipt."
     }
   ],
-  "entry_count": 83,
-  "generated_at_utc": "2026-12-02T16:12:47Z",
+  "entry_count": 84,
+  "generated_at_utc": "2026-12-02T16:33:00Z",
   "ledger_license": "Apache-2.0",
   "ledger_repo": "Foundation-0/ground0",
   "novelty_tier_counts": {
-    "N1": 70,
+    "N1": 71,
     "N2": 13
   },
   "oracle_type_counts": {
     "C11": 4,
     "CUDA": 5,
-    "Lean4": 32,
+    "Lean4": 33,
     "empirical": 9,
     "exact-Q": 24,
     "methodology": 9
@@ -3254,7 +3322,7 @@
     "siliconcordat/mde"
   ],
   "schema": "ground0-provenance-manifest/1",
-  "theorem_count_total": 2610,
+  "theorem_count_total": 3054,
   "topic_count": 11,
   "topics": [
     {
@@ -3264,9 +3332,9 @@
       "title": "Pi-Base Polytopes and Lattices"
     },
     {
-      "entry_count": 7,
+      "entry_count": 8,
       "folder": "02-continuum-foundations-and-constructive-limits",
-      "theorem_count": 930,
+      "theorem_count": 1374,
       "title": "Continuum Foundations and Constructive Limits"
     },
     {
