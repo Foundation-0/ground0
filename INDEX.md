@@ -1,10 +1,10 @@
 # Ground Zero - Master Index
 
-90 verified public entries - 5,066 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
+91 verified public entries - 5,501 pure-Init Lean 4.36.0 theorems - 52 originating public repositories.
 
 All timestamps are the originating commit's author date in ISO-8601 UTC, which is the first-publication timestamp recorded for the result. Committer dates are preserved separately in the provenance metadata. Every commit link below is a full 40-character SHA.
 
-78 of the 90 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 12 are pinned at open pull-request heads and marked pending merge.
+78 of the 91 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 13 are pinned at open pull-request heads and marked pending merge.
 
 ## Chronological index
 
@@ -101,6 +101,7 @@ All timestamps are the originating commit's author date in ISO-8601 UTC, which i
 | `2026-12-02T21:41:44Z` | [Pure-Init persistent GPU work-queue safety, bounded EF epoch-drain liveness, 6/6 reachable protocol mutations, and Ampere sm_86 static SASS/PTX auditor (152 pure-Init Lean 4.36.0 declarations) (pending merge)](08-inference-kernels-and-silicon-architectures/README.md#sm86-workqueue-verifier) | [`08`](08-inference-kernels-and-silicon-architectures/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a) | [`preserve/ground0/sm86-workqueue-verifier`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/sm86-workqueue-verifier) | `N1` | `Lean4` | pending - pull/36/head |
 | `2026-12-02T22:08:36Z` | [Pure-Init Kato tangent algebra, Abelian-Higgs Bogomolny bounds, constructive LogModel Pinsker, and continuous/discrete TUR (506 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#pure-init-physics-pack) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`264d4a1741011b8d0b3445c229282136bd86ac73`](https://github.com/Foundation-0/continuum/commit/264d4a1741011b8d0b3445c229282136bd86ac73) | [`preserve/ground0/pure-init-physics-pack`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pure-init-physics-pack) | `N1` | `Lean4` | pending - pull/37/head |
 | `2026-12-02T23:27:14Z` | [Pure-Init non-ergodic belief-simplex regrouping, affine-bias SAE collapse, prefix-KV attention bypass, and periodic harmonic quantization warp (400 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#polymer-lean) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`963f68850683ffd0dfed56f55f84a14731adff23`](https://github.com/Foundation-0/continuum/commit/963f68850683ffd0dfed56f55f84a14731adff23) | [`preserve/ground0/polymer-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/polymer-lean) | `N1` | `Lean4` | pending - pull/38/head |
+| `2026-12-02T23:56:51Z` | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#nimbus-sheaf-lean) | [`06`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`63d879bc9f5f831979c5395be2a6a6c1e9ffd991`](https://github.com/Foundation-0/continuum/commit/63d879bc9f5f831979c5395be2a6a6c1e9ffd991) | [`preserve/ground0/nimbus-sheaf-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/nimbus-sheaf-lean) | `N1` | `Lean4` | pending - pull/39/head |
 
 ## Topical index
 
@@ -177,7 +178,7 @@ Directory: [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tens
 
 ### 06 - Combinatorics, Quotient LP and Formal Mathematics
 
-Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) - 15 entries, 31 pure-Init Lean 4.36.0 theorems.
+Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) - 16 entries, 466 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -196,6 +197,7 @@ Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinator
 | `2026-11-28T20:30:25Z` | [Minimal P4-blowup spectral refuters and chromatic log-concavity failures](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#math0-spectral-combinatorial-witnesses) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`58dfe2710f6a68ceed9642595564ab405cacd4f9`](https://github.com/Foundation-0/math0/commit/58dfe2710f6a68ceed9642595564ab405cacd4f9) | [`preserve/ground0/math0-spectral-combinatorial-witnesses`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/math0-spectral-combinatorial-witnesses) | `N2` | `exact-Q` |
 | `2026-12-01T02:02:08Z` | [Formal open-problem atlas with axiom verification](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#formal-open-problem-atlas) | [`Foundation-0/cave-expedition`](https://github.com/Foundation-0/cave-expedition) | [`4ae533e541440c2a7551d7a9cb44c7a08dc2c44b`](https://github.com/Foundation-0/cave-expedition/commit/4ae533e541440c2a7551d7a9cb44c7a08dc2c44b) | [`preserve/ground0/formal-open-problem-atlas`](https://github.com/Foundation-0/cave-expedition/releases/tag/preserve/ground0/formal-open-problem-atlas) | `N1` | `Lean4` |
 | `2026-12-02T16:09:16Z` | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#series-parallel-resistance-lean) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`4b6a0cca23e8a88b92fae69f5203f6d035671904`](https://github.com/Foundation-0/math0/commit/4b6a0cca23e8a88b92fae69f5203f6d035671904) | [`preserve/ground0/series-parallel-resistance-lean`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/series-parallel-resistance-lean) | `N1` | `Lean4` |
+| `2026-12-02T23:56:51Z` | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#nimbus-sheaf-lean) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`63d879bc9f5f831979c5395be2a6a6c1e9ffd991`](https://github.com/Foundation-0/continuum/commit/63d879bc9f5f831979c5395be2a6a6c1e9ffd991) | [`preserve/ground0/nimbus-sheaf-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/nimbus-sheaf-lean) | `N1` | `Lean4` |
 
 ### 07 - Hyperspheric Geometry and Quantization
 
@@ -279,7 +281,7 @@ All 52 repositories below were confirmed public (`isPrivate == false`) before be
 | [`Foundation-0/aletheia`](https://github.com/Foundation-0/aletheia) | 1 | 1 |
 | [`Foundation-0/bayt-al-hikma`](https://github.com/Foundation-0/bayt-al-hikma) | 1 | 1 |
 | [`Foundation-0/cave-expedition`](https://github.com/Foundation-0/cave-expedition) | 4 | 4 |
-| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 22 | 22 |
+| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 23 | 23 |
 | [`Foundation-0/exoplanets-frontier`](https://github.com/Foundation-0/exoplanets-frontier) | 1 | 1 |
 | [`Foundation-0/f0`](https://github.com/Foundation-0/f0) | 1 | 1 |
 | [`Foundation-0/finite-state-proofs`](https://github.com/Foundation-0/finite-state-proofs) | 1 | 1 |
