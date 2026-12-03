@@ -1,10 +1,12 @@
 # Combinatorics, Quotient LP and Formal Mathematics
 
-> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 14 verified public entries.
+> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 15 verified public entries.
 
 Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
+
+**Pure-Init Lean 4.36.0 theorems in this topic: 31.**
 
 ## Contents
 
@@ -24,6 +26,7 @@ Every result below is published in its own originating public repository. Ground
 | 12 | [Sub-million affine AG(4,q) Z-polynomial log-concavity counterexamples](#math0-ag4q-z-polynomial-counterexamples) | `2026-11-27T03:55:13Z` | `N2` | `Lean4` |
 | 13 | [Minimal P4-blowup spectral refuters and chromatic log-concavity failures](#math0-spectral-combinatorial-witnesses) | `2026-11-28T20:30:25Z` | `N2` | `exact-Q` |
 | 14 | [Formal open-problem atlas with axiom verification](#formal-open-problem-atlas) | `2026-12-01T02:02:08Z` | `N1` | `Lean4` |
+| 15 | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems)](#series-parallel-resistance-lean) (pending merge) | `2026-12-02T16:09:16Z` | `N1` | `Lean4` |
 
 ---
 
@@ -418,6 +421,38 @@ Every result below is published in its own originating public repository. Ground
 ---
 
 
+## Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems)
+
+- **Slug:** `series-parallel-resistance-lean`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T16:09:16Z`
+- **Author date (UTC):** `2026-12-02T16:09:16Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T16:09:16Z`
+- **Originating commit:** [`4b6a0cca23e8a88b92fae69f5203f6d035671904`](https://github.com/Foundation-0/math0/commit/4b6a0cca23e8a88b92fae69f5203f6d035671904)
+- **Preservation tag:** [`preserve/ground0/series-parallel-resistance-lean`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/series-parallel-resistance-lean)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/math0`](https://github.com/Foundation-0/math0) (public)
+- **Publication state:** pending merge ([`Foundation-0/math0#76`](https://github.com/Foundation-0/math0/pull/76), ref `pull/76/head`)
+- **Originating license (SPDX):** `MIT`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 31
+
+**Discovery.** Pure-Init formalization of exact positive-rational effective resistance on finite AND-OR series-parallel trees (PosRat cross-multiplied Nat numerator/denominator pairs, zero division or floating point): order laws, series and parallel commutativity and associativity, strict parallel gain and series dominance, Thomson-Rayleigh monotonicity on arbitrary RTree instances (effRes_mono), strict back-pressure / discrete Lyapunov propagation, and Physarum channel-addition and leaf-erosion strict descent.
+
+**Verification.** Lean 4.36.0 pure Init (lake-manifest.json packages: []); lake build RC=0 with 0 errors and 0 warnings. VerifyAxioms.lean runs a live #print axioms audit across all 31 exported theorems: 6 axiom-free and 25 [propext] only (0 Classical.choice, 0 Quot.sound, 0 sorryAx, 0 Lean.ofReduceBool, 0 Lean.trustCompiler). test_series_parallel_resistance.py replays an independent fractions.Fraction oracle across 50 seeded random AND-OR trees plus live kernel negative controls under python3 -I -B, -I -O -B and -I -B -W error. Pinned at open pull-request head Foundation-0/math0#76 (4b6a0cca23e8a88b92fae69f5203f6d035671904); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Classical series/parallel laws, Thomson's (1848) minimum-dissipation principle, Rayleigh monotonicity (1877; Doyle & Snell 1984), Physarum dynamics (Tero et al. 2007; Bonifaci et al. 2012; Straszak & Vishnoi 2016), and Mathlib-based classical Lean random-walk formalizations are credited prior art. Contribution is a self-contained zero-Mathlib, zero-Classical.choice exact-Nat constructive formalization with strict back-pressure and erosion descent. Scope is strictly finite series-parallel trees (no shared-node DAGs or general graphs); no N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/series-parallel-resistance-lean/LICENSE`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/LICENSE)
+- [`packages/series-parallel-resistance-lean/README.md`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/README.md)
+- [`packages/series-parallel-resistance-lean/SeriesParallelResistance.lean`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/SeriesParallelResistance.lean)
+- [`packages/series-parallel-resistance-lean/VerifyAxioms.lean`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/VerifyAxioms.lean)
+- [`packages/series-parallel-resistance-lean/lake-manifest.json`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/lake-manifest.json)
+- [`packages/series-parallel-resistance-lean/lakefile.toml`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/lakefile.toml)
+- [`packages/series-parallel-resistance-lean/lean-toolchain`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/lean-toolchain)
+- [`packages/series-parallel-resistance-lean/test_series_parallel_resistance.py`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/test_series_parallel_resistance.py)
+
+---
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
 Back to the [master index](../INDEX.md).
