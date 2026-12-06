@@ -77,6 +77,8 @@ jobs:
           - vehicle-operators-v1-lean
           - f1-hypercar-operators-v1-lean
           - aero-maritime-operators-v1-lean
+          - omni-roller-operators-v1-lean
+          - platonic-wsp-interp-lean
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
