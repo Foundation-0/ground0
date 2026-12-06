@@ -1,0 +1,9 @@
+name = "gw-pcwsc-cocycle-v1"
+version = "0.1.0"
+defaultTargets = ["GwPcwscCocycle", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "GwPcwscCocycle"
+
+[[lean_lib]]
+name = "VerifyAxioms"
