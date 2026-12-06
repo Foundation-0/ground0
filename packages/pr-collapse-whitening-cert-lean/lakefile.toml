@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "pr-collapse-whitening-cert-lean"
+version = "0.1.0"
+defaultTargets = ["PRCollapseWhiteningCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "PRCollapseWhiteningCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

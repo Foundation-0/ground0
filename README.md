@@ -1,20 +1,33 @@
 # Ground Zero
 
-**A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries.**
+**A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
 
-Ground Zero hosts no research of its own. It indexes work that is already public, and pins every indexed result to the exact originating commit that first published it in the repository where that work actually lives. Each anchor is a full 40-character commit SHA with its original UTC timestamps, an annotated Git tag, a repository label and a commit comment - so a result can be found, cited and re-verified long after branches move.
+Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`92` entries pinned to exact 40-character originating commit SHAs, UTC timestamps, annotated Git tags, labels and commit comments across `52` public repositories), and a directly buildable [`packages/`](packages/README.md) collection hosting `16` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`19` modules, `3,517` public theorems, `0` Mathlib, `0` `sorry`, `35/35` `leanchecker --fresh` passes).
 
 ## At a glance
 
 | Measure | Count |
 | --- | ---: |
-| Verified public breakthroughs indexed | **92** |
-| Pure-Init Lean 4.36.0 theorems indexed | **6,043** |
+| Verified public breakthroughs indexed (ledger) | **92** |
+| Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **16** (`19` modules, **3,517** public theorems + `30` private helpers) |
 | Topic directories | 11 |
 | Originating public repositories | 52 |
 | Originating organizations | 6 |
 | Annotated preservation tags | 92 |
 | Novelty tiers | `N1` x 79, `N2` x 13 |
+
+## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
+
+Sixteen standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`) now live directly under [`packages/`](packages/README.md) (`2,733 []`, `212 [propext]`, `5 [Quot.sound]`, `567 [propext, Quot.sound]`, `0` disallowed axioms; `35/35` `leanchecker --fresh` passes). They include:
+
+- **Sum-vs-OR wire record (`N1`):** [`sum-or-gap-148-q149-lean`](packages/sum-or-gap-148-q149-lean/README.md) (`306/306 []`), tightening the 24-rectangle disjoint partition of $B \otimes B$ to `|P| + |Q| = 63 + 85 = 148 < 154 < 157` so the constructive projective-plane separation triggers at prime `q = 149` ($N = 22{,}351$: unequal `83,771,548 < 83,816,250`, equal `1,872,377,869,348 < 1,873,377,003,750`).
+- **Pure mathematics & classical exactness:** [`sum-or-gap-ulas18-lean`](packages/sum-or-gap-ulas18-lean/README.md) (`331`), [`alkashi-iterative-cert-lean`](packages/alkashi-iterative-cert-lean/README.md) (`295 []`), [`incentre-cwc-bridge-lean`](packages/incentre-cwc-bridge-lean/README.md) (`243 []`), [`f4-octonion-cert-lean`](packages/f4-octonion-cert-lean/README.md) (`168 []`), and [`open-math-probformer-holonomy-lean`](packages/open-math-probformer-holonomy-lean/README.md) (`703 []` across `OpenMathLifts`, `ProbFormerShift`, and `WeightSpaceHolonomy`).
+- **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
+
+See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.
+
+## Ledger entries at a glance
 
 The 6,043 indexed declarations are kernel-checked in Lean 4.36.0 with **no Mathlib and no external Lake packages**: every declaration depends on at most `[propext, Quot.sound]`, with zero `sorryAx` and zero `Classical.choice`. They are distributed across nineteen entries:
 
@@ -138,7 +151,9 @@ The nineteen indexed theorem entries ship their own `LICENSE` inside their packa
 
 ```bash
 python3 -I -B scripts/verify_ground0.py
+python3 -I -B scripts/verify_lean_packages.py
+python3 -I -B scripts/verify_lean_packages.py --build
 sha256sum -c SHA256SUMS
 ```
 
-The verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. Both commands run on every push and pull request.
+Both verifiers are stdlib-only, contain no bare `assert`, and emit byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. `verify_ground0.py` checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, disclosure hygiene, and that every referenced GitHub repository appears in the vetted public allowlist. `verify_lean_packages.py` audits source purity across all `packages/`, enforces exact 1-to-1 declaration parity against `VerifyAxioms.lean` and `axioms_manifest.txt`, and (with `--build`) runs isolated `lake build`, `lake env lean VerifyAxioms.lean`, and `leanchecker --fresh` on every module.

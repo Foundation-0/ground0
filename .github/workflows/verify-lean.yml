@@ -1,0 +1,117 @@
+name: verify-lean
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "packages/**"
+      - "scripts/verify_lean_packages.py"
+      - ".github/workflows/verify-lean.yml"
+  pull_request:
+    paths:
+      - "packages/**"
+      - "scripts/verify_lean_packages.py"
+      - ".github/workflows/verify-lean.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-parity:
+    name: Static Pure-Init & 3-Mode Parity
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Run 3-mode isolated static package verification
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          d="$(mktemp -d)"
+          trap 'rm -rf "${d:?}"' EXIT
+          python3 -I -B scripts/verify_lean_packages.py > "$d/a.json"
+          python3 -I -O -B scripts/verify_lean_packages.py > "$d/b.json"
+          python3 -I -B -W error scripts/verify_lean_packages.py > "$d/c.json"
+          cmp "$d/a.json" "$d/b.json"
+          cmp "$d/a.json" "$d/c.json"
+          cat "$d/a.json"
+
+  lean-kernel-replay:
+    name: Lean 4.36.0 Kernel Replay (${{ matrix.package }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - sum-or-gap-148-q149-lean
+          - sum-or-gap-ulas18-lean
+          - alkashi-iterative-cert-lean
+          - incentre-cwc-bridge-lean
+          - open-math-probformer-holonomy-lean
+          - ws-compiler-cert-lean
+          - cwc-siliquant-cert-lean
+          - f4-octonion-cert-lean
+          - ssm-lambda0-cert-lean
+          - bf16-bitpack-feistel-lean
+          - chantless-feistel-cert-lean
+          - orth-gate-white-cert-lean
+          - mla-spec-obstruction-cert-lean
+          - pr-collapse-whitening-cert-lean
+          - dag-guard-cert-lean
+          - swa-yarn-qknorm-cert-lean
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache Lean 4.36.0 toolchain
+        id: cache-lean4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ${{ runner.tool_cache }}/lean-4.36.0
+          key: lean4-v4.36.0-${{ runner.os }}-${{ runner.arch }}-2b7ab1ed
+
+      - name: Install Lean 4.36.0 from SHA-256-verified official release
+        if: steps.cache-lean4.outputs.cache-hit != 'true'
+        env:
+          LEAN_TARBALL_URL: "https://releases.lean-lang.org/lean4/v4.36.0/lean-4.36.0-linux.tar.zst"
+          LEAN_TARBALL_SHA256: "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb"
+          LEAN_DIR: ${{ runner.tool_cache }}/lean-4.36.0
+          TMP_ARCHIVE: ${{ runner.temp }}/lean-4.36.0-linux.tar.zst
+        run: |
+          set -euo pipefail
+          [ "$(uname -m)" = "x86_64" ]
+          curl --proto '=https' --tlsv1.2 -fsSL --retry 3 --retry-delay 5 \
+            -o "${TMP_ARCHIVE:?}" "${LEAN_TARBALL_URL:?}"
+          printf '%s  %s\n' "$LEAN_TARBALL_SHA256" "$TMP_ARCHIVE" | sha256sum -c -
+          mkdir -p "${LEAN_DIR:?}"
+          tar --zstd -xf "$TMP_ARCHIVE" --strip-components=1 -C "$LEAN_DIR"
+          rm -f "$TMP_ARCHIVE"
+
+      - name: Add Lean 4.36.0 to PATH and verify version
+        env:
+          LEAN_DIR: ${{ runner.tool_cache }}/lean-4.36.0
+        run: |
+          set -euo pipefail
+          echo "$LEAN_DIR/bin" >> "$GITHUB_PATH"
+          "$LEAN_DIR/bin/lean" --version | grep -Fq "version 4.36.0,"
+
+      - name: Isolated lake build, VerifyAxioms, and leanchecker --fresh
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          python3 -I -B scripts/verify_lean_packages.py --package "${{ matrix.package }}" --build
+          test -z "$(find "packages/${{ matrix.package }}" -type d \( -name .lake -o -name __pycache__ \))"

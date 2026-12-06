@@ -1,0 +1,264 @@
+'nadd_mul' does not depend on any axioms
+'nmul_assoc' does not depend on any axioms
+'nmul_left_comm' does not depend on any axioms
+'nmul_right_comm' does not depend on any axioms
+'NPoly.vinsert_eval' does not depend on any axioms
+'NPoly.vsort_eval' does not depend on any axioms
+'NPoly.evalMono_append' does not depend on any axioms
+'NPoly.pinsert_eval' does not depend on any axioms
+'NPoly.psort_eval' does not depend on any axioms
+'NPoly.evalPoly_append' does not depend on any axioms
+'NPoly.padd_eval' does not depend on any axioms
+'NPoly.monoMul_eval' does not depend on any axioms
+'NPoly.monoMapMul_eval' does not depend on any axioms
+'NPoly.monoProducts_eval' does not depend on any axioms
+'NPoly.pmul_eval' does not depend on any axioms
+'NPoly.nxNorm_eval' does not depend on any axioms
+'NPoly.nx_eval_eq_of_norm_eq' does not depend on any axioms
+'nadd_right_cancel' does not depend on any axioms
+'nadd_left_cancel' does not depend on any axioms
+'nexists_eq_add_of_le' does not depend on any axioms
+'zdiff_cancel' does not depend on any axioms
+'zdiff_pos' does not depend on any axioms
+'zdiff_neg' does not depend on any axioms
+'zdiff_eq_ofNat_of_eq_add' does not depend on any axioms
+'zdiff_eq_neg_of_eq_add' does not depend on any axioms
+'zdiff_self' does not depend on any axioms
+'zdiff_mul_ofNat_pos' does not depend on any axioms
+'int_negOfNat_inj' does not depend on any axioms
+'int_ofNat_eq_negOfNat_zero' does not depend on any axioms
+'nlin4' does not depend on any axioms
+'nlin1' does not depend on any axioms
+'nlin_nested' does not depend on any axioms
+'zdiff_rep' does not depend on any axioms
+'balance_of_zdiff_eq' does not depend on any axioms
+'ncross1_zero' does not depend on any axioms
+'ncross2_lin' does not depend on any axioms
+'ncross2_zero' does not depend on any axioms
+'zdiff_eq_of_balance' does not depend on any axioms
+'zdiff_eq_iff' does not depend on any axioms
+'zdiff_parts' does not depend on any axioms
+'RatQ.int_mul_ofNat_zdiff' does not depend on any axioms
+'RatQ.eq_iff_balance' does not depend on any axioms
+'int_mul_one_clean' does not depend on any axioms
+'int_zero_mul_clean' does not depend on any axioms
+'zmag_pos_of_ne_zero' does not depend on any axioms
+'RatQ.eq_zero_iff_num_zero' does not depend on any axioms
+'witness_transverse_interp_pr' does not depend on any axioms
+'witness_histoconcept_pr_lt_6' does not depend on any axioms
+'pr_kspike_counterexample_sharp' does not depend on any axioms
+'spiked_vectors_are_applyDiag' does not depend on any axioms
+'pythagorean_witness_norms' does not depend on any axioms
+'pythagorean_witness_dots' does not depend on any axioms
+'spiked_witness_pr_lt_6' does not depend on any axioms
+'iso_cosine_margin_positive' does not depend on any axioms
+'spiked_witness_margin_neg' does not depend on any axioms
+'negative_margin_from_spike' does not depend on any axioms
+'wwhite_restores_witness_margin' does not depend on any axioms
+'wwhite_restores_pr_and_margin' does not depend on any axioms
+'krein2_isotropic_null_vector' does not depend on any axioms
+'pythagorean_witness_exact_cosines' does not depend on any axioms
+'signed_cos_sq_compare_concrete' does not depend on any axioms
+'concrete_wwhite_spectrum_eq_one' does not depend on any axioms
+'wwhite_recovers_witness_vectors' does not depend on any axioms
+'nmul_right_cancel_clean' does not depend on any axioms
+'zdiff_mul_eq_of_balance' does not depend on any axioms
+'nat_trans_l_rearr' does not depend on any axioms
+'nat_trans_r_rearr' does not depend on any axioms
+'nat_balance_trans' does not depend on any axioms
+'RatQ.eq_refl' does not depend on any axioms
+'RatQ.eq_symm' does not depend on any axioms
+'RatQ.eq_trans' does not depend on any axioms
+'nat_add_comm_balance' does not depend on any axioms
+'nat_mul_comm_balance' does not depend on any axioms
+'RatQ.add_comm' does not depend on any axioms
+'RatQ.mul_comm' does not depend on any axioms
+'zdiff_decompose' does not depend on any axioms
+'rawEq' does not depend on any axioms
+'RatQ.zero_add' does not depend on any axioms
+'RatQ.add_zero' does not depend on any axioms
+'RatQ.one_mul' does not depend on any axioms
+'RatQ.mul_one' does not depend on any axioms
+'RatQ.zero_mul' does not depend on any axioms
+'RatQ.mul_zero' does not depend on any axioms
+'RatQ.add_assoc' does not depend on any axioms
+'RatQ.mul_assoc' does not depend on any axioms
+'RatQ.mul_add' does not depend on any axioms
+'RatQ.add_mul' does not depend on any axioms
+'RatQ.sub_self' does not depend on any axioms
+'RatQ.neg_neg' does not depend on any axioms
+'RatQ.neg_add' does not depend on any axioms
+'RatQ.neg_mul' does not depend on any axioms
+'RatQ.mul_neg' does not depend on any axioms
+'RatQ.sub_add_cancel' does not depend on any axioms
+'RatQ.add_sub_cancel' does not depend on any axioms
+'RatQ.sub_eq_add_neg' does not depend on any axioms
+'RatQ.add_congr_right' does not depend on any axioms
+'RatQ.add_congr_left' does not depend on any axioms
+'RatQ.add_congr' does not depend on any axioms
+'RatQ.mul_congr_right' does not depend on any axioms
+'RatQ.mul_congr_left' does not depend on any axioms
+'RatQ.mul_congr' does not depend on any axioms
+'nle_add_right_cancel' does not depend on any axioms
+'rawLeIff' does not depend on any axioms
+'RatQ.le_refl' does not depend on any axioms
+'RatQ.le_antisymm' does not depend on any axioms
+'RatQ.eq_iff_le_le' does not depend on any axioms
+'RatQ.lt_iff_not_ge' does not depend on any axioms
+'nat_balance_le_trans' does not depend on any axioms
+'RatQ.le_trans' does not depend on any axioms
+'RatQ.le_of_eq' does not depend on any axioms
+'RatQ.le_congr' does not depend on any axioms
+'RatQ.lt_congr' does not depend on any axioms
+'zdiff_eq_int_sub' depends on axioms: [propext, Quot.sound]
+'int_eq_zpos_sub_zneg' does not depend on any axioms
+'RatQ.le_iff_int' depends on axioms: [propext, Quot.sound]
+'RatQ.lt_iff_int' depends on axioms: [propext, Quot.sound]
+'RatQ.add_num' depends on axioms: [propext, Quot.sound]
+'RatQ.mul_num' depends on axioms: [propext, Quot.sound]
+'RatQ.neg_num' depends on axioms: [propext, Quot.sound]
+'RatQ.sub_num' depends on axioms: [propext, Quot.sound]
+'RatQ.add_den' does not depend on any axioms
+'RatQ.mul_den' does not depend on any axioms
+'RatQ.neg_den' does not depend on any axioms
+'RatQ.sub_den' does not depend on any axioms
+'RatQ.den_nonneg_int' depends on axioms: [propext]
+'RatQ.den_pos_int' depends on axioms: [propext]
+'RatQ.zero_le_iff_num' depends on axioms: [propext, Quot.sound]
+'RatQ.zero_lt_iff_num' depends on axioms: [propext, Quot.sound]
+'RatQ.sub_nonneg_iff' depends on axioms: [propext, Quot.sound]
+'RatQ.sub_pos_iff' depends on axioms: [propext, Quot.sound]
+'RatQ.sub_zero_iff' depends on axioms: [propext, Quot.sound]
+'RatQ.sq_nonneg' depends on axioms: [propext, Quot.sound]
+'RatQ.sq_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'RatQ.pos_ne_zero' depends on axioms: [propext, Quot.sound]
+'RatQ.mul_nonneg' depends on axioms: [propext, Quot.sound]
+'RatQ.add_nonneg' depends on axioms: [propext, Quot.sound]
+'RatQ.add_pos_of_nonneg_of_pos' depends on axioms: [propext, Quot.sound]
+'RatQ.mul_pos_of_pos' depends on axioms: [propext, Quot.sound]
+'RatQ.nonneg_add_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'RatQ.add_le_add' depends on axioms: [propext, Quot.sound]
+'RatQ.mul_le_mul_of_nonneg' depends on axioms: [propext, Quot.sound]
+'RatQ.mul_le_mul_right_iff_pos' depends on axioms: [propext, Quot.sound]
+'RatQ.mul_lt_mul_right_iff_pos' depends on axioms: [propext, Quot.sound]
+'zsign_mul_eq_zmag' depends on axioms: [propext, Quot.sound]
+'int_div_cancel_rearr' depends on axioms: [propext]
+'RatQ.div_num' depends on axioms: [propext, Quot.sound]
+'RatQ.div_den' does not depend on any axioms
+'RatQ.div_mul_cancel' depends on axioms: [propext, Quot.sound]
+'RatQ.rdivTotal_mul_cancel' depends on axioms: [propext, Quot.sound]
+'RatQ.eq_mul_cancel_nz' depends on axioms: [propext, Quot.sound]
+'RatQ.rdivTotal_le_iff' depends on axioms: [propext, Quot.sound]
+'RatQ.le_rdivTotal_iff' depends on axioms: [propext, Quot.sound]
+'RatQ.rdivTotal_eq_iff' depends on axioms: [propext, Quot.sound]
+'RatQ.rdivTotal_congr' depends on axioms: [propext, Quot.sound]
+'W8.veq' depends on axioms: [propext, Quot.sound]
+'W8.vadd' depends on axioms: [propext, Quot.sound]
+'W8.vmul' depends on axioms: [propext, Quot.sound]
+'W8.vsq' depends on axioms: [propext, Quot.sound]
+'W8.vz' does not depend on any axioms
+'W8.vo' does not depend on any axioms
+'W8.neg_factor' depends on axioms: [propext]
+'W8.vneg' depends on axioms: [propext, Quot.sound]
+'W8.vsub' depends on axioms: [propext, Quot.sound]
+'W8.ac' depends on axioms: [propext, Quot.sound]
+'W8.aa' depends on axioms: [propext, Quot.sound]
+'W8.mc' depends on axioms: [propext, Quot.sound]
+'W8.ma' depends on axioms: [propext, Quot.sound]
+'W8.da' depends on axioms: [propext, Quot.sound]
+'W8.ad' depends on axioms: [propext, Quot.sound]
+'W8.az' depends on axioms: [propext, Quot.sound]
+'W8.za' depends on axioms: [propext, Quot.sound]
+'W8.mz' depends on axioms: [propext, Quot.sound]
+'W8.zm' depends on axioms: [propext, Quot.sound]
+'W8.mo' depends on axioms: [propext, Quot.sound]
+'W8.om' depends on axioms: [propext, Quot.sound]
+'W8.an' depends on axioms: [propext, Quot.sound]
+'W8.alc' depends on axioms: [propext, Quot.sound]
+'W8.mlc' depends on axioms: [propext, Quot.sound]
+'W8.cancel' depends on axioms: [propext, Quot.sound]
+'W8.poly' depends on axioms: [propext, Quot.sound]
+'W8.n0' does not depend on any axioms
+'W8.n1' does not depend on any axioms
+'W8.ns' depends on axioms: [propext, Quot.sound]
+'W8.sv' depends on axioms: [propext, Quot.sound]
+'W8.sc' depends on axioms: [propext, Quot.sound]
+'W8.sadd' depends on axioms: [propext, Quot.sound]
+'W8.sscale' depends on axioms: [propext, Quot.sound]
+'W8.sconst' depends on axioms: [propext, Quot.sound]
+'W8.szero' depends on axioms: [propext, Quot.sound]
+'W8.vdiv' depends on axioms: [propext, Quot.sound]
+'W8.qrefl' depends on axioms: [propext]
+'W8.qtrans' depends on axioms: [propext]
+'W8.qweak' depends on axioms: [propext]
+'W8.qlt' depends on axioms: [propext]
+'W8.qne' depends on axioms: [propext]
+'W8.qadd' depends on axioms: [propext, Quot.sound]
+'W8.qnn' depends on axioms: [propext, Quot.sound]
+'W8.qap' depends on axioms: [propext, Quot.sound]
+'W8.qmn' depends on axioms: [propext, Quot.sound]
+'W8.qmp' depends on axioms: [propext, Quot.sound]
+'W8.qsq' depends on axioms: [propext, Quot.sound]
+'W8.qsqz' depends on axioms: [propext, Quot.sound]
+'W8.qaz' depends on axioms: [propext, Quot.sound]
+'W8.qsnn' depends on axioms: [propext, Quot.sound]
+'W8.qsz' depends on axioms: [propext, Quot.sound]
+'W8.qml' depends on axioms: [propext, Quot.sound]
+'W8.qmt' depends on axioms: [propext, Quot.sound]
+'W8.qdc' depends on axioms: [propext, Quot.sound]
+'W8.qdl' depends on axioms: [propext, Quot.sound]
+'W8.qld' depends on axioms: [propext, Quot.sound]
+'W8.qde' depends on axioms: [propext, Quot.sound]
+'W8.npos' depends on axioms: [propext]
+'W8.nnon' depends on axioms: [propext]
+'W8.s_non' depends on axioms: [propext, Quot.sound]
+'W8.s_pos' depends on axioms: [propext, Quot.sound]
+'W8.s_zeros' depends on axioms: [propext, Quot.sound]
+'finSum_congr' depends on axioms: [propext, Quot.sound]
+'finSum_add' depends on axioms: [propext, Quot.sound]
+'finSum_const_mul' depends on axioms: [propext, Quot.sound]
+'finSum_const' depends on axioms: [propext, Quot.sound]
+'finSum_nonneg' depends on axioms: [propext, Quot.sound]
+'finSum_pos_of_pos' depends on axioms: [propext, Quot.sound]
+'finSum_eq_zero_iff_all_zero' depends on axioms: [propext, Quot.sound]
+'W8.vt' depends on axioms: [propext, Quot.sound]
+'W8.vp' depends on axioms: [propext, Quot.sound]
+'W8.vpr' depends on axioms: [propext, Quot.sound]
+'W8.tpos' depends on axioms: [propext, Quot.sound]
+'W8.ple' depends on axioms: [propext, Quot.sound]
+'W8.sum_bound' depends on axioms: [propext, Quot.sound]
+'W8.cross_sum' depends on axioms: [propext, Quot.sound]
+'W8.lag' depends on axioms: [propext, Quot.sound]
+'W8.pzero' depends on axioms: [propext, Quot.sound]
+'sum1_pos' depends on axioms: [propext, Quot.sound]
+'sum2_pos' depends on axioms: [propext, Quot.sound]
+'pr_ge_one' depends on axioms: [propext, Quot.sound]
+'lagrange_identity' depends on axioms: [propext, Quot.sound]
+'pr_le_dim' depends on axioms: [propext, Quot.sound]
+'pr_eq_dim_iff_isotropic' depends on axioms: [propext, Quot.sound]
+'pr_scale_invariant' depends on axioms: [propext, Quot.sound]
+'W8.count_prefix' depends on axioms: [propext, Quot.sound]
+'W8.spike_val' depends on axioms: [propext, Quot.sound]
+'W8.twice' depends on axioms: [propext, Quot.sound]
+'pr_k_spike_exact' depends on axioms: [propext, Quot.sound]
+'pr_k_spike_upper_bound' depends on axioms: [propext, Quot.sound]
+'W8.square_lt' depends on axioms: [propext, Quot.sound]
+'W8.cos_cross' depends on axioms: [propext, Quot.sound]
+'W8.single' depends on axioms: [propext, Quot.sound]
+'W8.swap' depends on axioms: [propext, Quot.sound]
+'W8.perm' depends on axioms: [propext, Quot.sound]
+'cos_lt_of_cross_mul' depends on axioms: [propext, Quot.sound]
+'wwhite_spectrum_eq_one' depends on axioms: [propext, Quot.sound]
+'wwhite_pr_eq_dim' depends on axioms: [propext, Quot.sound]
+'perm_preserves_finSum' depends on axioms: [propext, Quot.sound]
+'perm_preserves_pr' depends on axioms: [propext, Quot.sound]
+'orth2_preserves_dot_and_normSq' depends on axioms: [propext, Quot.sound]
+'firstBasis_norm' depends on axioms: [propext, Quot.sound]
+'kreinPQ_isotropic_null_vector' depends on axioms: [propext, Quot.sound]
+'det2_mul' depends on axioms: [propext, Quot.sound]
+'det2_trans' depends on axioms: [propext, Quot.sound]
+'det2_congr' depends on axioms: [propext, Quot.sound]
+'krein2_det_obstruction' depends on axioms: [propext, Quot.sound]
+'krein2_no_spd_whitening' depends on axioms: [propext, Quot.sound]
+'kreinPQ_no_spd_whitening' depends on axioms: [propext, Quot.sound]
+'krein2_congruence_preserves_null' depends on axioms: [propext, Quot.sound]

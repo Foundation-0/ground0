@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "cwc-siliquant-cert-lean"
+version = "0.1.0"
+defaultTargets = ["CWCSiliQuantCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "CWCSiliQuantCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

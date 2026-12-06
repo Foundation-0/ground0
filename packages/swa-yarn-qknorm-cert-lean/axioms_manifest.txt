@@ -1,0 +1,180 @@
+'W10.nadd_mul' does not depend on any axioms
+'W10.nmul_assoc' does not depend on any axioms
+'W10.nmin_eq_right' does not depend on any axioms
+'W10.dot_nil_left' does not depend on any axioms
+'W10.dot_nil_right' does not depend on any axioms
+'W10.dot_cons' does not depend on any axioms
+'W10.dot_two' does not depend on any axioms
+'W10.dot_example' does not depend on any axioms
+'W10.normSq_nil' does not depend on any axioms
+'W10.normSq_cons' does not depend on any axioms
+'W10.normSq_two' does not depend on any axioms
+'W10.normSq_example' does not depend on any axioms
+'W10.row_nil_left' does not depend on any axioms
+'W10.row_nil_right' does not depend on any axioms
+'W10.row_cons' does not depend on any axioms
+'W10.row_example' does not depend on any axioms
+'W10.crossSumSq_cons' does not depend on any axioms
+'W10.crossSumSq_example' does not depend on any axioms
+'W10.absVector_nil' does not depend on any axioms
+'W10.absVector_cons' does not depend on any axioms
+'W10.absVector_example' does not depend on any axioms
+'W10.ones_zero' does not depend on any axioms
+'W10.ones_succ' does not depend on any axioms
+'W10.ones_three' does not depend on any axioms
+'W10.norm1_nil' does not depend on any axioms
+'W10.norm1_cons' does not depend on any axioms
+'W10.norm1_singleton' does not depend on any axioms
+'W10.norm1_two' does not depend on any axioms
+'W10.norm1_example' does not depend on any axioms
+'W10.normInf_nil' does not depend on any axioms
+'W10.normInf_cons' does not depend on any axioms
+'W10.normInf_example' does not depend on any axioms
+'W10.vAdd_nil_left' does not depend on any axioms
+'W10.vAdd_nil_right' does not depend on any axioms
+'W10.vAdd_cons' does not depend on any axioms
+'W10.vAdd_example' does not depend on any axioms
+'W10.vSub_nil_left' does not depend on any axioms
+'W10.vSub_nil_right' does not depend on any axioms
+'W10.vSub_cons' does not depend on any axioms
+'W10.vSub_example' does not depend on any axioms
+'W10.vScale_nil' does not depend on any axioms
+'W10.vScale_cons' does not depend on any axioms
+'W10.vScale_example' does not depend on any axioms
+'W10.l1Diff_expand' does not depend on any axioms
+'W10.l1Diff_nil' does not depend on any axioms
+'W10.l1Diff_example' does not depend on any axioms
+'W10.hybridKV_expand' does not depend on any axioms
+'W10.fullKV_expand' does not depend on any axioms
+'W10.bitsUnif3_expand' does not depend on any axioms
+'W10.bitsMix42Sym_expand' does not depend on any axioms
+'W10.bitsMix42K2V_expand' does not depend on any axioms
+'W10.bitsMix32K2V_expand' does not depend on any axioms
+'W10.bitsUnif32_expand' does not depend on any axioms
+'W10.hybrid_four_add' does not depend on any axioms
+'W10.hybrid_four_add_w' does not depend on any axioms
+'W10.fullKV_at_8' does not depend on any axioms
+'W10.hybridKV_at_8_4' does not depend on any axioms
+'W10.hybrid_savings_at_8_4' does not depend on any axioms
+'W10.bits_unif3_at_8_4' does not depend on any axioms
+'W10.bits_mix42sym_at_8_4' does not depend on any axioms
+'W10.bits_mix42k2v_at_8_4' does not depend on any axioms
+'W10.bits_mix32k2v_at_8_4' does not depend on any axioms
+'W10.bits_unif32_at_8_4' does not depend on any axioms
+'W10.mix42k2v_cheaper_at_8_4' does not depend on any axioms
+'W10.mix32k2v_cheaper_at_8_4' does not depend on any axioms
+'W10.k16_cost_gap' does not depend on any axioms
+'W10.archTotal_value' does not depend on any axioms
+'W10.blockTotal_value' does not depend on any axioms
+'W10.corrected_subtotal_value' does not depend on any axioms
+'W10.final_correction' does not depend on any axioms
+'W10.final_total_value' does not depend on any axioms
+'W10.final_minus_subtotal' does not depend on any axioms
+'W10.checkpoint_first' does not depend on any axioms
+'W10.checkpoint_second' does not depend on any axioms
+'W10.checkpoint_third' does not depend on any axioms
+'W10.checkpoint_fourth' does not depend on any axioms
+'W10.halfStep_expand' does not depend on any axioms
+'W10.halfStep_positive' does not depend on any axioms
+'W10.halfStep_gt_cap' does not depend on any axioms
+'W10.levelCount_b1' does not depend on any axioms
+'W10.levelCount_b2' does not depend on any axioms
+'W10.levelCount_b3' does not depend on any axioms
+'W10.maxLevel_b1' does not depend on any axioms
+'W10.maxLevel_b2' does not depend on any axioms
+'W10.zero_free_spacing_example' does not depend on any axioms
+'W10.nearest_zero_distance' does not depend on any axioms
+'W10.canAttend_global_true' does not depend on any axioms
+'W10.canAttend_example_future' does not depend on any axioms
+'W10.canAttend_example_global' does not depend on any axioms
+'W10.simplex_sum_two' does not depend on any axioms
+'W10.simplex_nonnegative_sum_example' does not depend on any axioms
+'W10.simplex_exact_difference_example' does not depend on any axioms
+'W10.nadd_sub_cancel' does not depend on any axioms
+'W10.min_pos' does not depend on any axioms
+'W10.vScale_length' does not depend on any axioms
+'W10.absVector_length' does not depend on any axioms
+'W10.vAdd_length' does not depend on any axioms
+'W10.vSub_length' does not depend on any axioms
+'W10.nmax_le_of_le' does not depend on any axioms
+'W10.nle_max_right' does not depend on any axioms
+'W10.head_le_normInf' does not depend on any axioms
+'W10.tail_normInf_le' does not depend on any axioms
+'W10.full_lt_four_hybrid' does not depend on any axioms
+'W10.hybrid_lt_full_strict' does not depend on any axioms
+'W10.hybrid_exact_gap_w' does not depend on any axioms
+'W10.mix42k2v_lt_unif3' does not depend on any axioms
+'W10.mix32k2v_lt_unif32' does not depend on any axioms
+'W10.k16_mixed_lt_uniform' does not depend on any axioms
+'W10.int_sq_nonneg' does not depend on any axioms
+'W10.iadd_nonneg' does not depend on any axioms
+'W10.normSq_nonneg' does not depend on any axioms
+'W10.row_nonneg' does not depend on any axioms
+'W10.crossSumSq_nonneg' does not depend on any axioms
+'W10.canAttend_local_visible' does not depend on any axioms
+'W10.canAttend_local_invisible' does not depend on any axioms
+'W10.dot_comm' depends on axioms: [propext]
+'W10.dot_vScale_left' depends on axioms: [propext]
+'W10.dot_vScale_right' depends on axioms: [propext]
+'W10.normSq_vScale' depends on axioms: [propext]
+'W10.dot_vAdd_left' depends on axioms: [propext, Quot.sound]
+'W10.dot_vAdd_right' depends on axioms: [propext, Quot.sound]
+'W10.dot_vSub_left' depends on axioms: [propext, Quot.sound]
+'W10.dot_vSub_right' depends on axioms: [propext, Quot.sound]
+'W10.row_head_algebra' depends on axioms: [propext, Quot.sound]
+'W10.row_expansion_balanced' depends on axioms: [propext, Quot.sound]
+'W10.lagrange_step' depends on axioms: [propext, Quot.sound]
+'W10.lagrange_identity' depends on axioms: [propext, Quot.sound]
+'W10.cauchy_schwarz' depends on axioms: [propext, Quot.sound]
+'W10.holder_l1_linf' depends on axioms: [propext]
+'W10.absIntVec_length' depends on axioms: [propext]
+'W10.ones_length' does not depend on any axioms
+'W10.normSq_absIntVec' does not depend on any axioms
+'W10.dot_absIntVec_ones' depends on axioms: [propext]
+'W10.normSq_ones' depends on axioms: [propext]
+'W10.l1_l2_cauchy' depends on axioms: [propext, Quot.sound]
+'W10.qknorm_logit_ceiling' depends on axioms: [propext, Quot.sound]
+'W10.outlier_scale_cancel_monomial' depends on axioms: [propext]
+'W10.outlier_scale_cancellation' depends on axioms: [propext]
+'W10.unnormalized_outlier_blowup' depends on axioms: [propext]
+'W10.dot_vAdd_vAdd' depends on axioms: [propext, Quot.sound]
+'W10.dot_bilinear_error' depends on axioms: [propext, Quot.sound]
+'W10.three_squares_slack' depends on axioms: [propext, Quot.sound]
+'W10.three_squares_ineq' depends on axioms: [propext, Quot.sound]
+'W10.quantized_logit_perturbation_bound' depends on axioms: [propext, Quot.sound]
+'W10.kv_only_logit_perturbation_bound' depends on axioms: [propext, Quot.sound]
+'W10.int_sq_le_of_natAbs_le' depends on axioms: [propext]
+'W10.int_length_square_step' depends on axioms: [propext, Quot.sound]
+'W10.coord_bounded_normSq' depends on axioms: [propext, Quot.sound]
+'W10.coord_bounded_kv_perturbation' depends on axioms: [propext, Quot.sound]
+'W10.aionYarnLayers_length' does not depend on any axioms
+'W10.aionYarnLayers_pairwise_lt' does not depend on any axioms
+'W10.aionYarnLayers_all_lt_28' depends on axioms: [propext, Quot.sound]
+'W10.aionYarnLayers_complement_count_28' does not depend on any axioms
+'W10.aionYarnLayers_partition_28' does not depend on any axioms
+'W10.aionYarnLayers_four_sevens' does not depend on any axioms
+'W10.arch_embedding_product' does not depend on any axioms
+'W10.arch_corrected_subtotal_eq' does not depend on any axioms
+'W10.arch_final_total_eq' does not depend on any axioms
+'W10.hybridKV_short_zero_savings' depends on axioms: [propext, Quot.sound]
+'W10.hybridKV_asymptotic_quarter' depends on axioms: [propext, Quot.sound]
+'W10.hybridKV_checkpoint_2048' does not depend on any axioms
+'W10.hybridKV_checkpoint_4096' does not depend on any axioms
+'W10.hybridKV_checkpoint_6144' does not depend on any axioms
+'W10.hybridKV_checkpoint_32768' does not depend on any axioms
+'W10.mix42sym_lt_unif3' depends on axioms: [propext, Quot.sound]
+'W10.mix42sym_eq_unif3' depends on axioms: [propext, Quot.sound]
+'W10.unif3_lt_mix42sym' depends on axioms: [propext, Quot.sound]
+'W10.mix32k2v_lt_unif3' does not depend on any axioms
+'W10.layer_visibility_separation' does not depend on any axioms
+'W10.visibleLayerCount_seven' depends on axioms: [Quot.sound]
+'W10.mirroredLevel_factor' depends on axioms: [propext]
+'W10.pow2_even_of_positive_exponent' does not depend on any axioms
+'W10.mirror_coeff_nonzero' depends on axioms: [propext, Quot.sound]
+'W10.scaled_nonzero_natAbs_lower' depends on axioms: [propext]
+'W10.one_sub_scaled_lower' depends on axioms: [propext, Quot.sound]
+'W10.midrise_unbounded_error' depends on axioms: [propext, Quot.sound]
+'W10.simplex_head_algebra' depends on axioms: [propext, Quot.sound]
+'W10.simplex_dot_decomposition' depends on axioms: [propext, Quot.sound]
+'W10.sumInt_abs_eq_of_allNonneg' depends on axioms: [propext]
+'W10.simplex_attention_output_bound' depends on axioms: [propext, Quot.sound]
