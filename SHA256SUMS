@@ -1,5 +1,5 @@
 72fae235f88418c2097b1af86a9479eead6a038899a9d14ae45371d08e0d47f0  .github/workflows/verify-lean.yml
-7b2780ad11bdfa1c9c50b00a4335f982a0f8ab331fbd547acb8ed7ce02187150  .github/workflows/verify.yml
+dea7164e9e5da25de87f64791d5726f87023ce5e602f23802f509017b4c3a81a  .github/workflows/verify.yml
 1471564d12e2795f7887f5f0476bd9baacbfbc4acb030264d24e64baa459e072  01-pi-base-polytopes-and-lattices/PROVENANCE.json
 24de769e2b4d7172d78bb4014f947f40270d0f58b2486c208900901b904a8bc3  01-pi-base-polytopes-and-lattices/README.md
 64d18706eeab23070ed8eb82c8ebd324ac3cf7a3d33550b656f6fd43b4d23424  02-continuum-foundations-and-constructive-limits/PROVENANCE.json
