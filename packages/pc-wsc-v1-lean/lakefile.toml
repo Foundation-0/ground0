@@ -1,0 +1,12 @@
+name = "pc-wsc-v1"
+version = "0.1.0"
+defaultTargets = ["PCWSCCompositionCert", "PCWSCEmittedCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "PCWSCCompositionCert"
+
+[[lean_lib]]
+name = "PCWSCEmittedCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

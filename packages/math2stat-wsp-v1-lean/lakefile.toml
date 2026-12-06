@@ -1,0 +1,9 @@
+name = "math2stat-wsp-v1"
+version = "0.1.0"
+defaultTargets = ["MathToStatCompiler", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "MathToStatCompiler"
+
+[[lean_lib]]
+name = "VerifyAxioms"
