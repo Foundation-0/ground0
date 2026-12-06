@@ -79,6 +79,7 @@ jobs:
           - aero-maritime-operators-v1-lean
           - omni-roller-operators-v1-lean
           - platonic-wsp-interp-lean
+          - nedo-caelis-precond-v1-lean
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:

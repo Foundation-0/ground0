@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-Twenty-eight standalone Lean `4.36.0` packages (`35` proof modules, `6,525` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`63/63` compiled modules passing with exit status `0`).
+Twenty-nine standalone Lean `4.36.0` packages (`36` proof modules, `6,683` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`65/65` compiled modules passing with exit status `0`).
 
-Across all `6,525` public theorems, `5,741` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
+Across all `6,683` public theorems, `5,899` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
 
 ## Package Inventory
 
@@ -37,6 +37,7 @@ Across all `6,525` public theorems, `5,741` depend on no axioms at all (`[]`), `
 | [`aero-maritime-operators-v1-lean`](aero-maritime-operators-v1-lean/README.md) | `AeroMaritimeOperators` | `265` | `265 []` | Aerospace & maritime frontier operators (`A1`–`A6`): AC75 apparent-wind amplification & $d_1 d_2 \ge 1$ wall, hydrofoil escape, coprime anti-resonance & 2-stage $1/\omega^4$ raft, planform specular-lobe sparsification, fly-by-wire RSS & bandwidth cliffs, Oswatitsch $1/N^2$ & Whitcomb curvature, single-crystal yield & AESA $N^2$/Nyquist | — |
 | [`omni-roller-operators-v1-lean`](omni-roller-operators-v1-lean/README.md) | `OmniRollerOperators` | `282` | `282 []` | Omnidirectional roller & holonomic actuation operators (`R1`–`R5`): Pfaffian lateral obstruction vs. full-rank 3-omni/4-Mecanum span & commutator path bounds, Moore–Penrose integer Parseval & minimum-slip Pythagoras, constructive 1-D Helly preload vs. 2-D Kamm saturation, hexagonal active roller-bed Cayley $SE(2)$ superposition, and spherical Cayley holonomy / Dual-Gram isomorphism | — |
 | [`platonic-wsp-interp-lean`](platonic-wsp-interp-lean/README.md) | `PlatonicGaugeBridge` | `229` | `229 []` | Exact algebraic Platonic Key existence, invertibility, uniqueness & 3-model `GL_r(Q)` groupoid cocycle, orthogonal core-vs-nuisance decomposition & 4 converse alignment-failure witnesses (incl. massive-activation constant sink), scaled-orthogonal / Sloane `Had163` `R^2` invariance & 16x spike dispersion, and `PC-WSC` `G_dual` PSD dominance | — |
+| [`nedo-caelis-precond-v1-lean`](nedo-caelis-precond-v1-lean/README.md) | `NedoCaelisPrecond` | `158` | `158 []` | `Caelis-NeDO` $SO(3)$-equivariant 1-hop SPD elastodynamic preconditioner: axiom-free multivariate ring normalizer, parametric Euler–Rodrigues `IsScaledSO3` (`rotQ`), 3-body Cayley Gram = triple-product square & coplanar triangle-loop vanishing, universal finite-graph 1-hop SOS SPD & $SO(3)$ invariance, shared-$r_k$/Rayleigh secant 0-homogeneity, cross-component `free_rms` decoupling, and `(3,4,5)` Cartesian break witness | [`aska-physical/optifab#30`](https://github.com/aska-physical/optifab/pull/30) |
 
 ## Verification
 
@@ -46,6 +47,6 @@ for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
   PYTHONDONTWRITEBYTECODE=1 python3 $flags scripts/verify_lean_packages.py
 done
 
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 28 packages:
+# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 29 packages:
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
 ```
