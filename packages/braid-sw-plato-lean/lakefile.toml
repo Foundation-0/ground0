@@ -1,0 +1,9 @@
+name = "braid-sw-plato"
+version = "0.1.0"
+defaultTargets = ["SafetyWireConeCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "SafetyWireConeCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

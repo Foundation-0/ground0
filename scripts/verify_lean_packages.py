@@ -226,9 +226,10 @@ def validate_package_static(pkg_dir: Path) -> dict[str, object]:
             raise ValueError(f"{slug}: missing module file {mod}.lean")
         code = strip_lean_comments_and_strings(mod_path.read_text(encoding="utf-8"))
         imports = IMPORT_RE.findall(code)
-        bad_imports = [imp for imp in imports if imp != "Init"]
+        allowed_imports = {"Init"} | (set(proof_libs) - {mod})
+        bad_imports = [imp for imp in imports if imp not in allowed_imports]
         if bad_imports:
-            raise ValueError(f"{slug}/{mod}.lean: non-Init imports forbidden: {bad_imports}")
+            raise ValueError(f"{slug}/{mod}.lean: non-Init/non-local imports forbidden: {bad_imports}")
         for opt in SET_OPT_RE.findall(code):
             if opt not in ALLOWED_OPTIONS:
                 raise ValueError(f"{slug}/{mod}.lean: disallowed set_option {opt}")

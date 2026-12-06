@@ -1,0 +1,15 @@
+name = "ground0_para_polytr"
+version = "0.1.0"
+defaultTargets = ["Ground0ParaOptic", "Ground0PolyTr", "Ground0PCWSCFunctor", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "Ground0ParaOptic"
+
+[[lean_lib]]
+name = "Ground0PolyTr"
+
+[[lean_lib]]
+name = "Ground0PCWSCFunctor"
+
+[[lean_lib]]
+name = "VerifyAxioms"
