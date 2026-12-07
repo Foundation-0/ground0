@@ -3,8 +3,9 @@ name: verify
 on:
   push:
     branches: [main]
+  # Every pull request, whatever its base, so that stacked pull requests
+  # (base = another open branch) get the ledger verifier too.
   pull_request:
-    branches: [main]
 
 permissions:
   contents: read
