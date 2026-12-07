@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-Twenty-six standalone Lean `4.36.0` packages (`33` proof modules, `6,014` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`59/59` compiled modules passing with exit status `0`).
+Twenty-eight standalone Lean `4.36.0` packages (`35` proof modules, `6,525` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`63/63` compiled modules passing with exit status `0`).
 
-Across all `6,014` public theorems, `5,230` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
+Across all `6,525` public theorems, `5,741` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
 
 ## Package Inventory
 
@@ -35,6 +35,8 @@ Across all `6,014` public theorems, `5,230` depend on no axioms at all (`[]`), `
 | [`vehicle-operators-v1-lean`](vehicle-operators-v1-lean/README.md) | `VehicleOperators` | `223` | `223 []` | Vehicle & propulsion operators (`V1`–`V6`): Watt-Maxwell 3rd-order Routh-Hurwitz & droop, Inline-6 mirror vs. Inline-4/Lanchester `2x`, Froude-Rankine high-bypass & exact Betz `16/27`, Clarke-Park $dq$ decoupling & regenerative loss, coaxial/cavitation/metacentric stability | — |
 | [`f1-hypercar-operators-v1-lean`](f1-hypercar-operators-v1-lean/README.md) | `F1HypercarOperators` | `243` | `243 []` | Formula 1 & hypercar frontier operators (`F1`–`F6`): multi-jet TJI covering, camless Freevalve bang-bang & ramp loss, dual-reservoir co-state $\lambda^*$ KKT & harvest deadband, Malcolm Smith inerter translation invariance, Kamm friction-circle torque vectoring, Venturi porpoising, Helmholtz & axial-flux `R^3` | — |
 | [`aero-maritime-operators-v1-lean`](aero-maritime-operators-v1-lean/README.md) | `AeroMaritimeOperators` | `265` | `265 []` | Aerospace & maritime frontier operators (`A1`–`A6`): AC75 apparent-wind amplification & $d_1 d_2 \ge 1$ wall, hydrofoil escape, coprime anti-resonance & 2-stage $1/\omega^4$ raft, planform specular-lobe sparsification, fly-by-wire RSS & bandwidth cliffs, Oswatitsch $1/N^2$ & Whitcomb curvature, single-crystal yield & AESA $N^2$/Nyquist | — |
+| [`omni-roller-operators-v1-lean`](omni-roller-operators-v1-lean/README.md) | `OmniRollerOperators` | `282` | `282 []` | Omnidirectional roller & holonomic actuation operators (`R1`–`R5`): Pfaffian lateral obstruction vs. full-rank 3-omni/4-Mecanum span & commutator path bounds, Moore–Penrose integer Parseval & minimum-slip Pythagoras, constructive 1-D Helly preload vs. 2-D Kamm saturation, hexagonal active roller-bed Cayley $SE(2)$ superposition, and spherical Cayley holonomy / Dual-Gram isomorphism | — |
+| [`platonic-wsp-interp-lean`](platonic-wsp-interp-lean/README.md) | `PlatonicGaugeBridge` | `229` | `229 []` | Exact algebraic Platonic Key existence, invertibility, uniqueness & 3-model `GL_r(Q)` groupoid cocycle, orthogonal core-vs-nuisance decomposition & 4 converse alignment-failure witnesses (incl. massive-activation constant sink), scaled-orthogonal / Sloane `Had163` `R^2` invariance & 16x spike dispersion, and `PC-WSC` `G_dual` PSD dominance | — |
 
 ## Verification
 
@@ -44,6 +46,6 @@ for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
   PYTHONDONTWRITEBYTECODE=1 python3 $flags scripts/verify_lean_packages.py
 done
 
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 26 packages:
+# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 28 packages:
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
 ```

@@ -1,0 +1,9 @@
+name = "platonic-wsp-interp"
+version = "0.1.0"
+defaultTargets = ["PlatonicGaugeBridge", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "PlatonicGaugeBridge"
+
+[[lean_lib]]
+name = "VerifyAxioms"
