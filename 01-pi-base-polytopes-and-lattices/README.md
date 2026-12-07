@@ -1,12 +1,12 @@
 # Pi-Base Polytopes and Lattices
 
-> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 8 verified public entries.
+> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 10 verified public entries.
 
 Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 203.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 907.**
 
 ## Contents
 
@@ -20,6 +20,8 @@ Every result below is published in its own originating public repository. Ground
 | 6 | [Continuum CFRP truss homogenization and specific-rigidity limits](#fibral-rigidity-cfrp) | `2026-11-15T03:53:23Z` | `N1` | `exact-Q` |
 | 7 | [Bar-preserving folds from F_n to D_n in every dimension, and from F_8 to E_8](#incentre-dn-e8-folds) (pending merge) | `2026-11-21T01:01:49Z` | `N1` | `exact-Q` |
 | 8 | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](#pi-packing-covering-dichotomy) | `2026-12-01T10:02:47Z` | `N1` | `Lean4` |
+| 9 | [Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations)](#coxeter-pi-dichotomy-nonade) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
+| 10 | [Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations)](#lattice-isotropy-v120-four-design) (pending merge) | `2026-12-02T17:45:52Z` | `N1` | `Lean4` |
 
 ---
 
@@ -265,6 +267,87 @@ Every result below is published in its own originating public repository. Ground
 
 ---
 
+## Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `coxeter-pi-dichotomy-nonade`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T16:09:06Z`
+- **Author date (UTC):** `2026-12-02T16:09:06Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T16:09:06Z`
+- **Originating commit:** [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c)
+- **Preservation tag:** [`preserve/ground0/coxeter-pi-dichotomy-nonade`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/coxeter-pi-dichotomy-nonade)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#33`](https://github.com/Foundation-0/continuum/pull/33), ref `pull/33/head`)
+- **Originating license (SPDX):** `MIT`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 255
+
+**Discovery.** Upgrades pi-packing-covering-dichotomy (Foundation-0/continuum @ d02c95b9885e0f3af26aae043f353433c181da2f) from algebraic Chebyshev predicates to unconditional constructive CReal angles via sibling TrigCReal (59 directly upgraded theorems plus 1 explicitly scoped Leech decoupling upgrade, transparently keeping 143 already-unconditional algebraic theorems separate), and adds 102 new theorems completing 100% of irreducible finite Coxeter root shells via branch-free constructive Weyl-chamber Voronoi optimality: I_2(m)/G_2 (Class I), B_n=C_n (Class I iff n in {2,4,8}), F_4=D_4 U D_4* (unconditional Class II), H_3 (unconditional Class II with exact ordering theta_edge < theta_tri < theta_pent correcting swapped hole identification), and H_4 (unconditional Class II).
+
+**Verification.** Lean 4.36.0 pure Init (lake-manifest.json packages: [], referencing sibling local source trees ../trig-creal and ../pi-packing-covering-dichotomy via srcDir in lakefile.toml with zero external packages); lake build RC=0 with 0 errors and 0 warnings. VerifyAxioms.lean runs a live #print axioms audit across all 255 public declarations: 35 axiom-free, 15 [propext], and 205 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). Upgrades pi-packing-covering-dichotomy (d02c95b9885e0f3af26aae043f353433c181da2f) without altering the original anchor. Pinned at open pull-request head Foundation-0/continuum#33 (0994c4c7fe93b0b28c472fd537c94f9ef9f7736c); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Classical Coxeter groups, regular polytopes, spherical Voronoi/deep-hole geometry (Coxeter 1948; Humphreys 1990; Conway & Sloane 1999), Niven's theorem (1956), and the prior anchored algebraic package pi-packing-covering-dichotomy (d02c95b9885e0f3af26aae043f353433c181da2f) are credited prior art. Honest boundary: leech_conditional_spherical_pi_defect upgrades the Niven step unconditionally to CReal while preserving spherical 11-design and Voronoi facet-rationality hypotheses explicitly; no N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeter.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeter.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeterGeo.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeterGeo.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeterVoronoi.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/NonADECoxeterVoronoi.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/PiDichotomyUpgrade.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/CoxeterPiDichotomy/PiDichotomyUpgrade.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/LICENSE`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/LICENSE)
+- [`packages/coxeter-pi-dichotomy-nonade/README.md`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/README.md)
+- [`packages/coxeter-pi-dichotomy-nonade/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/VerifyAxioms.lean)
+- [`packages/coxeter-pi-dichotomy-nonade/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/lake-manifest.json)
+- [`packages/coxeter-pi-dichotomy-nonade/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/lakefile.toml)
+- [`packages/coxeter-pi-dichotomy-nonade/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c/packages/coxeter-pi-dichotomy-nonade/lean-toolchain)
+
+---
+
+## Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `lattice-isotropy-v120-four-design`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T17:45:52Z`
+- **Author date (UTC):** `2026-12-02T17:45:52Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T17:45:52Z`
+- **Originating commit:** [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea)
+- **Preservation tag:** [`preserve/ground0/lattice-isotropy-v120-four-design`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/lattice-isotropy-v120-four-design)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#35`](https://github.com/Foundation-0/continuum/pull/35), ref `pull/35/head`)
+- **Originating license (SPDX):** `MIT`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 449
+
+**Discovery.** Self-contained pure-Init Lean 4.36.0 algebraic formalization across five modules (ZPhi 181, ChebyshevObstruction 50, V120Geometry 36, FourDesignIsotropy 106, V720Covering 76; 449 public declarations including 259 theorems): constructs ordered integral domains Z[phi] and Z[phi,sqrt(2)] with exported conj/norm homomorphisms; proves all-q Gauss-Lemma, F4, and mod-151 Chebyshev obstructions for V120, V600, and V720 (including v720_cov_double_annihilating_quartic); proves non-degenerate FourthMomentBalance (beta > 0, excluding 0/0) and cleared Cauchy-Born Zener ratios across all-n concrete dnRootList n (isotropic iff n = 4), directional degrees 1-4 for 2V120 and 2E8 (with twoE8Shell_nodup and combined e8_odd_moment_zero), and concrete 4,096-word G24 (lambda_1=253, lambda_2=77) Conway-Sloane shape evaluation; and proves duplicate-free 720-vertex v720S2, entrywise nonnegative H4 chamber certificate matrices M^(0) (4x4) and M^(3) (6x6), v720_chamber_cone_covering_bound with explicit nonnegative winning inner products, and tight bisector witness W1, paired with a zero-float exact-arithmetic Python verifier and test suite.
+
+**Verification.** Lean 4.36.0 pure Init (lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (55/55 jobs, 0 errors, 0 warnings). VerifyAxioms.lean runs a live 1-for-1 #print axioms sweep across all 449 LatticeIsotropy public declarations: 247 axiom-free, 40 [propext], 1 [Quot.sound], and 161 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). verify_lattice_isotropy.py --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (19,625 AST nodes with 0 floats and 0 bare asserts, 14/14 deep negative controls rejected, 5/5 zero-arg pytest groups passing, 16/16 deps/ mirrors SHA-256 verified and excluded from the 449 count). Pinned at open pull-request head Foundation-0/continuum#35 (ec784af154808d1e60025fa59396956e346e78ea); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Classical 4D regular polytopes and H4 reflection geometry (Coxeter 1948/1973), Gauss's Lemma (1801), Chebyshev polynomials (1854/1859), Niven/Conway-Jones rationality criteria (1956/1976), cubic Zener elastic anisotropy (1948), spherical 4-designs (Delsarte-Goethals-Seidel 1977; Venkov 1984/2001), the Golay code G24 (1949), and the Leech lattice (Leech 1967; Conway & Sloane 1999) are credited prior art. Honest boundaries: LatticeIsotropy is purely algebraic over Z, Z[phi], and Z[phi,sqrt(2)] (constructive CReal pi/cos/arccos/Niven upgrades live in companion entry schur-lattice-creal-upgrade at the same commit); Lean certifies single-circumcenter Voronoi optimality on 2V120, the Z[phi,sqrt(2)]>=0 H4 fundamental-chamber cone covering bound, and the concrete 4,096-word G24 Conway-Sloane shape evaluation, while explicit enumeration of all 600 V120 tetrahedral cells, 120 V600 dodecahedral cells, 196,560 minimal Leech vectors, and H4 reflection closure live in verify_lattice_isotropy.py. Read-only SHA-pinned upstream mirrors in deps/ are excluded from the 449-declaration count. No N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/lattice-isotropy-upgrade/ATTRIBUTION.md`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/ATTRIBUTION.md)
+- [`packages/lattice-isotropy-upgrade/LICENSE`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/LICENSE)
+- [`packages/lattice-isotropy-upgrade/LatticeIsotropy.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/LatticeIsotropy.lean)
+- [`packages/lattice-isotropy-upgrade/LatticeIsotropy/ChebyshevObstruction.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/LatticeIsotropy/ChebyshevObstruction.lean)
+- [`packages/lattice-isotropy-upgrade/LatticeIsotropy/FourDesignIsotropy.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/LatticeIsotropy/FourDesignIsotropy.lean)
+- [`packages/lattice-isotropy-upgrade/LatticeIsotropy/V120Geometry.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/LatticeIsotropy/V120Geometry.lean)
+- [`packages/lattice-isotropy-upgrade/LatticeIsotropy/V720Covering.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/LatticeIsotropy/V720Covering.lean)
+- [`packages/lattice-isotropy-upgrade/LatticeIsotropy/ZPhi.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/LatticeIsotropy/ZPhi.lean)
+- [`packages/lattice-isotropy-upgrade/README.md`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/README.md)
+- [`packages/lattice-isotropy-upgrade/VERIFICATION_RECEIPT.md`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/VERIFICATION_RECEIPT.md)
+- [`packages/lattice-isotropy-upgrade/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/VerifyAxioms.lean)
+- [`packages/lattice-isotropy-upgrade/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/lake-manifest.json)
+- [`packages/lattice-isotropy-upgrade/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/lakefile.toml)
+- [`packages/lattice-isotropy-upgrade/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/lean-toolchain)
+- [`packages/lattice-isotropy-upgrade/test_lattice_isotropy.py`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/test_lattice_isotropy.py)
+- [`packages/lattice-isotropy-upgrade/verify_lattice_isotropy.py`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/verify_lattice_isotropy.py)
+
+---
+Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
+
+Back to the [master index](../INDEX.md).
+
+---
 
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 

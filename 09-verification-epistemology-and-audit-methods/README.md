@@ -312,3 +312,9 @@ Every result below is published in its own originating public repository. Ground
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
 Back to the [master index](../INDEX.md).
+
+---
+
+Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
+
+Back to the [master index](../INDEX.md).

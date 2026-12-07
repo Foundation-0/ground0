@@ -8,35 +8,63 @@ Ground Zero hosts no research of its own. It indexes work that is already public
 
 | Measure | Count |
 | --- | ---: |
-| Verified public breakthroughs indexed | **86** |
-| Pure-Init Lean 4.36.0 theorems indexed | **1,203** |
+| Verified public breakthroughs indexed | **100** |
+| Pure-Init Lean 4.36.0 theorems indexed | **6,043** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
-| Annotated preservation tags | 78 created, 8 to be created (see below) |
-| Novelty tiers | `N1` x 73, `N2` x 13 |
+| Annotated preservation tags | 92 created, 8 to be created (see below)
+| Novelty tiers | `N1` x 87, `N2` x 13 |
 
-The 1,203 indexed theorems are kernel-checked in Lean 4.36.0 with **no Mathlib and no external Lean packages**: every declaration depends on at most `[propext, Quot.sound]`, with zero `sorryAx` and zero `Classical.choice`. They are distributed across five packages:
+The 6,043 indexed declarations are kernel-checked in Lean 4.36.0 with **no Mathlib and no external Lake packages**: every declaration depends on at most `[propext, Quot.sound]`, with zero `sorryAx` and zero `Classical.choice`. They are distributed across nineteen entries:
 
 - **212** - [`boltzmann-lumpability-metashield`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/formal-claims-audit`
+- **444** - [`continuum-core-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md) in `Foundation-0/continuum` (pending merge)
+- **255** - [`coxeter-pi-dichotomy-nonade`](01-pi-base-polytopes-and-lattices/README.md) in `Foundation-0/continuum` (pending merge)
+- **315** - [`gl-gauge-theory`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/continuum` (pending merge)
+- **542** - [`isp-pure-init`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) in `Foundation-0/continuum` (pending merge)
 - **266** - [`kahler-schur-ptkrein`](04-kahler-geometry-bregman-and-pt-krein/README.md) in `Foundation-0/continuum`
+- **449** - [`lattice-isotropy-v120-four-design`](01-pi-base-polytopes-and-lattices/README.md) in `Foundation-0/continuum` (pending merge)
+- **435** - [`nimbus-sheaf-lean`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) in `Foundation-0/continuum` (pending merge)
 - **203** - [`pi-packing-covering-dichotomy`](01-pi-base-polytopes-and-lattices/README.md) in `Foundation-0/continuum`
+- **400** - [`polymer-lean`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/continuum` (pending merge)
+- **506** - [`pure-init-physics-pack`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/continuum` (pending merge)
+- **190** - [`schur-lattice-creal-upgrade`](03-steklov-schur-and-spectral-galois-descent/README.md) in `Foundation-0/continuum` (pending merge)
 - **230** - [`schur-steklov-galois`](03-steklov-schur-and-spectral-galois-descent/README.md) in `Foundation-0/continuum`
+- **31** - [`series-parallel-resistance-lean`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) in `Foundation-0/math0` (pending merge)
+- **152** - [`sm86-workqueue-verifier`](08-inference-kernels-and-silicon-architectures/README.md) in `Foundation-0/continuum` (pending merge)
 - **292** - [`strassen-spectrum-dsi`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/math0`
+- **191** - [`transverse-dag-smooth-theory`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/continuum` (pending merge)
+- **702** - [`trig-creal-niven-engine`](02-continuum-foundations-and-constructive-limits/README.md) in `Foundation-0/continuum` (pending merge)
+- **228** - [`wall-breaker-adelic-dtn`](02-continuum-foundations-and-constructive-limits/README.md) in `Foundation-0/continuum` (pending merge)
 
 ### Publication state of the theorem packages
 
-All five theorem packages are **squash-merged to `main`** in their originating repositories, each landing as one clean commit after an approving review and green CI. Every package is anchored at its merged `main` commit, whose package tree is byte-identical to the audited pull-request head. The audited heads remain reachable at `refs/pull/<n>/head` in each repository; the first four keep their original anchor comments there, while the `pi-packing-covering-dichotomy` anchor comment sits on its merged commit. 81 of the 86 entries are published on their repository's `main` branch; the other 5 are pinned at the head of an open pull request and are marked pending.
+Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in their originating repositories, each anchored at its merged `main` commit. Fourteen additional theorem entries (`4,840` net distinct declarations; `trig-creal-niven-engine` incorporates and supersedes the earlier 416-declaration Pisot-period baseline with zero double-counting, and `lattice-isotropy-v120-four-design` + `schur-lattice-creal-upgrade` exclude their read-only `deps/` upstream mirrors) are anchored at their audited **open pull-request heads** (`pull-request-head-pending-merge`) with Layer 2 annotated tags and Layer 3 anchor comments in place. Overall, 81 of 100 entries are published on `main` and 19 are pinned at open pull-request heads.
 
-| Package | Pull request | Merged main commit |
-| --- | --- | --- |
-| `boltzmann-lumpability-metashield` | [Foundation-0/formal-claims-audit#21](https://github.com/Foundation-0/formal-claims-audit/pull/21) | [`6b1347dd72201e31c724f8684cba6c341bae793b`](https://github.com/Foundation-0/formal-claims-audit/commit/6b1347dd72201e31c724f8684cba6c341bae793b) |
-| `kahler-schur-ptkrein` | [Foundation-0/continuum#31](https://github.com/Foundation-0/continuum/pull/31) | [`43f4e0a8e83d2ccb0096b3efd0e8438bacec78dd`](https://github.com/Foundation-0/continuum/commit/43f4e0a8e83d2ccb0096b3efd0e8438bacec78dd) |
-| `pi-packing-covering-dichotomy` | [Foundation-0/continuum#32](https://github.com/Foundation-0/continuum/pull/32) | [`d02c95b9885e0f3af26aae043f353433c181da2f`](https://github.com/Foundation-0/continuum/commit/d02c95b9885e0f3af26aae043f353433c181da2f) |
-| `schur-steklov-galois` | [Foundation-0/continuum#30](https://github.com/Foundation-0/continuum/pull/30) | [`d12fcf82f43f3469941b46ed742c32fb6355cc4a`](https://github.com/Foundation-0/continuum/commit/d12fcf82f43f3469941b46ed742c32fb6355cc4a) |
-| `strassen-spectrum-dsi` | [Foundation-0/math0#74](https://github.com/Foundation-0/math0/pull/74) | [`df559baf3167ea8a11d01676673445474a88f3d9`](https://github.com/Foundation-0/math0/commit/df559baf3167ea8a11d01676673445474a88f3d9) |
+| Package | Pull request | Anchored commit | State |
+| --- | --- | --- | --- |
+| `boltzmann-lumpability-metashield` | [Foundation-0/formal-claims-audit#21](https://github.com/Foundation-0/formal-claims-audit/pull/21) | [`6b1347dd72201e31c724f8684cba6c341bae793b`](https://github.com/Foundation-0/formal-claims-audit/commit/6b1347dd72201e31c724f8684cba6c341bae793b) | on `main` |
+| `kahler-schur-ptkrein` | [Foundation-0/continuum#31](https://github.com/Foundation-0/continuum/pull/31) | [`43f4e0a8e83d2ccb0096b3efd0e8438bacec78dd`](https://github.com/Foundation-0/continuum/commit/43f4e0a8e83d2ccb0096b3efd0e8438bacec78dd) | on `main` |
+| `pi-packing-covering-dichotomy` | [Foundation-0/continuum#32](https://github.com/Foundation-0/continuum/pull/32) | [`d02c95b9885e0f3af26aae043f353433c181da2f`](https://github.com/Foundation-0/continuum/commit/d02c95b9885e0f3af26aae043f353433c181da2f) | on `main` |
+| `schur-steklov-galois` | [Foundation-0/continuum#30](https://github.com/Foundation-0/continuum/pull/30) | [`d12fcf82f43f3469941b46ed742c32fb6355cc4a`](https://github.com/Foundation-0/continuum/commit/d12fcf82f43f3469941b46ed742c32fb6355cc4a) | on `main` |
+| `strassen-spectrum-dsi` | [Foundation-0/math0#74](https://github.com/Foundation-0/math0/pull/74) | [`df559baf3167ea8a11d01676673445474a88f3d9`](https://github.com/Foundation-0/math0/commit/df559baf3167ea8a11d01676673445474a88f3d9) | on `main` |
+| `continuum-core-constructive-limits` | [Foundation-0/continuum#34](https://github.com/Foundation-0/continuum/pull/34) | [`82c1ffa8065502ece915cbf0e17d1928134d576f`](https://github.com/Foundation-0/continuum/commit/82c1ffa8065502ece915cbf0e17d1928134d576f) | pending (`pull/34/head`) |
+| `coxeter-pi-dichotomy-nonade` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
+| `gl-gauge-theory` | [Foundation-0/continuum#36](https://github.com/Foundation-0/continuum/pull/36) | [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a) | pending (`pull/36/head`) |
+| `isp-pure-init` | [Foundation-0/continuum#40](https://github.com/Foundation-0/continuum/pull/40) | [`774595ab27b5b74457477d387fa7394bbfe6c49f`](https://github.com/Foundation-0/continuum/commit/774595ab27b5b74457477d387fa7394bbfe6c49f) | pending (`pull/40/head`) |
+| `lattice-isotropy-v120-four-design` | [Foundation-0/continuum#35](https://github.com/Foundation-0/continuum/pull/35) | [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea) | pending (`pull/35/head`) |
+| `nimbus-sheaf-lean` | [Foundation-0/continuum#39](https://github.com/Foundation-0/continuum/pull/39) | [`63d879bc9f5f831979c5395be2a6a6c1e9ffd991`](https://github.com/Foundation-0/continuum/commit/63d879bc9f5f831979c5395be2a6a6c1e9ffd991) | pending (`pull/39/head`) |
+| `polymer-lean` | [Foundation-0/continuum#38](https://github.com/Foundation-0/continuum/pull/38) | [`963f68850683ffd0dfed56f55f84a14731adff23`](https://github.com/Foundation-0/continuum/commit/963f68850683ffd0dfed56f55f84a14731adff23) | pending (`pull/38/head`) |
+| `pure-init-physics-pack` | [Foundation-0/continuum#37](https://github.com/Foundation-0/continuum/pull/37) | [`264d4a1741011b8d0b3445c229282136bd86ac73`](https://github.com/Foundation-0/continuum/commit/264d4a1741011b8d0b3445c229282136bd86ac73) | pending (`pull/37/head`) |
+| `schur-lattice-creal-upgrade` | [Foundation-0/continuum#35](https://github.com/Foundation-0/continuum/pull/35) | [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea) | pending (`pull/35/head`) |
+| `series-parallel-resistance-lean` | [Foundation-0/math0#76](https://github.com/Foundation-0/math0/pull/76) | [`4b6a0cca23e8a88b92fae69f5203f6d035671904`](https://github.com/Foundation-0/math0/commit/4b6a0cca23e8a88b92fae69f5203f6d035671904) | pending (`pull/76/head`) |
+| `sm86-workqueue-verifier` | [Foundation-0/continuum#36](https://github.com/Foundation-0/continuum/pull/36) | [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a) | pending (`pull/36/head`) |
+| `transverse-dag-smooth-theory` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
+| `trig-creal-niven-engine` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
+| `wall-breaker-adelic-dtn` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
 
-Each merge was a squash, so the annotated `preserve/ground0/<slug>` tags pin the merged `main` commits recorded above. The first four tags were re-pointed once from the audited pull-request head; the `pi-packing-covering-dichotomy` tag was created directly on its merged commit. The audited heads stay reachable through GitHub's pull-request refs, so both the audited artifact and its published form are permanently recoverable.
+Each merged package landed by squash, so its annotated `preserve/ground0/<slug>` tag pins the merged `main` commit recorded above; the fourteen pending theorem entries are pinned at their audited pull-request heads and carry annotated `preserve/ground0/<slug>` tags and `PRESERVATION ANCHOR` commit comments so their permalinks remain permanently recoverable.
 
 ### Entries registered on 2 December 2026, anchors still to be created
 
@@ -59,14 +87,14 @@ Each of these entries is tier `N1`, the floor tier, set at registration from the
 
 | Topic | Scope | Entries | Theorems |
 | --- | --- | ---: | ---: |
-| [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md)<br>**Pi-Base Polytopes and Lattices** | Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate. | 8 | 203 |
-| [`02-continuum-foundations-and-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md)<br>**Continuum Foundations and Constructive Limits** | Foundational continuum results and their constructive limits: invariant tables, shadow dualities, curvature-triad crossovers and exact positive-definiteness certificates. | 5 | - |
-| [`03-steklov-schur-and-spectral-galois-descent`](03-steklov-schur-and-spectral-galois-descent/README.md)<br>**Steklov-Schur and Spectral Galois Descent** | Steklov and Schur-complement analysis, spectral inertia envelopes, and the algebraic Galois-descent classification of odd-harmonic coupling rings. | 7 | 230 |
+| [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md)<br>**Pi-Base Polytopes and Lattices** | Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate. | 10 | 907 |
+| [`02-continuum-foundations-and-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md)<br>**Continuum Foundations and Constructive Limits** | Foundational continuum results and their constructive limits: invariant tables, shadow dualities, curvature-triad crossovers and exact positive-definiteness certificates. | 8 | 1,374 |
+| [`03-steklov-schur-and-spectral-galois-descent`](03-steklov-schur-and-spectral-galois-descent/README.md)<br>**Steklov-Schur and Spectral Galois Descent** | Steklov and Schur-complement analysis, spectral inertia envelopes, and the algebraic Galois-descent classification of odd-harmonic coupling rings. | 8 | 420 |
 | [`04-kahler-geometry-bregman-and-pt-krein`](04-kahler-geometry-bregman-and-pt-krein/README.md)<br>**Kahler Geometry, Bregman and PT-Krein** | Kahler and Bregman geometry, exact Hermitian positivity certificates, and PT-symmetric Krein-space phase structure. | 2 | 266 |
-| [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tensors-open-systems-and-lumpability/README.md)<br>**Strassen Tensors, Open Systems and Lumpability** | Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants. | 5 | 504 |
-| [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md)<br>**Combinatorics, Quotient LP and Formal Mathematics** | Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora. | 16 | - |
+| [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tensors-open-systems-and-lumpability/README.md)<br>**Strassen Tensors, Open Systems and Lumpability** | Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants. | 9 | 1,916 |
+| [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md)<br>**Combinatorics, Quotient LP and Formal Mathematics** | Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora. | 19 | 1,008 |
 | [`07-hyperspheric-geometry-and-quantization`](07-hyperspheric-geometry-and-quantization/README.md)<br>**Hyperspheric Geometry and Quantization** | Spherical and hyperspherical equilibrium geometry, charge certification, lattice quantization and rotation parameterizations. | 6 | - |
-| [`08-inference-kernels-and-silicon-architectures`](08-inference-kernels-and-silicon-architectures/README.md)<br>**Inference Kernels and Silicon Architectures** | Measured inference kernels, quantized model releases, verified compilers and the silicon and telemetry constraints that bound them. | 11 | - |
+| [`08-inference-kernels-and-silicon-architectures`](08-inference-kernels-and-silicon-architectures/README.md)<br>**Inference Kernels and Silicon Architectures** | Measured inference kernels, quantized model releases, verified compilers and the silicon and telemetry constraints that bound them. | 12 | 152 |
 | [`09-verification-epistemology-and-audit-methods`](09-verification-epistemology-and-audit-methods/README.md)<br>**Verification Epistemology and Audit Methods** | The verification method itself: claim ledgers, adversarial audit protocols, certificate compilers and honest novelty accounting. | 11 | - |
 | [`10-historical-mathematics-and-heritage-bridges`](10-historical-mathematics-and-heritage-bridges/README.md)<br>**Historical Mathematics and Heritage Bridges** | Exact structural reconstructions of historical mathematics and classical heritage operator traditions, treated as mathematics rather than as attribution claims. | 2 | - |
 | [`11-bio-digital-swarms-and-collaborative-fabrics`](11-bio-digital-swarms-and-collaborative-fabrics/README.md)<br>**Bio-Digital Swarms and Collaborative Fabrics** | Biological and bio-hybrid measurement, identifiability proofs, structural engineering certificates, and the agent and collaboration substrates that carry the work. | 13 | - |
@@ -88,7 +116,7 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 ## Reading the record
 
 - [`INDEX.md`](INDEX.md) - master chronological and topical index.
-- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 86 entries.
+- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 92 entries.
 - `<topic>/PROVENANCE.json` - per-topic machine-readable metadata.
 - `<topic>/README.md` - per-result narrative, verification detail and key-file permalinks.
 
@@ -98,9 +126,9 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 | --- | --- |
 | `C11` | compiled and executed C11 reference implementation (4 entries) |
 | `CUDA` | measured on GPU hardware (5 entries) |
-| `Lean4` | machine-checked by the Lean kernel (27 entries) |
-| `empirical` | measured against real-world data or instrumentation (12 entries) |
-| `exact-Q` | exact rational / integer certificate, no floating point (29 entries) |
+| `Lean4` | machine-checked by the Lean kernel (41 entries) |
+| `empirical` | measured against real-world data or instrumentation (9 entries) |
+| `exact-Q` | exact rational / integer certificate, no floating point (24 entries) |
 | `methodology` | documented, replayable process rather than a numeric oracle (9 entries) |
 
 ### Novelty tiers
@@ -121,7 +149,7 @@ The Ground Zero ledger itself - its index text, metadata and verification toolin
 - `UNDECLARED` - GitHub reports no license for the originating repository. No reuse permission is implied; consult the repository and its authors.
 - `NOASSERTION` - GitHub detected a license file it could not map to a single SPDX identifier. Read the file at the pinned commit.
 
-The five theorem packages ship their own `LICENSE` inside the package directory, and the first four also ship an `ATTRIBUTION.md`; those files, pinned at the originating commit, govern the packages.
+The nineteen indexed theorem entries ship their own `LICENSE` inside their package directories, and the first four also ship an `ATTRIBUTION.md`; those files, pinned at the originating commit, govern the packages.
 
 ## Verification
 

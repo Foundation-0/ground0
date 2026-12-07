@@ -1,12 +1,12 @@
 # Steklov-Schur and Spectral Galois Descent
 
-> Topic `03-steklov-schur-and-spectral-galois-descent` of [Ground Zero](https://github.com/Foundation-0/ground0). 7 verified public entries.
+> Topic `03-steklov-schur-and-spectral-galois-descent` of [Ground Zero](https://github.com/Foundation-0/ground0). 8 verified public entries.
 
 Steklov and Schur-complement analysis, spectral inertia envelopes, and the algebraic Galois-descent classification of odd-harmonic coupling rings.
 
 Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 230.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 420.**
 
 ## Contents
 
@@ -19,6 +19,7 @@ Every result below is published in its own originating public repository. Ground
 | 5 | [Two-loop omitted-variable Schur defect and orthogonal gauge invariance](#continuum-schur-omitted-gauge-invariance) | `2026-12-01T01:36:43Z` | `N2` | `Lean4` |
 | 6 | [Taylor-tower AD Schur inertia challenge](#continuum-taylor-ad-schur-inertia) | `2026-12-01T01:52:01Z` | `N1` | `Lean4` |
 | 7 | [All-even-N Schur-Steklov-pi Galois descent (230 pure-Init Lean 4.36.0 theorems)](#schur-steklov-galois) | `2026-12-01T09:10:31Z` | `N1` | `Lean4` |
+| 8 | [Unconditional constructive-real CReal analytic upgrades of SchurSteklov Galois descent and LatticeIsotropy V120/V600/V720 angles (190 pure-Init Lean 4.36.0 declarations)](#schur-lattice-creal-upgrade) (pending merge) | `2026-12-02T17:45:52Z` | `N1` | `Lean4` |
 
 ---
 
@@ -242,6 +243,45 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/schur-steklov-galois/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/d12fcf82f43f3469941b46ed742c32fb6355cc4a/packages/schur-steklov-galois/lean-toolchain)
 - [`packages/schur-steklov-galois/test_schur_steklov_controls.py`](https://github.com/Foundation-0/continuum/blob/d12fcf82f43f3469941b46ed742c32fb6355cc4a/packages/schur-steklov-galois/test_schur_steklov_controls.py)
 - [`packages/schur-steklov-galois/verify_schur_steklov.py`](https://github.com/Foundation-0/continuum/blob/d12fcf82f43f3469941b46ed742c32fb6355cc4a/packages/schur-steklov-galois/verify_schur_steklov.py)
+
+---
+
+## Unconditional constructive-real CReal analytic upgrades of SchurSteklov Galois descent and LatticeIsotropy V120/V600/V720 angles (190 pure-Init Lean 4.36.0 declarations)
+
+- **Slug:** `schur-lattice-creal-upgrade`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-02T17:45:52Z`
+- **Author date (UTC):** `2026-12-02T17:45:52Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-02T17:45:52Z`
+- **Originating commit:** [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea)
+- **Preservation tag:** [`preserve/ground0/schur-lattice-creal-upgrade`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/schur-lattice-creal-upgrade)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** pending merge ([`Foundation-0/continuum#35`](https://github.com/Foundation-0/continuum/pull/35), ref `pull/35/head`)
+- **Originating license (SPDX):** `MIT`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4` - machine-checked by the Lean kernel
+- **Theorems indexed:** 190
+
+**Discovery.** Unconditional pure-Init Lean 4.36.0 constructive-real (TrigCReal.CReal) analytic upgrade across three modules (CRealComplexCore 64 [49 theorems], SchurUpgrade 70 [57 theorems], LatticeUpgrade 56 [47 theorems]; 190 public declarations including 153 theorems): builds positive CReal reciprocal crealInvPos, continuity-lifted sinCReal Taylor sandwiches and positivity on (0, pi), and constructive complex ring CComplex with De Moivre's theorem; upgrades schur-steklov-galois (d12fcf82f43f3469941b46ed742c32fb6355cc4a) unconditionally across GaloisDescent (10 theorems), ConcreteRings (10 theorems, including constructive irrationality of S_10(0,1)), and SteklovEnvelope (8 theorems via Archimedes pi brackets); and embeds ZPhi and ZPhiSqrt2 injectively and order-preservingly into CReal to upgrade companion lattice-isotropy-v120-four-design (ec784af154808d1e60025fa59396956e346e78ea) with exact arccosCReal angles, theta_pack(V120) = pi/10, theta_cov(V120) + theta_pack(V600) = pi/6, unconditional Niven irrationality (~IsRealPiRational) for theta_cov(V120), theta_pack(V600), and theta_cov(V720), and CReal lifting of the V720 chamber cone covering bound.
+
+**Verification.** Lean 4.36.0 pure Init (lake-manifest.json packages: [], referencing SHA-256-pinned read-only local source mirrors deps/trig-creal and deps/schur-steklov-galois plus sibling LatticeIsotropy via srcDir with zero external Lake downloads); isolated temporary-directory lake build RC=0 (55/55 jobs, 0 errors, 0 warnings). VerifyAxioms.lean runs a live 1-for-1 #print axioms sweep across all 190 SchurLatticeUpgrade public declarations: 1 [propext] and 189 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). Upgrades schur-steklov-galois (d12fcf82f43f3469941b46ed742c32fb6355cc4a) and companion lattice-isotropy-v120-four-design (ec784af154808d1e60025fa59396956e346e78ea) without altering prior anchors. Pinned at open pull-request head Foundation-0/continuum#35 (ec784af154808d1e60025fa59396956e346e78ea); pending merge.
+
+**Law-4 novelty and scope.** Tier N1 under Law 4 (honest novelty and mechanism-first prior art). Classical Steklov-Schur complements (Steklov 1902; Schur 1917), Archimedes pi brackets, Bishop constructive reals (Bishop 1967; Bishop & Bridges 1985), De Moivre's theorem, Taylor series, Niven's theorem (1956), classical Mathlib/Mizar/Isabelle/Coq formalizations, and the prior anchored algebraic packages schur-steklov-galois (d12fcf82f43f3469941b46ed742c32fb6355cc4a), trig-creal-niven-engine (0994c4c7fe93b0b28c472fd537c94f9ef9f7736c), and companion lattice-isotropy-v120-four-design (ec784af154808d1e60025fa59396956e346e78ea) are credited prior art. Honest boundaries: upgrades SchurSteklov and LatticeIsotropy to unconditional constructive CReal theorems without mutating prior anchors; read-only SHA-pinned upstream source mirrors in deps/trig-creal/ (9 files) and deps/schur-steklov-galois/ (7 files) are bundled strictly for standalone builds and excluded from the 190-declaration count (zero double-counting). No N2 claim is made.
+
+**Key files at the originating commit.**
+
+- [`packages/lattice-isotropy-upgrade/ATTRIBUTION.md`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/ATTRIBUTION.md)
+- [`packages/lattice-isotropy-upgrade/LICENSE`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/LICENSE)
+- [`packages/lattice-isotropy-upgrade/README.md`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/README.md)
+- [`packages/lattice-isotropy-upgrade/SchurLatticeUpgrade.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/SchurLatticeUpgrade.lean)
+- [`packages/lattice-isotropy-upgrade/SchurLatticeUpgrade/CRealComplexCore.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/SchurLatticeUpgrade/CRealComplexCore.lean)
+- [`packages/lattice-isotropy-upgrade/SchurLatticeUpgrade/LatticeUpgrade.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/SchurLatticeUpgrade/LatticeUpgrade.lean)
+- [`packages/lattice-isotropy-upgrade/SchurLatticeUpgrade/SchurUpgrade.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/SchurLatticeUpgrade/SchurUpgrade.lean)
+- [`packages/lattice-isotropy-upgrade/VERIFICATION_RECEIPT.md`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/VERIFICATION_RECEIPT.md)
+- [`packages/lattice-isotropy-upgrade/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/VerifyAxioms.lean)
+- [`packages/lattice-isotropy-upgrade/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/lake-manifest.json)
+- [`packages/lattice-isotropy-upgrade/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/lakefile.toml)
+- [`packages/lattice-isotropy-upgrade/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/lean-toolchain)
+- [`packages/lattice-isotropy-upgrade/test_lattice_isotropy.py`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/test_lattice_isotropy.py)
+- [`packages/lattice-isotropy-upgrade/verify_lattice_isotropy.py`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/verify_lattice_isotropy.py)
 
 ---
 
