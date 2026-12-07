@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-Nineteen standalone Lean `4.36.0` packages (`25` proof modules, `4,273` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`44/44` compiled modules passing with exit status `0`).
+Twenty-six standalone Lean `4.36.0` packages (`33` proof modules, `6,014` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`59/59` compiled modules passing with exit status `0`).
 
-Across all `4,273` public theorems, `3,489` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
+Across all `6,014` public theorems, `5,230` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
 
 ## Package Inventory
 
@@ -28,6 +28,13 @@ Across all `4,273` public theorems, `3,489` depend on no axioms at all (`[]`), `
 | [`ground0-para-polytr-lean`](ground0-para-polytr-lean/README.md) | `Ground0ParaOptic`, `Ground0PolyTr`, `Ground0PCWSCFunctor` | `335` | `335 []` | Parameterized optics/lenses `Para(Optic)`, Nash laxator (`S_M ⊠`), `PolyTr` coproducts/finite-product obstruction/all-depth monoidal closure (`UTree k`), traced `OrgTr` coalitions, and sequential compiler functor with constructive `N_cal < K` vs. full-rank obstruction duality | — |
 | [`pc-wsc-seq-lean`](pc-wsc-seq-lean/README.md) | `PCWSCSeqDepthCert`, `SmolLM2SeqDepthCert` | `266` | `266 []` | Multi-layer sequential proof-carrying weight-space compilation telescopic depth-$L$ bounds (`237`) and deterministically emitted depth-24 `SmolLM2-360M` calibration-only certificates including negative-control rejections and `OVERFIT_OBSTRUCTION` witnesses (`29`) | — |
 | [`braid-sw-plato-lean`](braid-sw-plato-lean/README.md) | `SafetyWireConeCert` | `155` | `155 []` | Universal sparse-mask (`|S| < d`) safety-wire cone-bypass obstruction with $m = 8$ orthogonal bypass witness, Dual-Gram Lagrange spectral cone certificates, benign-only blind-spot obstruction, and Sloane `Had.16.3` orthogonality & 1-sparse spike dispersion | — |
+| [`pc-wsc-v1-lean`](pc-wsc-v1-lean/README.md) | `PCWSCCompositionCert`, `PCWSCEmittedCert` | `275` | `275 []` | Proof-carrying weight-space compilation V1.1: weighted Young inequalities, right/left nullspace & whitened edit invariance, zero-extra-bit accounting (`233`), and deterministically emitted calibration-only `SmolLM2-360M` layer certificates (`42`) | — |
+| [`math2stat-wsp-v1-lean`](math2stat-wsp-v1-lean/README.md) | `MathToStatCompiler` | `292` | `292 []` | Arbitrary-dimension recursive-tuple vector/matrix algebra (`IVec n`, `Mat m n`), gauge-aligned nullspace compilation & overlap obstructions, closed-form verifier-covariance optimality $\Delta W^*$, and fraction-free `N_cal < r` rank obstruction & recovery | — |
+| [`continuum-silisphere-v1-lean`](continuum-silisphere-v1-lean/README.md) | `ContinuumExtranumeric` | `203` | `203 []` | Constructive gauge-quotient universality, radix `{3, 7, 13}` & fixed-grid/warp aliasing obstructions, exact rational `Cayley-2D`/`Cayley-SU(2)`/arbitrary-dimension Woodbury-Cayley norm conservation, `Had4`/`Had16` dispersion, and depth-$L$ `PC-WSC` compatibility | — |
+| [`horology-operators-v1-lean`](horology-operators-v1-lean/README.md) | `HorologyOperators` | `240` | `240 []` | Classical horology operators (`O1`–`O6`): Tourbillon cyclic averaging & resonance, Stern-Brocot `SL(2, Z)` mediants, Willis epicyclic/Ṭūsī/CRT, Airy $\mathbb{Z}[i]$ phase-symmetry, fusee & Harrison 2-material quadratic MTE vs. 3-material Cramer nullspace, Euler involute & linear intertwiners | — |
+| [`vehicle-operators-v1-lean`](vehicle-operators-v1-lean/README.md) | `VehicleOperators` | `223` | `223 []` | Vehicle & propulsion operators (`V1`–`V6`): Watt-Maxwell 3rd-order Routh-Hurwitz & droop, Inline-6 mirror vs. Inline-4/Lanchester `2x`, Froude-Rankine high-bypass & exact Betz `16/27`, Clarke-Park $dq$ decoupling & regenerative loss, coaxial/cavitation/metacentric stability | — |
+| [`f1-hypercar-operators-v1-lean`](f1-hypercar-operators-v1-lean/README.md) | `F1HypercarOperators` | `243` | `243 []` | Formula 1 & hypercar frontier operators (`F1`–`F6`): multi-jet TJI covering, camless Freevalve bang-bang & ramp loss, dual-reservoir co-state $\lambda^*$ KKT & harvest deadband, Malcolm Smith inerter translation invariance, Kamm friction-circle torque vectoring, Venturi porpoising, Helmholtz & axial-flux `R^3` | — |
+| [`aero-maritime-operators-v1-lean`](aero-maritime-operators-v1-lean/README.md) | `AeroMaritimeOperators` | `265` | `265 []` | Aerospace & maritime frontier operators (`A1`–`A6`): AC75 apparent-wind amplification & $d_1 d_2 \ge 1$ wall, hydrofoil escape, coprime anti-resonance & 2-stage $1/\omega^4$ raft, planform specular-lobe sparsification, fly-by-wire RSS & bandwidth cliffs, Oswatitsch $1/N^2$ & Whitcomb curvature, single-crystal yield & AESA $N^2$/Nyquist | — |
 
 ## Verification
 
@@ -37,6 +44,6 @@ for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
   PYTHONDONTWRITEBYTECODE=1 python3 $flags scripts/verify_lean_packages.py
 done
 
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 19 packages:
-PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 2
+# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 26 packages:
+PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
 ```

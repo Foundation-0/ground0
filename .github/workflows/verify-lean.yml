@@ -70,6 +70,13 @@ jobs:
           - ground0-para-polytr-lean
           - pc-wsc-seq-lean
           - braid-sw-plato-lean
+          - pc-wsc-v1-lean
+          - math2stat-wsp-v1-lean
+          - continuum-silisphere-v1-lean
+          - horology-operators-v1-lean
+          - vehicle-operators-v1-lean
+          - f1-hypercar-operators-v1-lean
+          - aero-maritime-operators-v1-lean
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
