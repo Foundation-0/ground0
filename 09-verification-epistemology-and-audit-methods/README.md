@@ -1,6 +1,6 @@
 # Verification Epistemology and Audit Methods
 
-> Topic `09-verification-epistemology-and-audit-methods` of [Ground Zero](https://github.com/Foundation-0/ground0). 8 verified public entries.
+> Topic `09-verification-epistemology-and-audit-methods` of [Ground Zero](https://github.com/Foundation-0/ground0). 11 verified public entries.
 
 The verification method itself: claim ledgers, adversarial audit protocols, certificate compilers and honest novelty accounting.
 
@@ -11,13 +11,16 @@ Every result below is published in its own originating public repository. Ground
 | # | Result | First published (UTC) | Tier | Oracle |
 | ---: | --- | --- | --- | --- |
 | 1 | [Foundation0 open discovery and claim-check ledger](#f0-claim-ledger) | `2026-10-11T15:58:33Z` | `N1` | `methodology` |
-| 2 | [Overdue-data metascience pilot on unreleased deposited datasets](#overdue-data-pilot) | `2026-10-19T21:28:12Z` | `N1` | `empirical` |
-| 3 | [Exact-rational certificate compiler to pure-Init Lean](#point-charges-lean-compiler) | `2026-10-28T05:04:24Z` | `N1` | `Lean4` |
-| 4 | [Machine-checked Lean formalization of gravity scaling claims](#gravity-formal-claims) | `2026-11-11T16:54:07Z` | `N1` | `Lean4` |
-| 5 | [Exoplanets Frontier epistemic claims ledger and transit pipeline](#exoplanets-frontier-claims) | `2026-11-12T12:44:43Z` | `N1` | `empirical` |
-| 6 | [Cave Expedition independent adversarial verification ledger](#cave-expedition-ledger) | `2026-11-21T00:51:51Z` | `N1` | `methodology` |
-| 7 | [Aletheia ten-gate adversarial verification method and novelty taxonomy](#aletheia-verification-method) | `2026-11-21T02:12:29Z` | `N1` | `methodology` |
-| 8 | [Proving Grounds public proof-priority credit ledger](#proving-grounds-credit-ledger) | `2026-11-30T06:26:57Z` | `N1` | `methodology` |
+| 2 | [ASASSN-21co eclipses recovered on 1902 and 1985 Harvard plates](#plate-eclipses-asassn21co) | `2026-10-18T21:44:09Z` | `N1` | `empirical` |
+| 3 | [Overdue-data metascience pilot on unreleased deposited datasets](#overdue-data-pilot) | `2026-10-19T21:28:12Z` | `N1` | `empirical` |
+| 4 | [Pilot matching of anonymous RISM manuscripts to attributed works by their opening notes](#rism-anon-incipit-match-pilot) | `2026-10-19T21:50:57Z` | `N1` | `empirical` |
+| 5 | [Pilot recovery of known recurrent-nova eruptions on Harvard plates](#plate-novae-known-eruption-pilot) | `2026-10-19T21:52:03Z` | `N1` | `empirical` |
+| 6 | [Exact-rational certificate compiler to pure-Init Lean](#point-charges-lean-compiler) | `2026-10-28T05:04:24Z` | `N1` | `Lean4` |
+| 7 | [Machine-checked Lean formalization of gravity scaling claims](#gravity-formal-claims) | `2026-11-11T16:54:07Z` | `N1` | `Lean4` |
+| 8 | [Exoplanets Frontier epistemic claims ledger and transit pipeline](#exoplanets-frontier-claims) | `2026-11-12T12:44:43Z` | `N1` | `empirical` |
+| 9 | [Cave Expedition independent adversarial verification ledger](#cave-expedition-ledger) | `2026-11-21T00:51:51Z` | `N1` | `methodology` |
+| 10 | [Aletheia ten-gate adversarial verification method and novelty taxonomy](#aletheia-verification-method) | `2026-11-21T02:12:29Z` | `N1` | `methodology` |
+| 11 | [Proving Grounds public proof-priority credit ledger](#proving-grounds-credit-ledger) | `2026-11-30T06:26:57Z` | `N1` | `methodology` |
 
 ---
 
@@ -46,6 +49,35 @@ Every result below is published in its own originating public repository. Ground
 
 ---
 
+## ASASSN-21co eclipses recovered on 1902 and 1985 Harvard plates
+
+- **Slug:** `plate-eclipses-asassn21co`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-10-18T21:44:09Z`
+- **Author date (UTC):** `2026-10-18T21:44:09Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-10-18T21:44:09Z`
+- **Originating commit:** [`fd94933d594980df0879597061f7f358502f4c00`](https://github.com/Foundation-0/plate-eclipses/commit/fd94933d594980df0879597061f7f358502f4c00)
+- **Preservation tag:** [`preserve/ground0/plate-eclipses-asassn21co`](https://github.com/Foundation-0/plate-eclipses/releases/tag/preserve/ground0/plate-eclipses-asassn21co) (to be created when this registration is approved; see the overview)
+- **Preservation label:** `preservation-critical` (`#B60205`) (applied with the tag)
+- **Origin repository:** [`Foundation-0/plate-eclipses`](https://github.com/Foundation-0/plate-eclipses) (public)
+- **Publication state:** published on `main`
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `empirical` - measured against real-world data or instrumentation
+
+**Discovery.** Finds eclipses of the long-period eclipsing star ASASSN-21co on digitised Harvard plates from 1902 and 1985, giving a period of 4,343.3 +/- 1.1 days and a next primary eclipse centred on 3 Feb 2033 +/- 3.5 days. The same search found no credible historical events for the rest of the project's list of stars.
+
+**Verification.** Checked by a null test on 319 comparison stars, a blind period scan against 40 null runs, and a re-measurement from plate images that shares nothing with the DASCH photometry except the plate scan. The 1902 eclipse rests on one plate. The repository labels the result claimed and not peer reviewed; no person outside the project has checked it.
+
+**Law-4 novelty and scope.** Tier N1 is the catalogue's floor tier, set at registration from the repository's own status line; no prior-art audit was made for this registration. Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.
+
+**Key files at the originating commit.**
+
+- [`README.md`](https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/README.md)
+- [`results/asassn21co.json`](https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/results/asassn21co.json)
+- [`results/nulltest.txt`](https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/results/nulltest.txt)
+- [`results/period_scan_asassn21co.txt`](https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/results/period_scan_asassn21co.txt)
+- [`results/remeasure.txt`](https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/results/remeasure.txt)
+
+---
+
 ## Overdue-data metascience pilot on unreleased deposited datasets
 
 - **Slug:** `overdue-data-pilot`
@@ -68,6 +100,60 @@ Every result below is published in its own originating public repository. Ground
 **Key files at the originating commit.**
 
 - [`README.md`](https://github.com/Foundation-0/overdue-data/blob/e7d6c8e6e42f888ffee829f010b7f3659cb7093f/README.md)
+
+---
+
+## Pilot matching of anonymous RISM manuscripts to attributed works by their opening notes
+
+- **Slug:** `rism-anon-incipit-match-pilot`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-10-19T21:50:57Z`
+- **Author date (UTC):** `2026-10-19T21:50:57Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-10-19T21:50:57Z`
+- **Originating commit:** [`92102a402f339691a365c2fd20f0598208872538`](https://github.com/Foundation-0/rism-anon/commit/92102a402f339691a365c2fd20f0598208872538)
+- **Preservation tag:** [`preserve/ground0/rism-anon-incipit-match-pilot`](https://github.com/Foundation-0/rism-anon/releases/tag/preserve/ground0/rism-anon-incipit-match-pilot) (to be created when this registration is approved; see the overview)
+- **Preservation label:** `preservation-critical` (`#B60205`) (applied with the tag)
+- **Origin repository:** [`Foundation-0/rism-anon`](https://github.com/Foundation-0/rism-anon) (public)
+- **Publication state:** published on `main`
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `empirical` - measured against real-world data or instrumentation
+
+**Discovery.** On the RISM export of 1 October 2026, 13,696 of 138,817 anonymous records with a usable incipit open with the same 12 notes as attributed records by exactly one composer. 3,980 of those are chorales, sacred songs and chorale arrangements, where shared tunes are expected and a match says little.
+
+**Verification.** Exact match on the first 12 pitches, re-run on the same export on 19 Oct 2026 with identical output. The repository labels the pilot claimed and not peer reviewed: the matches are candidates, not attributions, and none has been checked by a person.
+
+**Law-4 novelty and scope.** Tier N1 is the catalogue's floor tier, set at registration from the repository's own status line; no prior-art audit was made for this registration. Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.
+
+**Key files at the originating commit.**
+
+- [`README.md`](https://github.com/Foundation-0/rism-anon/blob/92102a402f339691a365c2fd20f0598208872538/README.md)
+- [`pilot/match.py`](https://github.com/Foundation-0/rism-anon/blob/92102a402f339691a365c2fd20f0598208872538/pilot/match.py)
+- [`results/pilot-2026-10-19.md`](https://github.com/Foundation-0/rism-anon/blob/92102a402f339691a365c2fd20f0598208872538/results/pilot-2026-10-19.md)
+
+---
+
+## Pilot recovery of known recurrent-nova eruptions on Harvard plates
+
+- **Slug:** `plate-novae-known-eruption-pilot`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-10-19T21:52:03Z`
+- **Author date (UTC):** `2026-10-19T21:52:03Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-10-19T21:52:03Z`
+- **Originating commit:** [`7ec7280963bc442c0daec416bd58bb009c413ab6`](https://github.com/Foundation-0/plate-novae/commit/7ec7280963bc442c0daec416bd58bb009c413ab6)
+- **Preservation tag:** [`preserve/ground0/plate-novae-known-eruption-pilot`](https://github.com/Foundation-0/plate-novae/releases/tag/preserve/ground0/plate-novae-known-eruption-pilot) (to be created when this registration is approved; see the overview)
+- **Preservation label:** `preservation-critical` (`#B60205`) (applied with the tag)
+- **Origin repository:** [`Foundation-0/plate-novae`](https://github.com/Foundation-0/plate-novae) (public)
+- **Publication state:** published on `main`
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `empirical` - measured against real-world data or instrumentation
+
+**Discovery.** Pilot on five stars: a search of Harvard plate photometry recovers 5 of 17 known eruptions of T Pyx, U Sco and RS Oph between 1890 and 1989 (6 with a fainter quiet level). Three plates from one series show RS Oph brighter than usual in March 1914; the repository calls this an unverified flag, not a discovery.
+
+**Verification.** A script lists plates more than 2 magnitudes brighter than a star's quiet level and groups them in time; the comparison across plate series was applied by hand to the printed groups. Five stars are too few to measure a false-alarm rate. The repository labels the pilot claimed and not peer reviewed; no person outside the project has checked it.
+
+**Law-4 novelty and scope.** Tier N1 is the catalogue's floor tier, set at registration from the repository's own status line; no prior-art audit was made for this registration. Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.
+
+**Key files at the originating commit.**
+
+- [`README.md`](https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/README.md)
+- [`pilot/erupt.py`](https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/pilot/erupt.py)
+- [`results/pilot-2026-10-19.txt`](https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/results/pilot-2026-10-19.txt)
 
 ---
 
@@ -222,6 +308,12 @@ Every result below is published in its own originating public repository. Ground
 
 ---
 
+
+Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
+
+Back to the [master index](../INDEX.md).
+
+---
 
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 

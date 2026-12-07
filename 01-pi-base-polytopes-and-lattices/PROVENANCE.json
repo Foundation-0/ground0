@@ -229,6 +229,44 @@
       "verification_summary": "Extends the incentre unit-spring rigidity theory to physical axial CFRP struts with area-graded tow allocations and specific-rigidity limits on the bridged cross-polytope. Verified by PROOF.md and primary-datasheet tensile/modulus benchmarks."
     },
     {
+      "author_date_utc": "2026-11-21T01:01:49Z",
+      "committer_date_utc": "2026-11-21T01:01:49Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/ALL_N_DN_FOLD_PROOF.md",
+        "https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/E8_SPINOR_FOLD_PROOF.md",
+        "https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/all_n_dn_fold_certificate.json",
+        "https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/e8_spinor_fold_certificate.json",
+        "https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/verify_e8_spinor_fold.py"
+      ],
+      "key_files": [
+        "results/expedition-dn-e8-folds/ALL_N_DN_FOLD_PROOF.md",
+        "results/expedition-dn-e8-folds/E8_SPINOR_FOLD_PROOF.md",
+        "results/expedition-dn-e8-folds/all_n_dn_fold_certificate.json",
+        "results/expedition-dn-e8-folds/e8_spinor_fold_certificate.json",
+        "results/expedition-dn-e8-folds/verify_e8_spinor_fold.py"
+      ],
+      "license": "NOASSERTION",
+      "merge_status": "pull-request-head-pending-merge",
+      "novelty_scope": "Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "exact-Q",
+      "origin_commit_sha": "33ff6da0c52b2fb3023ca06d200eab1bec32c0a3",
+      "origin_commit_url": "https://github.com/Foundation-0/incentre-lattices/commit/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3",
+      "origin_ref": "pull/106/head",
+      "origin_repo": "Foundation-0/incentre-lattices",
+      "original_published_utc": "2026-11-21T01:01:49Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/incentre-dn-e8-folds",
+      "preservation_tag_url": "https://github.com/Foundation-0/incentre-lattices/releases/tag/preserve/ground0/incentre-dn-e8-folds",
+      "pull_request_url": "https://github.com/Foundation-0/incentre-lattices/pull/106",
+      "slug": "incentre-dn-e8-folds",
+      "summary": "A study in an open pull request: explicit continuous motions of ball-and-bar frameworks that keep every bar length, from the arrangement F_n to the lattice D_n for all n >= 3, a four-dimensional D_4 case, and an eight-dimensional fold from F_8 to E_8, with partial results in 16 and 24 dimensions.",
+      "theorem_count": null,
+      "title": "Bar-preserving folds from F_n to D_n in every dimension, and from F_8 to E_8",
+      "topic_folder": "01-pi-base-polytopes-and-lattices",
+      "verification_summary": "Each fold has an exact certificate and a standalone verifier script in the pull request. The pull request cites its own team's audit labels, whose records are not in the repository. No person has reviewed it, and it is not merged."
+    },
+    {
       "author_date_utc": "2026-12-01T10:02:47Z",
       "committer_date_utc": "2026-12-01T10:02:47Z",
       "key_file_permalinks": [
@@ -395,7 +433,7 @@
       "verification_summary": "Lean 4.36.0 pure Init (lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (55/55 jobs, 0 errors, 0 warnings). VerifyAxioms.lean runs a live 1-for-1 #print axioms sweep across all 449 LatticeIsotropy public declarations: 247 axiom-free, 40 [propext], 1 [Quot.sound], and 161 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). verify_lattice_isotropy.py --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (19,625 AST nodes with 0 floats and 0 bare asserts, 14/14 deep negative controls rejected, 5/5 zero-arg pytest groups passing, 16/16 deps/ mirrors SHA-256 verified and excluded from the 449 count). Pinned at open pull-request head Foundation-0/continuum#35 (ec784af154808d1e60025fa59396956e346e78ea); pending merge."
     }
   ],
-  "entry_count": 9,
+  "entry_count": 10,
   "ledger_repo": "Foundation-0/ground0",
   "schema": "ground0-topic-provenance/1",
   "theorem_count_total": 907,
