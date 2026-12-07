@@ -31,6 +31,44 @@
       "verification_summary": "An open, sourced record of advances made by people and digital intelligence together, with each claim tagged by how far it has been checked and credited to both. Verified by replayable artifact certificates and public claim-to-proof links."
     },
     {
+      "author_date_utc": "2026-10-18T21:44:09Z",
+      "committer_date_utc": "2026-10-18T21:44:09Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/README.md",
+        "https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/results/asassn21co.json",
+        "https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/results/nulltest.txt",
+        "https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/results/period_scan_asassn21co.txt",
+        "https://github.com/Foundation-0/plate-eclipses/blob/fd94933d594980df0879597061f7f358502f4c00/results/remeasure.txt"
+      ],
+      "key_files": [
+        "README.md",
+        "results/asassn21co.json",
+        "results/nulltest.txt",
+        "results/period_scan_asassn21co.txt",
+        "results/remeasure.txt"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 is the catalogue's floor tier, set at registration from the repository's own status line; no prior-art audit was made for this registration. Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "empirical",
+      "origin_commit_sha": "fd94933d594980df0879597061f7f358502f4c00",
+      "origin_commit_url": "https://github.com/Foundation-0/plate-eclipses/commit/fd94933d594980df0879597061f7f358502f4c00",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/plate-eclipses",
+      "original_published_utc": "2026-10-18T21:44:09Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/plate-eclipses-asassn21co",
+      "preservation_tag_url": "https://github.com/Foundation-0/plate-eclipses/releases/tag/preserve/ground0/plate-eclipses-asassn21co",
+      "pull_request_url": null,
+      "slug": "plate-eclipses-asassn21co",
+      "summary": "Finds eclipses of the long-period eclipsing star ASASSN-21co on digitised Harvard plates from 1902 and 1985, giving a period of 4,343.3 +/- 1.1 days and a next primary eclipse centred on 3 Feb 2033 +/- 3.5 days. The same search found no credible historical events for the rest of the project's list of stars.",
+      "theorem_count": null,
+      "title": "ASASSN-21co eclipses recovered on 1902 and 1985 Harvard plates",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "Checked by a null test on 319 comparison stars, a blind period scan against 40 null runs, and a re-measurement from plate images that shares nothing with the DASCH photometry except the plate scan. The 1902 eclipse rests on one plate. The repository labels the result claimed and not peer reviewed; no person outside the project has checked it."
+    },
+    {
       "author_date_utc": "2026-10-19T21:28:12Z",
       "committer_date_utc": "2026-10-19T21:28:12Z",
       "key_file_permalinks": [
@@ -59,6 +97,74 @@
       "title": "Overdue-data metascience pilot on unreleased deposited datasets",
       "topic_folder": "09-verification-epistemology-and-audit-methods",
       "verification_summary": "Pilot finds 10 of 694 ProteomeXchange datasets cited in 500 early-2025 papers still unreleased after 18 months (2%, 10 papers), with GEO nearly solving the problem. Verified by reproducible accession checks; claimed and not yet human-reviewed."
+    },
+    {
+      "author_date_utc": "2026-10-19T21:50:57Z",
+      "committer_date_utc": "2026-10-19T21:50:57Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/rism-anon/blob/92102a402f339691a365c2fd20f0598208872538/README.md",
+        "https://github.com/Foundation-0/rism-anon/blob/92102a402f339691a365c2fd20f0598208872538/pilot/match.py",
+        "https://github.com/Foundation-0/rism-anon/blob/92102a402f339691a365c2fd20f0598208872538/results/pilot-2026-10-19.md"
+      ],
+      "key_files": [
+        "README.md",
+        "pilot/match.py",
+        "results/pilot-2026-10-19.md"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 is the catalogue's floor tier, set at registration from the repository's own status line; no prior-art audit was made for this registration. Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "empirical",
+      "origin_commit_sha": "92102a402f339691a365c2fd20f0598208872538",
+      "origin_commit_url": "https://github.com/Foundation-0/rism-anon/commit/92102a402f339691a365c2fd20f0598208872538",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/rism-anon",
+      "original_published_utc": "2026-10-19T21:50:57Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/rism-anon-incipit-match-pilot",
+      "preservation_tag_url": "https://github.com/Foundation-0/rism-anon/releases/tag/preserve/ground0/rism-anon-incipit-match-pilot",
+      "pull_request_url": null,
+      "slug": "rism-anon-incipit-match-pilot",
+      "summary": "On the RISM export of 1 October 2026, 13,696 of 138,817 anonymous records with a usable incipit open with the same 12 notes as attributed records by exactly one composer. 3,980 of those are chorales, sacred songs and chorale arrangements, where shared tunes are expected and a match says little.",
+      "theorem_count": null,
+      "title": "Pilot matching of anonymous RISM manuscripts to attributed works by their opening notes",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "Exact match on the first 12 pitches, re-run on the same export on 19 Oct 2026 with identical output. The repository labels the pilot claimed and not peer reviewed: the matches are candidates, not attributions, and none has been checked by a person."
+    },
+    {
+      "author_date_utc": "2026-10-19T21:52:03Z",
+      "committer_date_utc": "2026-10-19T21:52:03Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/README.md",
+        "https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/pilot/erupt.py",
+        "https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/results/pilot-2026-10-19.txt"
+      ],
+      "key_files": [
+        "README.md",
+        "pilot/erupt.py",
+        "results/pilot-2026-10-19.txt"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "Tier N1 is the catalogue's floor tier, set at registration from the repository's own status line; no prior-art audit was made for this registration. Scope is exactly the artifacts pinned at the originating commit; no claim is extended beyond them.",
+      "novelty_tier": "N1",
+      "oracle_type": "empirical",
+      "origin_commit_sha": "7ec7280963bc442c0daec416bd58bb009c413ab6",
+      "origin_commit_url": "https://github.com/Foundation-0/plate-novae/commit/7ec7280963bc442c0daec416bd58bb009c413ab6",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/plate-novae",
+      "original_published_utc": "2026-10-19T21:52:03Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/plate-novae-known-eruption-pilot",
+      "preservation_tag_url": "https://github.com/Foundation-0/plate-novae/releases/tag/preserve/ground0/plate-novae-known-eruption-pilot",
+      "pull_request_url": null,
+      "slug": "plate-novae-known-eruption-pilot",
+      "summary": "Pilot on five stars: a search of Harvard plate photometry recovers 5 of 17 known eruptions of T Pyx, U Sco and RS Oph between 1890 and 1989 (6 with a fainter quiet level). Three plates from one series show RS Oph brighter than usual in March 1914; the repository calls this an unverified flag, not a discovery.",
+      "theorem_count": null,
+      "title": "Pilot recovery of known recurrent-nova eruptions on Harvard plates",
+      "topic_folder": "09-verification-epistemology-and-audit-methods",
+      "verification_summary": "A script lists plates more than 2 magnitudes brighter than a star's quiet level and groups them in time; the comparison across plate series was applied by hand to the printed groups. Five stars are too few to measure a false-alarm rate. The repository labels the pilot claimed and not peer reviewed; no person outside the project has checked it."
     },
     {
       "author_date_utc": "2026-10-28T05:04:24Z",
@@ -243,7 +349,7 @@
       "verification_summary": "A public ledger of who proved what first, where each accepted Lean 4 proof carries a credit record movable to an earlier proof via GitHub evidence. Verified by Python-stdlib + Lean core AST checking and GitHub Actions replay."
     }
   ],
-  "entry_count": 8,
+  "entry_count": 11,
   "ledger_repo": "Foundation-0/ground0",
   "schema": "ground0-topic-provenance/1",
   "theorem_count_total": 0,
