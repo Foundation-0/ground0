@@ -1,6 +1,6 @@
 # Pi-Base Polytopes and Lattices
 
-> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 9 verified public entries.
+> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 10 verified public entries.
 
 Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate.
 
@@ -18,9 +18,10 @@ Every result below is published in its own originating public repository. Ground
 | 4 | [All 880 complex realizations of the L880 framework made real](#rigid-realizations-l880-all-real) | `2026-11-11T14:24:27Z` | `N2` | `exact-Q` |
 | 5 | [Occupied fraction versus unbounded access in sphere-octahedral frameworks](#vitruvian3d-access-geometry) | `2026-11-12T23:11:09Z` | `N1` | `exact-Q` |
 | 6 | [Continuum CFRP truss homogenization and specific-rigidity limits](#fibral-rigidity-cfrp) | `2026-11-15T03:53:23Z` | `N1` | `exact-Q` |
-| 7 | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](#pi-packing-covering-dichotomy) | `2026-12-01T10:02:47Z` | `N1` | `Lean4` |
-| 8 | [Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations)](#coxeter-pi-dichotomy-nonade) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
-| 9 | [Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations)](#lattice-isotropy-v120-four-design) (pending merge) | `2026-12-02T17:45:52Z` | `N1` | `Lean4` |
+| 7 | [Bar-preserving folds from F_n to D_n in every dimension, and from F_8 to E_8](#incentre-dn-e8-folds) (pending merge) | `2026-11-21T01:01:49Z` | `N1` | `exact-Q` |
+| 8 | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](#pi-packing-covering-dichotomy) | `2026-12-01T10:02:47Z` | `N1` | `Lean4` |
+| 9 | [Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations)](#coxeter-pi-dichotomy-nonade) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
+| 10 | [Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations)](#lattice-isotropy-v120-four-design) (pending merge) | `2026-12-02T17:45:52Z` | `N1` | `Lean4` |
 
 ---
 
@@ -198,6 +199,35 @@ Every result below is published in its own originating public repository. Ground
 
 ---
 
+## Bar-preserving folds from F_n to D_n in every dimension, and from F_8 to E_8
+
+- **Slug:** `incentre-dn-e8-folds`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-11-21T01:01:49Z`
+- **Author date (UTC):** `2026-11-21T01:01:49Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-11-21T01:01:49Z`
+- **Originating commit:** [`33ff6da0c52b2fb3023ca06d200eab1bec32c0a3`](https://github.com/Foundation-0/incentre-lattices/commit/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3)
+- **Preservation tag:** [`preserve/ground0/incentre-dn-e8-folds`](https://github.com/Foundation-0/incentre-lattices/releases/tag/preserve/ground0/incentre-dn-e8-folds) (to be created when this registration is approved; see the overview)
+- **Preservation label:** `preservation-critical` (`#B60205`) (applied with the tag)
+- **Origin repository:** [`Foundation-0/incentre-lattices`](https://github.com/Foundation-0/incentre-lattices) (public)
+- **Publication state:** pending: head of open pull request [Foundation-0/incentre-lattices#106](https://github.com/Foundation-0/incentre-lattices/pull/106), not merged
+- **Originating license (SPDX):** `NOASSERTION`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `exact-Q` - exact rational / integer certificate, no floating point
+
+**Discovery.** A study in an open pull request: explicit continuous motions of ball-and-bar frameworks that keep every bar length, from the arrangement F_n to the lattice D_n for all n >= 3, a four-dimensional D_4 case, and an eight-dimensional fold from F_8 to E_8, with partial results in 16 and 24 dimensions.
+
+**Verification.** Each fold has an exact certificate and a standalone verifier script in the pull request. The pull request cites its own team's audit labels, whose records are not in the repository. No person has reviewed it, and it is not merged.
+
+**Law-4 novelty and scope.** Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.
+
+**Key files at the originating commit.**
+
+- [`results/expedition-dn-e8-folds/ALL_N_DN_FOLD_PROOF.md`](https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/ALL_N_DN_FOLD_PROOF.md)
+- [`results/expedition-dn-e8-folds/E8_SPINOR_FOLD_PROOF.md`](https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/E8_SPINOR_FOLD_PROOF.md)
+- [`results/expedition-dn-e8-folds/all_n_dn_fold_certificate.json`](https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/all_n_dn_fold_certificate.json)
+- [`results/expedition-dn-e8-folds/e8_spinor_fold_certificate.json`](https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/e8_spinor_fold_certificate.json)
+- [`results/expedition-dn-e8-folds/verify_e8_spinor_fold.py`](https://github.com/Foundation-0/incentre-lattices/blob/33ff6da0c52b2fb3023ca06d200eab1bec32c0a3/results/expedition-dn-e8-folds/verify_e8_spinor_fold.py)
+
+---
+
 ## Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)
 
 - **Slug:** `pi-packing-covering-dichotomy`
@@ -236,7 +266,6 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/pi-packing-covering-dichotomy/verify_pi_dichotomy.py`](https://github.com/Foundation-0/continuum/blob/d02c95b9885e0f3af26aae043f353433c181da2f/packages/pi-packing-covering-dichotomy/verify_pi_dichotomy.py)
 
 ---
-
 
 ## Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations)
 
@@ -314,6 +343,12 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/lattice-isotropy-upgrade/verify_lattice_isotropy.py`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/verify_lattice_isotropy.py)
 
 ---
+Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
+
+Back to the [master index](../INDEX.md).
+
+---
+
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
 Back to the [master index](../INDEX.md).
