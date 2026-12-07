@@ -1,6 +1,6 @@
 # Combinatorics, Quotient LP and Formal Mathematics
 
-> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 17 verified public entries.
+> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 19 verified public entries.
 
 Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora.
 
@@ -19,16 +19,18 @@ Every result below is published in its own originating public repository. Ground
 | 5 | [UTF-8 validator proved against its written specification](#proven-commons-utf8-verified) | `2026-10-25T14:50:21Z` | `N1` | `Lean4` |
 | 6 | [Proven Commons Lean anthology audit](#proven-commons-anthology) | `2026-10-26T16:05:28Z` | `N1` | `Lean4` |
 | 7 | [Domain-general formal-systems verified-bar MCP server](#soko-verified-mcp) | `2026-11-11T23:01:46Z` | `N1` | `C11` |
-| 8 | [Certified quotient-LP and monotone-deficit synthesizer](#quotient-lp-duality) | `2026-11-19T21:25:34Z` | `N2` | `exact-Q` |
-| 9 | [Exact permutation-sum certificates through n=20](#permutation-sums-certificates) | `2026-11-20T11:25:04Z` | `N1` | `exact-Q` |
-| 10 | [Exact Farkas-Delsarte Krawtchouk LP benchmark](#exact-farkas-delsarte-bench) | `2026-11-26T14:13:00Z` | `N1` | `exact-Q` |
-| 11 | [Sharp time-cut duality threshold N_min=18](#timecut-duality-threshold) | `2026-11-26T14:57:32Z` | `N2` | `Lean4` |
-| 12 | [Sub-million affine AG(4,q) Z-polynomial log-concavity counterexamples](#math0-ag4q-z-polynomial-counterexamples) | `2026-11-27T03:55:13Z` | `N2` | `Lean4` |
-| 13 | [Minimal P4-blowup spectral refuters and chromatic log-concavity failures](#math0-spectral-combinatorial-witnesses) | `2026-11-28T20:30:25Z` | `N2` | `exact-Q` |
-| 14 | [Formal open-problem atlas with axiom verification](#formal-open-problem-atlas) | `2026-12-01T02:02:08Z` | `N1` | `Lean4` |
-| 15 | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems)](#series-parallel-resistance-lean) (pending merge) | `2026-12-02T16:09:16Z` | `N1` | `Lean4` |
-| 16 | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations)](#nimbus-sheaf-lean) (pending merge) | `2026-12-02T23:56:51Z` | `N1` | `Lean4` |
-| 17 | [Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations)](#isp-pure-init) (pending merge) | `2026-12-03T00:42:26Z` | `N1` | `Lean4` |
+| 8 | [Delsarte upper bounds across the open GF(7), GF(8) and GF(9) code-table entries](#gfq-delsarte-table-scan) (pending merge) | `2026-11-15T09:54:19Z` | `N1` | `exact-Q` |
+| 9 | [Finite certificates for 211 more OEIS array recurrences, and a square-law theorem](#finite-state-oeis-recurrence-sweep) (pending merge) | `2026-11-15T10:07:02Z` | `N1` | `exact-Q` |
+| 10 | [Certified quotient-LP and monotone-deficit synthesizer](#quotient-lp-duality) | `2026-11-19T21:25:34Z` | `N2` | `exact-Q` |
+| 11 | [Exact permutation-sum certificates through n=20](#permutation-sums-certificates) | `2026-11-20T11:25:04Z` | `N1` | `exact-Q` |
+| 12 | [Exact Farkas-Delsarte Krawtchouk LP benchmark](#exact-farkas-delsarte-bench) | `2026-11-26T14:13:00Z` | `N1` | `exact-Q` |
+| 13 | [Sharp time-cut duality threshold N_min=18](#timecut-duality-threshold) | `2026-11-26T14:57:32Z` | `N2` | `Lean4` |
+| 14 | [Sub-million affine AG(4,q) Z-polynomial log-concavity counterexamples](#math0-ag4q-z-polynomial-counterexamples) | `2026-11-27T03:55:13Z` | `N2` | `Lean4` |
+| 15 | [Minimal P4-blowup spectral refuters and chromatic log-concavity failures](#math0-spectral-combinatorial-witnesses) | `2026-11-28T20:30:25Z` | `N2` | `exact-Q` |
+| 16 | [Formal open-problem atlas with axiom verification](#formal-open-problem-atlas) | `2026-12-01T02:02:08Z` | `N1` | `Lean4` |
+| 17 | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems)](#series-parallel-resistance-lean) (pending merge) | `2026-12-02T16:09:16Z` | `N1` | `Lean4` |
+| 18 | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations)](#nimbus-sheaf-lean) (pending merge) | `2026-12-02T23:56:51Z` | `N1` | `Lean4` |
+| 19 | [Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations)](#isp-pure-init) (pending merge) | `2026-12-03T00:42:26Z` | `N1` | `Lean4` |
 
 ---
 
@@ -207,6 +209,62 @@ Every result below is published in its own originating public repository. Ground
 **Key files at the originating commit.**
 
 - [`README.md`](https://github.com/ahrazzle/soko/blob/bea6478d96973629d60cb38bd6cc77b92eff5da6/README.md)
+
+---
+
+## Delsarte upper bounds across the open GF(7), GF(8) and GF(9) code-table entries
+
+- **Slug:** `gfq-delsarte-table-scan`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-11-15T09:54:19Z`
+- **Author date (UTC):** `2026-11-15T09:54:19Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-11-15T09:54:19Z`
+- **Originating commit:** [`7310a39ef5b010e0834999dd68049fe4e2099214`](https://github.com/Foundation-0/gfq-codes/commit/7310a39ef5b010e0834999dd68049fe4e2099214)
+- **Preservation tag:** [`preserve/ground0/gfq-delsarte-table-scan`](https://github.com/Foundation-0/gfq-codes/releases/tag/preserve/ground0/gfq-delsarte-table-scan) (to be created when this registration is approved; see the overview)
+- **Preservation label:** `preservation-critical` (`#B60205`) (applied with the tag)
+- **Origin repository:** [`Foundation-0/gfq-codes`](https://github.com/Foundation-0/gfq-codes) (public)
+- **Publication state:** pending: head of open pull request [Foundation-0/gfq-codes#19](https://github.com/Foundation-0/gfq-codes/pull/19), not merged
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `exact-Q` - exact rational / integer certificate, no floating point
+
+**Discovery.** A scan in an open pull request runs the classical Delsarte linear-programming bound over the open entries of the GF(7), GF(8) and GF(9) tables of linear codes. It reports 94, 1,408 and 916 improved upper bounds, backed by 1,519 exact certificates, with three GF(9) entries settled. No code is constructed.
+
+**Verification.** The pull request states that every certificate is accepted by five exact checkers and that the entry lists pass a bookkeeping check. It labels the scan a claimed research result with human review pending. Nothing has been sent to the table's maintainer, and it is not merged.
+
+**Law-4 novelty and scope.** Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.
+
+**Key files at the originating commit.**
+
+- [`results/gf789-delsarte-table-scan/PROOF.md`](https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/PROOF.md)
+- [`results/gf789-delsarte-table-scan/certificate.json`](https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/certificate.json)
+- [`results/gf789-delsarte-table-scan/improved_cells.csv`](https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/improved_cells.csv)
+- [`results/gf789-delsarte-table-scan/summary.json`](https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/summary.json)
+- [`results/gf789-delsarte-table-scan/verify.py`](https://github.com/Foundation-0/gfq-codes/blob/7310a39ef5b010e0834999dd68049fe4e2099214/results/gf789-delsarte-table-scan/verify.py)
+
+---
+
+## Finite certificates for 211 more OEIS array recurrences, and a square-law theorem
+
+- **Slug:** `finite-state-oeis-recurrence-sweep`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-11-15T10:07:02Z`
+- **Author date (UTC):** `2026-11-15T10:07:02Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-11-15T10:07:02Z`
+- **Originating commit:** [`dd810d4078e9b3969a9ed9c2abf272bbbbf69015`](https://github.com/Foundation-0/finite-state-proofs/commit/dd810d4078e9b3969a9ed9c2abf272bbbbf69015)
+- **Preservation tag:** [`preserve/ground0/finite-state-oeis-recurrence-sweep`](https://github.com/Foundation-0/finite-state-proofs/releases/tag/preserve/ground0/finite-state-oeis-recurrence-sweep) (to be created when this registration is approved; see the overview)
+- **Preservation label:** `preservation-critical` (`#B60205`) (applied with the tag)
+- **Origin repository:** [`Foundation-0/finite-state-proofs`](https://github.com/Foundation-0/finite-state-proofs) (public)
+- **Publication state:** pending: head of open pull request [Foundation-0/finite-state-proofs#5](https://github.com/Foundation-0/finite-state-proofs/pull/5), not merged
+- **Originating license (SPDX):** `UNDECLARED`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `exact-Q` - exact rational / integer certificate, no floating point
+
+**Discovery.** A pull request runs the repository's finite-certificate method over OEIS sequences A268622 to A270054: 211 certificates, of which 200 are new and 11 redo the main branch's own recurrences as controls, plus a square-law theorem with a written proof that brings the total to 238 computer-assisted proofs. These are proofs of existing empirical formulas, not new sequences.
+
+**Verification.** Exact integer certificates checked by the repository's verifiers. The pull request also reports that the zero-vector test on the main branch is sufficient and not necessary. It states that independent human review is pending, and it is not merged.
+
+**Law-4 novelty and scope.** Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.
+
+**Key files at the originating commit.**
+
+- [`FIRST-PASS-211.md`](https://github.com/Foundation-0/finite-state-proofs/blob/dd810d4078e9b3969a9ed9c2abf272bbbbf69015/FIRST-PASS-211.md)
+- [`README.md`](https://github.com/Foundation-0/finite-state-proofs/blob/dd810d4078e9b3969a9ed9c2abf272bbbbf69015/README.md)
+- [`SQUARE-LAW.md`](https://github.com/Foundation-0/finite-state-proofs/blob/dd810d4078e9b3969a9ed9c2abf272bbbbf69015/SQUARE-LAW.md)
 
 ---
 
@@ -422,7 +480,6 @@ Every result below is published in its own originating public repository. Ground
 
 ---
 
-
 ## Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems)
 
 - **Slug:** `series-parallel-resistance-lean`
@@ -455,6 +512,7 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/series-parallel-resistance-lean/test_series_parallel_resistance.py`](https://github.com/Foundation-0/math0/blob/4b6a0cca23e8a88b92fae69f5203f6d035671904/packages/series-parallel-resistance-lean/test_series_parallel_resistance.py)
 
 ---
+
 ## Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations)
 
 - **Slug:** `nimbus-sheaf-lean`
@@ -493,6 +551,7 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/nimbus-sheaf-lean/verify_nimbus_sheaf.py`](https://github.com/Foundation-0/continuum/blob/63d879bc9f5f831979c5395be2a6a6c1e9ffd991/packages/nimbus-sheaf-lean/verify_nimbus_sheaf.py)
 
 ---
+
 ## Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations)
 
 - **Slug:** `isp-pure-init`
@@ -531,6 +590,12 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/isp-pure-init/verify_isp_pure_init.py`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/verify_isp_pure_init.py)
 
 ---
+Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
+
+Back to the [master index](../INDEX.md).
+
+---
+
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
 Back to the [master index](../INDEX.md).

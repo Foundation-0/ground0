@@ -1,6 +1,6 @@
 # Hyperspheric Geometry and Quantization
 
-> Topic `07-hyperspheric-geometry-and-quantization` of [Ground Zero](https://github.com/Foundation-0/ground0). 4 verified public entries.
+> Topic `07-hyperspheric-geometry-and-quantization` of [Ground Zero](https://github.com/Foundation-0/ground0). 6 verified public entries.
 
 Spherical and hyperspherical equilibrium geometry, charge certification, lattice quantization and rotation parameterizations.
 
@@ -11,9 +11,11 @@ Every result below is published in its own originating public repository. Ground
 | # | Result | First published (UTC) | Tier | Oracle |
 | ---: | --- | --- | --- | --- |
 | 1 | [384-bit Krawczyk-Bareiss certification of n=7 and n=8 charge equilibria](#point-charges-n7-n8-certification) | `2026-10-18T19:26:45Z` | `N2` | `exact-Q` |
-| 2 | [A_16 [16,11,4] SECDED lattice quantization with proved rounding bounds](#siliquant-a16-lattice-quantization) | `2026-11-15T21:22:52Z` | `N1` | `exact-Q` |
-| 3 | [Single-step Cayley SO(3) full-cover theorem](#holosphere-cayley-so3-full-cover) | `2026-11-25T22:37:41Z` | `N2` | `Lean4` |
-| 4 | [Juno JIRAM PJ4 polar vortex polygons versus spherical Riesz equilibria](#juno-polar-vortex-riesz) | `2026-11-28T22:50:05Z` | `N1` | `exact-Q` |
+| 2 | [Existence certificates for central configurations of 8, 9 and 10 equal masses](#relative-equilibria-equal-mass-existence) (pending merge) | `2026-11-15T10:04:59Z` | `N1` | `exact-Q` |
+| 3 | [Four point charges with eleven equilibria, above Maxwell's bound of nine](#point-charges-four-charges-eleven) (pending merge) | `2026-11-15T15:03:56Z` | `N1` | `exact-Q` |
+| 4 | [A_16 [16,11,4] SECDED lattice quantization with proved rounding bounds](#siliquant-a16-lattice-quantization) | `2026-11-15T21:22:52Z` | `N1` | `exact-Q` |
+| 5 | [Single-step Cayley SO(3) full-cover theorem](#holosphere-cayley-so3-full-cover) | `2026-11-25T22:37:41Z` | `N2` | `Lean4` |
+| 6 | [Juno JIRAM PJ4 polar vortex polygons versus spherical Riesz equilibria](#juno-polar-vortex-riesz) | `2026-11-28T22:50:05Z` | `N1` | `exact-Q` |
 
 ---
 
@@ -42,6 +44,63 @@ Every result below is published in its own originating public repository. Ground
 - [`certificates/n4-triangle-plus-centre.json`](https://github.com/Foundation-0/point-charges/blob/51b9a0e54c93f849ddd6e0d0260a4bfc9c660722/certificates/n4-triangle-plus-centre.json)
 - [`certificates/n5-abk-bipyramid.json`](https://github.com/Foundation-0/point-charges/blob/51b9a0e54c93f849ddd6e0d0260a4bfc9c660722/certificates/n5-abk-bipyramid.json)
 - [`certificates/n6-abk-plus-centre.json`](https://github.com/Foundation-0/point-charges/blob/51b9a0e54c93f849ddd6e0d0260a4bfc9c660722/certificates/n6-abk-plus-centre.json)
+
+---
+
+## Existence certificates for central configurations of 8, 9 and 10 equal masses
+
+- **Slug:** `relative-equilibria-equal-mass-existence`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-11-15T10:04:59Z`
+- **Author date (UTC):** `2026-11-15T10:04:59Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-11-15T10:04:59Z`
+- **Originating commit:** [`d1fb6e713b08b45c3ec3687adb0109cf6eb6a257`](https://github.com/Foundation-0/relative-equilibria/commit/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257)
+- **Preservation tag:** [`preserve/ground0/relative-equilibria-equal-mass-existence`](https://github.com/Foundation-0/relative-equilibria/releases/tag/preserve/ground0/relative-equilibria-equal-mass-existence) (to be created when this registration is approved; see the overview)
+- **Preservation label:** `preservation-critical` (`#B60205`) (applied with the tag)
+- **Origin repository:** [`Foundation-0/relative-equilibria`](https://github.com/Foundation-0/relative-equilibria) (public)
+- **Publication state:** pending: head of open pull request [Foundation-0/relative-equilibria#16](https://github.com/Foundation-0/relative-equilibria/pull/16), not merged
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `exact-Q` - exact rational / integer certificate, no floating point
+
+**Discovery.** A draft pull request gives existence certificates for at least 20, 42 and 67 classes of central configurations of 8, 9 and 10 equal masses. Completeness is not proved; by the pull request's account the lists match published numerical ones.
+
+**Verification.** An exact-rational verifier in the pull request accepts each certificate, and corruption tests are included. The pull request labels each result claimed. No person has reviewed it; it is a draft, and it is not merged.
+
+**Law-4 novelty and scope.** Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.
+
+**Key files at the originating commit.**
+
+- [`certificates/cc-a1-n10.json`](https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/certificates/cc-a1-n10.json)
+- [`certificates/cc-a1-n8.json`](https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/certificates/cc-a1-n8.json)
+- [`certificates/cc-a1-n9.json`](https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/certificates/cc-a1-n9.json)
+- [`results/cc-equal-masses/README.md`](https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/results/cc-equal-masses/README.md)
+- [`results/cc-equal-masses/verify_rational.py`](https://github.com/Foundation-0/relative-equilibria/blob/d1fb6e713b08b45c3ec3687adb0109cf6eb6a257/results/cc-equal-masses/verify_rational.py)
+
+---
+
+## Four point charges with eleven equilibria, above Maxwell's bound of nine
+
+- **Slug:** `point-charges-four-charges-eleven`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-11-15T15:03:56Z`
+- **Author date (UTC):** `2026-11-15T15:03:56Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-11-15T15:03:56Z`
+- **Originating commit:** [`da0aaa4f44780e27eef1ca44d80f4d743592095a`](https://github.com/Foundation-0/point-charges/commit/da0aaa4f44780e27eef1ca44d80f4d743592095a)
+- **Preservation tag:** [`preserve/ground0/point-charges-four-charges-eleven`](https://github.com/Foundation-0/point-charges/releases/tag/preserve/ground0/point-charges-four-charges-eleven) (to be created when this registration is approved; see the overview)
+- **Preservation label:** `preservation-critical` (`#B60205`) (applied with the tag)
+- **Origin repository:** [`Foundation-0/point-charges`](https://github.com/Foundation-0/point-charges) (public)
+- **Publication state:** pending: head of open pull request [Foundation-0/point-charges#22](https://github.com/Foundation-0/point-charges/pull/22), not merged
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `exact-Q` - exact rational / integer certificate, no floating point
+
+**Discovery.** A draft pull request adds configurations of four positive point charges with exactly 11 non-degenerate equilibria, against Maxwell's bound of 9, built by two different methods. It also adds certificates for eight charges with exactly 49 equilibria and nine with exactly 64, which meet the bound and do not beat it.
+
+**Verification.** Each certificate is in the repository's format and, by the pull request's account, is accepted by its interval-arithmetic verifier, by a separately written counter, and by a checker that proves at least 11. The pull request states that the status is claimed and that both examples are very narrow: a relative change of 1e-5 destroys them. It is a draft, and it is not merged.
+
+**Law-4 novelty and scope.** Tier N1 is the catalogue's floor tier, set at registration; no prior-art audit was made for this registration. The work is the head of an open pull request and is not merged. Scope is exactly the artifacts pinned at that commit; no claim is extended beyond them.
+
+**Key files at the originating commit.**
+
+- [`certificates/n4-eleven-flat.json`](https://github.com/Foundation-0/point-charges/blob/da0aaa4f44780e27eef1ca44d80f4d743592095a/certificates/n4-eleven-flat.json)
+- [`certificates/n4-eleven-jet.json`](https://github.com/Foundation-0/point-charges/blob/da0aaa4f44780e27eef1ca44d80f4d743592095a/certificates/n4-eleven-jet.json)
+- [`certificates/n4-eleven-short.json`](https://github.com/Foundation-0/point-charges/blob/da0aaa4f44780e27eef1ca44d80f4d743592095a/certificates/n4-eleven-short.json)
+- [`certificates/n4-second-family.json`](https://github.com/Foundation-0/point-charges/blob/da0aaa4f44780e27eef1ca44d80f4d743592095a/certificates/n4-second-family.json)
 
 ---
 
@@ -132,6 +191,12 @@ Every result below is published in its own originating public repository. Ground
 
 ---
 
+
+Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
+
+Back to the [master index](../INDEX.md).
+
+---
 
 Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
