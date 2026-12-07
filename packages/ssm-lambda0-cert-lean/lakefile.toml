@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "ssm-lambda0-cert-lean"
+version = "0.1.0"
+defaultTargets = ["SSMLambda0Cert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "SSMLambda0Cert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

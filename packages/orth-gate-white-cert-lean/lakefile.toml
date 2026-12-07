@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "orth-gate-white-cert-lean"
+version = "0.1.0"
+defaultTargets = ["OrthGateWhiteCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "OrthGateWhiteCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

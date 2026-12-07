@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "dag-guard-cert-lean"
+version = "0.1.0"
+defaultTargets = ["DAGGuardCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "DAGGuardCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

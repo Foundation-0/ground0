@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "mla-spec-obstruction-cert-lean"
+version = "0.1.0"
+defaultTargets = ["MLASpecObstructionCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "MLASpecObstructionCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

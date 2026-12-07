@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "sum-or-gap-148-q149-lean"
+version = "0.1.0"
+defaultTargets = ["SumOrGap154Tighten", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "SumOrGap154Tighten"
+
+[[lean_lib]]
+name = "VerifyAxioms"

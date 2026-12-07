@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "alkashi-iterative-cert-lean"
+version = "0.1.0"
+defaultTargets = ["AlKashiIterativeCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "AlKashiIterativeCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"

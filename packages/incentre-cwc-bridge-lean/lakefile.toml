@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "incentre-cwc-bridge-lean"
+version = "0.1.0"
+defaultTargets = ["IncentreCWCBridge", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "IncentreCWCBridge"
+
+[[lean_lib]]
+name = "VerifyAxioms"
