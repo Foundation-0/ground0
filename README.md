@@ -2,6 +2,8 @@
 
 **A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
 
+**13,355 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,312 hosted in `packages/`.**
+
 Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `32` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`39` modules, `7,312` public theorems, `0` Mathlib, `0` `sorry`, `71/71` `leanchecker --fresh` passes) — `13,355` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
 
 ## At a glance
