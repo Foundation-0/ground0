@@ -2,7 +2,7 @@
 
 **A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
 
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs, UTC timestamps, annotated Git tags, labels and commit comments across `56` public repositories), and a directly buildable [`packages/`](packages/README.md) collection hosting `32` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`39` modules, `7,312` public theorems, `0` Mathlib, `0` `sorry`, `71/71` `leanchecker --fresh` passes) — `13,355` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
+Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `32` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`39` modules, `7,312` public theorems, `0` Mathlib, `0` `sorry`, `71/71` `leanchecker --fresh` passes) — `13,355` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
 
 ## At a glance
 
@@ -11,6 +11,7 @@ Ground Zero combines two complementary layers: a provenance preservation ledger 
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
 | Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **32** (`39` modules, **7,312** public theorems + `30` private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **13,355** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -33,9 +34,9 @@ Thirty-two standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zer
 
 See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.
 
-## Ledger entries at a glance
+## Lean theorem entries in the ledger
 
-The 6,043 indexed declarations are kernel-checked in Lean 4.36.0 with **no Mathlib and no external Lake packages**: every declaration depends on at most `[propext, Quot.sound]`, with zero `sorryAx` and zero `Classical.choice`. They are distributed across nineteen entries:
+The ledger indexes `100` entries. Nineteen of them carry the `6,043` kernel-checked Lean `4.36.0` declarations counted here; the other `81` entries have no declarations in this total. Every counted declaration is checked with **no Mathlib and no external Lake packages**, depends on at most `[propext, Quot.sound]`, and has zero `sorryAx` and zero `Classical.choice`:
 
 - **212** - [`boltzmann-lumpability-metashield`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/formal-claims-audit`
 - **444** - [`continuum-core-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md) in `Foundation-0/continuum` (pending merge)
@@ -59,7 +60,7 @@ The 6,043 indexed declarations are kernel-checked in Lean 4.36.0 with **no Mathl
 
 ### Publication state of the theorem packages
 
-Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in their originating repositories, each anchored at its merged `main` commit. Fourteen additional theorem entries (`4,840` net distinct declarations; `trig-creal-niven-engine` incorporates and supersedes the earlier 416-declaration Pisot-period baseline with zero double-counting, and `lattice-isotropy-v120-four-design` + `schur-lattice-creal-upgrade` exclude their read-only `deps/` upstream mirrors) are anchored at their audited **open pull-request heads** (`pull-request-head-pending-merge`) with Layer 2 annotated tags and Layer 3 anchor comments in place. Overall, 81 of 100 entries are published on `main` and 19 are pinned at open pull-request heads.
+Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in their originating repositories, each anchored at its merged `main` commit. Fourteen additional theorem entries (`4,840` net distinct declarations; `trig-creal-niven-engine` incorporates and supersedes the earlier 416-declaration Pisot-period baseline with zero double-counting, and `lattice-isotropy-v120-four-design` + `schur-lattice-creal-upgrade` exclude their read-only `deps/` upstream mirrors) are anchored at their audited **open pull-request heads** (`pull-request-head-pending-merge`) with Layer 2 annotated tags and Layer 3 anchor comments in place. Overall, 81 of 100 entries are published on `main` and 19 are pinned at open pull-request heads. The eight entries registered on 2 December 2026 complete that count: three are on `main` and five are pinned at open pull-request heads.
 
 | Package | Pull request | Anchored commit | State |
 | --- | --- | --- | --- |
@@ -85,9 +86,9 @@ Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in 
 
 Each merged package landed by squash, so its annotated `preserve/ground0/<slug>` tag pins the merged `main` commit recorded above; the fourteen pending theorem entries are pinned at their audited pull-request heads and carry annotated `preserve/ground0/<slug>` tags and `PRESERVATION ANCHOR` commit comments so their permalinks remain permanently recoverable.
 
-### Entries registered on 2 December 2026, anchors still to be created
+### Entries registered on 2 December 2026; external preservation anchors still pending
 
-8 entries were added on 2 December 2026 from a reading of every public Foundation-0 repository. Their Layer 1 and Layer 4 records are complete: full commit SHA, UTC timestamps, key-file permalinks, manifest and checksums. Their Layer 2 and Layer 3 anchors do not exist yet: the annotated tag `preserve/ground0/<slug>`, the `preservation-critical` label on four repositories new to this ledger, and the `PRESERVATION ANCHOR` commit comment. Those are writes to the originating repositories and are made when the registration is approved. Until then the tag links for these entries do not resolve.
+8 entries were added on 2 December 2026 from a reading of every public Foundation-0 repository. Their Ground Zero registration is merged, and their Layer 1 and Layer 4 records are complete: full commit SHA, UTC timestamps, key-file permalinks, manifest and checksums. Their Layer 2 and Layer 3 anchors remain pending: the annotated tag `preserve/ground0/<slug>`, the `preservation-critical` label on four repositories new to this ledger, and the `PRESERVATION ANCHOR` commit comment. Those are writes to the originating repositories, separate from this ledger's registration, that have not yet been created. Until they are, the tag links for these entries do not resolve.
 
 Each of these entries is tier `N1`, the floor tier, set at registration from the repository's own status line. No prior-art audit was made for them, and none has been reviewed by a person; every entry says so in its own words. 5 are the heads of open pull requests and are marked pending in every index.
 
@@ -120,13 +121,13 @@ Each of these entries is tier `N1`, the floor tier, set at registration from the
 
 ## The 4-layer Commit Preservation Protocol
 
-Every entry is protected by four independent layers. Losing any one of them still leaves the result recoverable from the other three.
+The protocol has four independent layers. Layers 1 and 4 cover every entry; Layers 2 and 3 are complete for `92` entries and pending for the eight registered on 2 December 2026. Losing any one completed layer still leaves the result recoverable from the other three.
 
 **Layer 1 - The immutable originating commit.** Each entry records the full 40-character SHA of the commit that first published the result, together with its author and committer timestamps in ISO-8601 UTC. All permalinks resolve against that SHA, never against a moving branch name.
 
-**Layer 2 - The annotated preservation tag.** A Git tag object `preserve/ground0/<slug>` is created through the GitHub Git Data API and pointed at that exact commit. Being annotated, it carries its own message, tagger and date, and it keeps the commit reachable even if every branch that contained it is deleted or rewritten.
+**Layer 2 - The annotated preservation tag.** For each entry whose anchor is complete, a Git tag object `preserve/ground0/<slug>` is created through the GitHub Git Data API and pointed at that exact commit. Being annotated, it carries its own message, tagger and date, and it keeps the commit reachable even if every branch that contained it is deleted or rewritten. The eight entries registered on 2 December 2026 are still awaiting theirs.
 
-**Layer 3 - Repository-level signalling.** Every originating repository carries the `preservation-critical` label (`#B60205`), and every originating commit carries a `PRESERVATION ANCHOR` comment naming this ledger and the tags that depend on it. A maintainer rewriting history sees the warning at the point of action.
+**Layer 3 - Repository-level signalling.** Repositories with completed anchors carry the `preservation-critical` label (`#B60205`), and anchored commits carry a `PRESERVATION ANCHOR` comment naming this ledger and the tags that depend on it. A maintainer rewriting history sees the warning at the point of action. The four repositories new to the ledger on 2 December 2026 still need the label, and those eight entries still need their commit comments.
 
 **Layer 4 - This ledger, content-addressed.** `PROVENANCE_MANIFEST.json` and the per-topic `PROVENANCE.json` files hold the machine-readable record; `SHA256SUMS` fixes the bytes of every tracked file; and `scripts/verify_ground0.py` re-checks the whole structure deterministically in CI. Any drift - a changed timestamp, a truncated SHA, a broken parity - fails the build.
 
@@ -135,7 +136,7 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 ## Reading the record
 
 - [`INDEX.md`](INDEX.md) - master chronological and topical index.
-- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 92 entries.
+- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 100 entries.
 - `<topic>/PROVENANCE.json` - per-topic machine-readable metadata.
 - `<topic>/README.md` - per-result narrative, verification detail and key-file permalinks.
 
@@ -146,8 +147,8 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 | `C11` | compiled and executed C11 reference implementation (4 entries) |
 | `CUDA` | measured on GPU hardware (5 entries) |
 | `Lean4` | machine-checked by the Lean kernel (41 entries) |
-| `empirical` | measured against real-world data or instrumentation (9 entries) |
-| `exact-Q` | exact rational / integer certificate, no floating point (24 entries) |
+| `empirical` | measured against real-world data or instrumentation (12 entries) |
+| `exact-Q` | exact rational / integer certificate, no floating point (29 entries) |
 | `methodology` | documented, replayable process rather than a numeric oracle (9 entries) |
 
 ### Novelty tiers
@@ -174,7 +175,8 @@ The nineteen indexed theorem entries ship their own `LICENSE` inside their packa
 
 ```bash
 python3 -I -B scripts/verify_ground0.py
+python3 -I -B scripts/verify_lean_packages.py
 sha256sum -c SHA256SUMS
 ```
 
-The verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. Both commands run on every push and pull request.
+The ledger verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. The package verifier audits all `32` hosted libraries and their `7,312` public theorems; its optional `--build` pass runs isolated `lake build`, `VerifyAxioms`, and `leanchecker --fresh`. These checks run in CI on every push and pull request.
