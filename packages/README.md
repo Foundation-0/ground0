@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-Sixteen standalone Lean `4.36.0` packages (`19` proof modules, `3,517` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`35/35` compiled modules passing with exit status `0`).
+Nineteen standalone Lean `4.36.0` packages (`25` proof modules, `4,273` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`44/44` compiled modules passing with exit status `0`).
 
-Across all `3,517` public theorems, `2,733` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
+Across all `4,273` public theorems, `3,489` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
 
 ## Package Inventory
 
@@ -25,6 +25,9 @@ Across all `3,517` public theorems, `2,733` depend on no axioms at all (`[]`), `
 | [`pr-collapse-whitening-cert-lean`](pr-collapse-whitening-cert-lean/README.md) | `PRCollapseWhiteningCert` | `264` | `122 []`, `11 [propext]`, `131 [propext, Quot.sound]` | Participation-ratio bounds, $k$-spike collapse, 8D `W_white` cosine-margin restoration, and indefinite Krein-space SPD whitening impossibility | [`Moissanite-Labs/silitrain#3`](https://github.com/Moissanite-Labs/silitrain/pull/3) |
 | [`dag-guard-cert-lean`](dag-guard-cert-lean/README.md) | `DAGGuardCert` | `118` | `118 []` | Sequential frame commutation, prefix-glob overlap, clean-room `PlanNode` validator failure, DAG acyclicity, CAS epoch guards, and $O(n\log n)$ scaling | — |
 | [`swa-yarn-qknorm-cert-lean`](swa-yarn-qknorm-cert-lean/README.md) | `SWAYaRNQKNormCert` | `180` | `132 []`, `15 [propext]`, `1 [Quot.sound]`, `32 [propext, Quot.sound]` | QK-RMSNorm logit ceilings, midrise quantizer blowup, exact hybrid SWA/YaRN bit-budget $L = 3W$ crossover, and asymmetric dominance | — |
+| [`ground0-para-polytr-lean`](ground0-para-polytr-lean/README.md) | `Ground0ParaOptic`, `Ground0PolyTr`, `Ground0PCWSCFunctor` | `335` | `335 []` | Parameterized optics/lenses `Para(Optic)`, Nash laxator (`S_M ⊠`), `PolyTr` coproducts/finite-product obstruction/all-depth monoidal closure (`UTree k`), traced `OrgTr` coalitions, and sequential compiler functor with constructive `N_cal < K` vs. full-rank obstruction duality | — |
+| [`pc-wsc-seq-lean`](pc-wsc-seq-lean/README.md) | `PCWSCSeqDepthCert`, `SmolLM2SeqDepthCert` | `266` | `266 []` | Multi-layer sequential proof-carrying weight-space compilation telescopic depth-$L$ bounds (`237`) and deterministically emitted depth-24 `SmolLM2-360M` calibration-only certificates including negative-control rejections and `OVERFIT_OBSTRUCTION` witnesses (`29`) | — |
+| [`braid-sw-plato-lean`](braid-sw-plato-lean/README.md) | `SafetyWireConeCert` | `155` | `155 []` | Universal sparse-mask (`|S| < d`) safety-wire cone-bypass obstruction with $m = 8$ orthogonal bypass witness, Dual-Gram Lagrange spectral cone certificates, benign-only blind-spot obstruction, and Sloane `Had.16.3` orthogonality & 1-sparse spike dispersion | — |
 
 ## Verification
 
@@ -34,6 +37,6 @@ for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
   PYTHONDONTWRITEBYTECODE=1 python3 $flags scripts/verify_lean_packages.py
 done
 
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 16 packages:
+# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 19 packages:
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 2
 ```
