@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-9-lean"
+version = "0.1.0"
+defaultTargets = ["MixedPrecisionBitnetQloraCore", "MuonShampooDiffusionCore", "CoxeterDiracBellBernoulliCore", "LaplaceIsingProjectiveSturmCore", "ManufacturingMaterialsEngineeringCore", "VerifyAxioms"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "MixedPrecisionBitnetQloraCore"
+
+[[lean_lib]]
+name = "MuonShampooDiffusionCore"
+
+[[lean_lib]]
+name = "CoxeterDiracBellBernoulliCore"
+
+[[lean_lib]]
+name = "LaplaceIsingProjectiveSturmCore"
+
+[[lean_lib]]
+name = "ManufacturingMaterialsEngineeringCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"
