@@ -1,0 +1,596 @@
+{
+  "axiom_breakdown": {
+    "disallowed": 0,
+    "propext_only": 212,
+    "propext_quot": 567,
+    "quot_only": 5,
+    "zero_axioms": 8093
+  },
+  "leanchecker_modules_replayed": 0,
+  "packages": [
+    {
+      "axioms_manifest_sha256": "4b460c2a08fce88266a5007ed4b3e1f88da6addabdc3d6d0e3d838fb87fabe9f",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 265
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "AeroMaritimeOperators"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 265,
+      "slug": "aero-maritime-operators-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "d2beb9697a8764ffb7e7c835ada4fcbd064470df22126a7647734f5ec0ea8b66",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 295
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "AlKashiIterativeCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 295,
+      "slug": "alkashi-iterative-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "7338df76757129ddcdf6f94471fa8c537b03ae03daf415afa6ff67132c1c6e90",
+      "buckets": {
+        "propext_only": 7,
+        "propext_quot": 32,
+        "quot_only": 0,
+        "zero_axioms": 8
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "BF16BitPack"
+      ],
+      "private_theorems": 30,
+      "public_theorems": 47,
+      "slug": "bf16-bitpack-feistel-lean"
+    },
+    {
+      "axioms_manifest_sha256": "68568e38ac6f7ad36100241be182e18d6ec8332b3030262e1ca9c0e1dc19a74b",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 155
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "SafetyWireConeCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 155,
+      "slug": "braid-sw-plato-lean"
+    },
+    {
+      "axioms_manifest_sha256": "1486c8b501a59cd079aabf5e2520ee7faf3dfeeb3d2dea46e3912b8096b6fabb",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 206
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "CaelisContinuumInversion"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 206,
+      "slug": "caelis-continuum-inversion-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "a5a211edeeba9bd29fad734d254a429c947c389f234799f4a8c2bf6324c52dcc",
+      "buckets": {
+        "propext_only": 35,
+        "propext_quot": 63,
+        "quot_only": 2,
+        "zero_axioms": 42
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "ChantlessFeistelCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 142,
+      "slug": "chantless-feistel-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "8abaeddc293a39d5d3aa57a9c14196df29ac5052684b63b334fee8958cf39994",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 203
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "ContinuumExtranumeric"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 203,
+      "slug": "continuum-silisphere-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "150ff48382f464be40a4f9b434e22fb50480c43b5937617785319bd032b83ead",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 162
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "CWCSiliQuantCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 162,
+      "slug": "cwc-siliquant-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "9664d7f2ca220e4deef47f989214a4a9b1f371c9c43d1466704ae876174dc22c",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 118
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "DAGGuardCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 118,
+      "slug": "dag-guard-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "3cdac955ff145857b056a00e7ffaa17c0b5c5e6996ab6330024fbebab7fd9a7c",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 502
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "CayleyOrthogonalityCore",
+        "HadamardKurtosisCore",
+        "MlaRopeAbsorptionCore",
+        "NewtonSchulzPolarCore",
+        "NumberHomologyObstructionCore"
+      ],
+      "private_theorems": 6,
+      "public_theorems": 502,
+      "slug": "exact-cert-foundations-2-lean"
+    },
+    {
+      "axioms_manifest_sha256": "d55c9a835b6cd005f8defe14966add6fc664b2db9ce6b9d66f098f7db8ac57d5",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 663
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "OnlineSoftmaxMonoidCore",
+        "SpeculativeCouplingCore",
+        "SymplecticStiffPadeCore",
+        "TropicalMatroidDualityCore",
+        "MicroscalingCodingCore"
+      ],
+      "private_theorems": 75,
+      "public_theorems": 663,
+      "slug": "exact-cert-foundations-3-lean"
+    },
+    {
+      "axioms_manifest_sha256": "ed61be1ce5bb7bfa4a61c0089451a419952f2cc312fe1e96504597eb223487c5",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 400
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "SymplecticCore",
+        "UltrametricCore",
+        "TransportCouplingCore",
+        "ContextualityInfoCore",
+        "AttentionMonoidCore"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 400,
+      "slug": "exact-cert-foundations-lean"
+    },
+    {
+      "axioms_manifest_sha256": "ed44979ade67b7cbac8acc34dc026cf76b49f4159b69d6c83a994d4459cffc17",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 243
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "F1HypercarOperators"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 243,
+      "slug": "f1-hypercar-operators-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "f0bfdab6a30b071c28934429f956706a390ba65b91cd81914f6597cd5c9a0c5b",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 168
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "F4OctonionCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 168,
+      "slug": "f4-octonion-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "2795630aa2430b4abf8ee012743aa29f49c7c67d4add0352d4d0a3690c05a88f",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 335
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "Ground0ParaOptic",
+        "Ground0PolyTr",
+        "Ground0PCWSCFunctor"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 335,
+      "slug": "ground0-para-polytr-lean"
+    },
+    {
+      "axioms_manifest_sha256": "6d519f4dd522d86c6d653ff0175fd010382df2aa9a11191d120642ddaa687b03",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 198
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "GwPcwscCocycle"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 198,
+      "slug": "gw-pcwsc-cocycle-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "58f35771ac8207b50230f39292440fbc53340142eafed5658be1f4801146af90",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 240
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "HorologyOperators"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 240,
+      "slug": "horology-operators-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "cb2b2720ff4456791ced026c7b41e80d166af7e3e9e61c65efb620d10afcd76b",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 243
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "IncentreCWCBridge"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 243,
+      "slug": "incentre-cwc-bridge-lean"
+    },
+    {
+      "axioms_manifest_sha256": "47ce60d015ddb44374ccb8fc45734728508f31acb9aeb11d5d432ebd65a2dfe9",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 292
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "MathToStatCompiler"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 292,
+      "slug": "math2stat-wsp-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "8a319ad3123c630f1d5bc6947df7d1cbac7122d7cda80a2019bbdb9960361563",
+      "buckets": {
+        "propext_only": 5,
+        "propext_quot": 10,
+        "quot_only": 0,
+        "zero_axioms": 175
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "MLASpecObstructionCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 190,
+      "slug": "mla-spec-obstruction-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "9b3fec48f3ec85cd7b359df848fec4af3a8bb7fef219b91bbff99dafc5360005",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 158
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "NedoCaelisPrecond"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 158,
+      "slug": "nedo-caelis-precond-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "9d55503fc9cce338111a602b814657ad058414859a3639450790486f048228c4",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 282
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "OmniRollerOperators"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 282,
+      "slug": "omni-roller-operators-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "44eef0901c8b9d22654aea13c10e27223113d8155971fcd29562bae068c55cd3",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 703
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "OpenMathLifts",
+        "ProbFormerShift",
+        "WeightSpaceHolonomy"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 703,
+      "slug": "open-math-probformer-holonomy-lean"
+    },
+    {
+      "axioms_manifest_sha256": "03a0f0bf177ffdeef24ae54b3de431faf8583a1cea7d20ab19858a30f105bda6",
+      "buckets": {
+        "propext_only": 21,
+        "propext_quot": 113,
+        "quot_only": 2,
+        "zero_axioms": 12
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "OrthGateWhiteCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 148,
+      "slug": "orth-gate-white-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "d895a0bbf7071a485ad0eaa22f295f34023b2d0652d0c2bfb01f3215e5c7f51a",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 266
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "PCWSCSeqDepthCert",
+        "SmolLM2SeqDepthCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 266,
+      "slug": "pc-wsc-seq-lean"
+    },
+    {
+      "axioms_manifest_sha256": "3d18bc78cfa9a9dc082e96f26fd217d8829acd425675d02ddc3f88c8e67179e4",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 275
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "PCWSCCompositionCert",
+        "PCWSCEmittedCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 275,
+      "slug": "pc-wsc-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "87471d6de905631c37d3964af5b6091ec7360a297cde83e33455883aa7e6d3c2",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 229
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "PlatonicGaugeBridge"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 229,
+      "slug": "platonic-wsp-interp-lean"
+    },
+    {
+      "axioms_manifest_sha256": "07b98a7c2b6e39018963bd470fb6c0b4e507121a3e357270a2024b86aed0288e",
+      "buckets": {
+        "propext_only": 11,
+        "propext_quot": 131,
+        "quot_only": 0,
+        "zero_axioms": 122
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "PRCollapseWhiteningCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 264,
+      "slug": "pr-collapse-whitening-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "8ce84d657bc77d9b21c2f218a3d2298f1a848eccd6c13abc87ceb06f75a6590f",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 225
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "QhwCayleySchurZeroPi"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 225,
+      "slug": "qhw-cayley-schur-0pi-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "caa696ea93e0fe387ffba5975f2c030203a3b98f711842b983683aa323899e39",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 101
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "SSMLambda0Cert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 101,
+      "slug": "ssm-lambda0-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "79d842aab19045fc00111efdbbd44c77911295ab3a78ba07a320301d2703851d",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 306
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "SumOrGap154Tighten"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 306,
+      "slug": "sum-or-gap-148-q149-lean"
+    },
+    {
+      "axioms_manifest_sha256": "c3eeee6e2d0d5c2395136a3c385ed19ddbfa3b0b14288a1d2d606cc1e6359a8b",
+      "buckets": {
+        "propext_only": 118,
+        "propext_quot": 186,
+        "quot_only": 0,
+        "zero_axioms": 27
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "SumOrGap",
+        "UlasStern18"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 331,
+      "slug": "sum-or-gap-ulas18-lean"
+    },
+    {
+      "axioms_manifest_sha256": "a8c564e6d2a9f64b40c05b8b666db7cf70f76cc983b7324d99c12acee9b43bb5",
+      "buckets": {
+        "propext_only": 15,
+        "propext_quot": 32,
+        "quot_only": 1,
+        "zero_axioms": 132
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "SWAYaRNQKNormCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 180,
+      "slug": "swa-yarn-qknorm-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "0a2930eaa2643993636cd6eb7862c97c3907095ea6c9c95f4d888745c0a34e87",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 223
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "VehicleOperators"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 223,
+      "slug": "vehicle-operators-v1-lean"
+    },
+    {
+      "axioms_manifest_sha256": "182237fd188b38137fb53304da3a3b8f21ddbe56a412f9cdaceb6a1aaac94fda",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 119
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "WSCompilerCert"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 119,
+      "slug": "ws-compiler-cert-lean"
+    }
+  ],
+  "packages_checked": 35,
+  "private_theorems": 111,
+  "public_theorems": 8877,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "verdict": "PASS"
+}
