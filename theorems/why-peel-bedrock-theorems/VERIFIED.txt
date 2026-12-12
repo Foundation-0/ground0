@@ -1,0 +1,13 @@
+A arithmetic: 222/24999 survive through 100000, Pell widths [144, 4900, 166464, 5654884, 192099600, 6525731524]
+A witnesses: n+1 at 12,24,112 | n at 8,44,48,88,288 | M(4)=8, cycle=-16
+Mutation suite prediction_a killed=15/15
+C power DD=913 fits k=3..9 mixed gaps=66 root problems=111 shell L=102
+Mutation suite prediction_diff killed=14/14
+B pinned=(0,2),(17,41) signed=(-25,-1),(0,24) null=PASS three-apex=64
+Meta Loewner minors=60 modes=0..4
+D Jacobi=1715 synthesis=46 slack ratios=6,4,1,2/3
+Mutation suite prediction_gram killed=18/18
+E depth=2..6 sharp, reversed=E13/4, Cayley=54, PTE delta4=720, S5=120
+E midpoint MSE=(1/64,1/128) CE micro-nat floors=(98278, 30388) -> paired=(0,0)
+Mutation suite prediction_e killed=19/19
+PASS exact CPU checks | Mutation suite 66/66 | bare assertions=0
