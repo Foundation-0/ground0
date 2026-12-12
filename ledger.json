@@ -4,7 +4,7 @@
     "propext_only": 212,
     "propext_quot": 567,
     "quot_only": 5,
-    "zero_axioms": 9773
+    "zero_axioms": 10745
   },
   "leanchecker_modules_replayed": 0,
   "packages": [
@@ -231,6 +231,26 @@
       "private_theorems": 52,
       "public_theorems": 922,
       "slug": "exact-cert-foundations-5-lean"
+    },
+    {
+      "axioms_manifest_sha256": "4653c5d8f25a11321a6c1e705801ce7128ab8760d6a669085333cec92391c8ab",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 972
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "LorentzSchwarzschildRelativityCore",
+        "WelchSuperpositionGaLoreGqaCore",
+        "HodgeSimplicialCohomologyCore",
+        "PlasmaWaveguideQuantumSpinCore",
+        "DirichletCyclotomicCatalanCore"
+      ],
+      "private_theorems": 45,
+      "public_theorems": 972,
+      "slug": "exact-cert-foundations-6-lean"
     },
     {
       "axioms_manifest_sha256": "ed61be1ce5bb7bfa4a61c0089451a419952f2cc312fe1e96504597eb223487c5",
@@ -628,9 +648,9 @@
       "slug": "ws-compiler-cert-lean"
     }
   ],
-  "packages_checked": 37,
-  "private_theorems": 222,
-  "public_theorems": 10557,
+  "packages_checked": 38,
+  "private_theorems": 267,
+  "public_theorems": 11529,
   "toolchain": "leanprover/lean4:v4.36.0",
   "verdict": "PASS"
 }

@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-The 37 packages contain 64 proof modules, 10,557 public theorems and 222
+The 38 packages contain 69 proof modules, 11,529 public theorems and 267
 private helpers. Each package builds on its own with Lean 4.36.0, imports
 only `Init` and local modules, and has no external Lake dependencies.
 
-The [static inventory](../ledger.json) counts 9,773 public theorems with
+The [static inventory](../ledger.json) counts 10,745 public theorems with
 empty axiom sets. Of the remainder, 212 use only `propext`, five use only
 `Quot.sound` and 567 use both. Each package includes a manifest in the
 same order as its `#print axioms` queries.
@@ -51,6 +51,7 @@ same order as its `#print axioms` queries.
 | [`exact-cert-foundations-3-lean`](exact-cert-foundations-3-lean/README.md) | `OnlineSoftmaxMonoidCore`, `SpeculativeCouplingCore`, `SymplecticStiffPadeCore`, `TropicalMatroidDualityCore`, `MicroscalingCodingCore` | `663` | `663 []` | Attention merges, lossless coupling, Verlet and Padé stability, duality, matroid rank, shared scales and syndrome decoding | — |
 | [`exact-cert-foundations-4-lean`](exact-cert-foundations-4-lean/README.md) | `KalmanJosephSchurCore`, `TransferMatrixChebyshevCore`, `ShamirLagrangeVandermondeCore`, `StokesLorentzMhdCore`, `ZeroShardFlashRingCore` | `758` | `758 []` | Joseph covariance, Chebyshev powers, secret sharing, Lorentz and MHD identities, sharding and causal attention | — |
 | [`exact-cert-foundations-5-lean`](exact-cert-foundations-5-lean/README.md) | `ArakawaCoriolisFluidCore`, `MuonAdamWOptimizerCore`, `BooleanFourierBentCore`, `ContinuedFracPellJacobiCore`, `KrawtchoukMacWilliamsCore` | `922` | `922 []` | Periodic stencils, polar updates, Walsh spectra, continued fractions and code bounds | — |
+| [`exact-cert-foundations-6-lean`](exact-cert-foundations-6-lean/README.md) | `LorentzSchwarzschildRelativityCore`, `WelchSuperpositionGaLoreGqaCore`, `HodgeSimplicialCohomologyCore`, `PlasmaWaveguideQuantumSpinCore`, `DirichletCyclotomicCatalanCore` | `972` | `972 []` | Schwarzschild orbits, frame bounds, simplicial cohomology, plasma dispersion, spin and finite Dirichlet rings | — |
 
 ## Verification
 
@@ -71,7 +72,7 @@ python3 -I -B scripts/verify_lean_packages.py > ledger.json
 
 For live verification, the following command builds each package in a
 temporary directory, checks the manifest against Lean output and runs
-`leanchecker --fresh` on all 101 targets. To select one package, add
+`leanchecker --fresh` on all 107 targets. To select one package, add
 `--package` followed by its directory name.
 
 ```bash

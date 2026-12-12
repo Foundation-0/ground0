@@ -5,8 +5,8 @@ repositories. Each entry pins the originating commit and UTC timestamp.
 Of these entries, 92 also have annotated preservation tags and repository anchors.
 
 The ledger indexes **6,043 Lean 4.36.0 public declarations**. Another
-**10,557 public theorems** live in the standalone [packages](packages/README.md),
-bringing the combined count to **16,600**. Of the hosted theorems, **9,773**
+**11,529 public theorems** live in the standalone [packages](packages/README.md),
+bringing the combined count to **17,572**. Of the hosted theorems, **10,745**
 have empty axiom sets.
 
 ## At a glance
@@ -15,8 +15,8 @@ have empty axiom sets.
 | --- | ---: |
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **37** (64 proof modules, **10,557** public theorems and 222 private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **16,600** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **38** (69 proof modules, **11,529** public theorems and 267 private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **17,572** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -25,7 +25,7 @@ have empty axiom sets.
 
 ## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
 
-The 37 packages use Lean 4.36.0 with no external Lake dependencies.
+The 38 packages use Lean 4.36.0 with no external Lake dependencies.
 The [package inventory](ledger.json) records the axiom sets from each
 manifest. Of the 784 theorems with a nonempty set, 212 use only
 `propext`, five use only `Quot.sound` and 567 use both.
@@ -43,6 +43,7 @@ manifest. Of the 784 theorems with a nonempty set, 212 use only
 - [**Streaming, coupling, integration, optimisation and coding**](packages/exact-cert-foundations-3-lean/README.md) contains 663 theorems with empty axiom sets. These include the block merge law for online attention, lossless speculative decoding, a Verlet stability obstruction, graphic matroid rank and the sharp energy bound for two-of-four sparsity.
 - [**Covariance, transfer matrices, interpolation, waves and training**](packages/exact-cert-foundations-4-lean/README.md) contains 758 theorems with empty axiom sets. These include optimal Kalman gain, Floquet powers, cubic secret recovery, the Alfvén speed bounds and exact work balance for striped attention.
 - [**Periodic flow, optimisation, Boolean spectra, continued fractions and codes**](packages/exact-cert-foundations-5-lean/README.md) contains 922 theorems with empty axiom sets. These include the Arakawa conservation laws, Newton–Schulz thresholds, bent duality, Eisenstein reciprocity and the Delsarte bound.
+- [**Relativity, frames, cohomology, plasma waves and arithmetic**](packages/exact-cert-foundations-6-lean/README.md) contains 972 theorems with empty axiom sets. These include the Schwarzschild stability threshold, the Welch bound, projective-plane torsion, the two-stream growth maximum and Möbius inversion.
 - **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
 
 See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.
