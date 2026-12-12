@@ -4,7 +4,7 @@
     "propext_only": 212,
     "propext_quot": 567,
     "quot_only": 5,
-    "zero_axioms": 15680
+    "zero_axioms": 15916
   },
   "leanchecker_modules_replayed": 0,
   "packages": [
@@ -385,6 +385,25 @@
       "slug": "f4-octonion-cert-lean"
     },
     {
+      "axioms_manifest_sha256": "4f233bed3a0a8e47cc209d9265b095e236d555c80c3e1a3a442f4dbc64a17994",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 55
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "GaugeMatrix",
+        "GaugeOrbit",
+        "GaugeTraces",
+        "GaugeExamples"
+      ],
+      "private_theorems": 35,
+      "public_theorems": 55,
+      "slug": "gauge-quotient-weightspace-lean"
+    },
+    {
       "axioms_manifest_sha256": "2795630aa2430b4abf8ee012743aa29f49c7c67d4add0352d4d0a3690c05a88f",
       "buckets": {
         "propext_only": 0,
@@ -631,6 +650,31 @@
       "slug": "qhw-cayley-schur-0pi-v1-lean"
     },
     {
+      "axioms_manifest_sha256": "271e6ee55544504381f2aafa1122085cca04ac55541c91d27c2c61b1a74912d5",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 181
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "CausalGramArithmetic",
+        "CausalGramGeometry",
+        "CausalGramCone",
+        "CausalGramMoments",
+        "CausalGramProbe",
+        "CausalGramInversion",
+        "CausalGramObstructions",
+        "CausalGramAmbiguity",
+        "CausalGramFrames",
+        "RelativisticVerge"
+      ],
+      "private_theorems": 0,
+      "public_theorems": 181,
+      "slug": "relativistic-verge-causalgram-lean"
+    },
+    {
       "axioms_manifest_sha256": "caa696ea93e0fe387ffba5975f2c030203a3b98f711842b983683aa323899e39",
       "buckets": {
         "propext_only": 0,
@@ -728,9 +772,9 @@
       "slug": "ws-compiler-cert-lean"
     }
   ],
-  "packages_checked": 42,
-  "private_theorems": 513,
-  "public_theorems": 16464,
+  "packages_checked": 44,
+  "private_theorems": 548,
+  "public_theorems": 16700,
   "toolchain": "leanprover/lean4:v4.36.0",
   "verdict": "PASS"
 }

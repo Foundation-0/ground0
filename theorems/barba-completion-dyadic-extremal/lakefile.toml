@@ -1,0 +1,11 @@
+name = "barba-frame"
+version = "0.1.0"
+defaultTargets = ["BarbaFrame"]
+
+[[lean_lib]]
+name = "CoreInit"
+moreLeanArgs = ["-DwarningAsError=true", "-j1"]
+
+[[lean_lib]]
+name = "BarbaFrame"
+moreLeanArgs = ["-DwarningAsError=true", "-j1"]

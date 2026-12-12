@@ -1,0 +1,36 @@
+name = "relativistic-verge-causalgram-lean"
+version = "0.1.0"
+defaultTargets = ["CausalGramArithmetic", "CausalGramGeometry", "CausalGramCone", "CausalGramMoments", "CausalGramProbe", "CausalGramInversion", "CausalGramObstructions", "CausalGramAmbiguity", "CausalGramFrames", "RelativisticVerge", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "CausalGramArithmetic"
+
+[[lean_lib]]
+name = "CausalGramGeometry"
+
+[[lean_lib]]
+name = "CausalGramCone"
+
+[[lean_lib]]
+name = "CausalGramMoments"
+
+[[lean_lib]]
+name = "CausalGramProbe"
+
+[[lean_lib]]
+name = "CausalGramInversion"
+
+[[lean_lib]]
+name = "CausalGramObstructions"
+
+[[lean_lib]]
+name = "CausalGramAmbiguity"
+
+[[lean_lib]]
+name = "CausalGramFrames"
+
+[[lean_lib]]
+name = "RelativisticVerge"
+
+[[lean_lib]]
+name = "VerifyAxioms"
