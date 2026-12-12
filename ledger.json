@@ -4,7 +4,7 @@
     "propext_only": 212,
     "propext_quot": 567,
     "quot_only": 5,
-    "zero_axioms": 14316
+    "zero_axioms": 15680
   },
   "leanchecker_modules_replayed": 0,
   "packages": [
@@ -151,6 +151,26 @@
       "private_theorems": 0,
       "public_theorems": 118,
       "slug": "dag-guard-cert-lean"
+    },
+    {
+      "axioms_manifest_sha256": "49bdbe8ee7e7bb4a8a4e148570f4102b94cac28d63c23e69f8d50c4ea2d92fd0",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 1364
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "QuantizationRotationCodebookCore",
+        "DistributedOptimizationRlDecodingCore",
+        "AnalyticNumberPellTopologyCore",
+        "ElectrochemistryThermoelectricPhotovoltaicCore",
+        "MechanicsFractureViscoelasticResonatorCore"
+      ],
+      "private_theorems": 83,
+      "public_theorems": 1364,
+      "slug": "exact-cert-foundations-10-lean"
     },
     {
       "axioms_manifest_sha256": "3cdac955ff145857b056a00e7ffaa17c0b5c5e6996ab6330024fbebab7fd9a7c",
@@ -708,9 +728,9 @@
       "slug": "ws-compiler-cert-lean"
     }
   ],
-  "packages_checked": 41,
-  "private_theorems": 430,
-  "public_theorems": 15100,
+  "packages_checked": 42,
+  "private_theorems": 513,
+  "public_theorems": 16464,
   "toolchain": "leanprover/lean4:v4.36.0",
   "verdict": "PASS"
 }

@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-The 41 packages contain 84 proof modules, 15,100 public theorems and 430
+The 42 packages contain 89 proof modules, 16,464 public theorems and 513
 private helpers. Each package builds on its own with Lean 4.36.0, imports
 only `Init` and local modules, and has no external Lake dependencies.
 
-The [static inventory](../ledger.json) counts 14,316 public theorems with
+The [static inventory](../ledger.json) counts 15,680 public theorems with
 empty axiom sets. Of the remainder, 212 use only `propext`, five use only
 `Quot.sound` and 567 use both. Each package includes a manifest in the
 same order as its `#print axioms` queries.
@@ -55,6 +55,7 @@ same order as its `#print axioms` queries.
 | [`exact-cert-foundations-7-lean`](exact-cert-foundations-7-lean/README.md) | `NetworkFlowMatchingOrderCore`, `FlashDecodingDeltaNetMoDCore`, `PolytopeEhrhartPartitionFieldsCore`, `ShallowWaterBoltzmannPhaseCore`, `QuantumHallHydrogenHarmonicOpticsCore` | `1,087` | `1,087 []` | Flows and matchings, split decoding, lattice enumeration, fluid and gas laws, Hall tensors and optical interference | — |
 | [`exact-cert-foundations-8-lean`](exact-cert-foundations-8-lean/README.md) | `QuantizationAttentionRingCore`, `SymmetricOrthogonalBraidCore`, `RelativityQuantumStatsCore`, `RigidBodyFourierNttCore`, `NumericalStabilityPercolationCore` | `1,222` | `1,222 []` | Quantization and attention, symmetric functions and braids, radiation, rigid bodies and transforms, stability and percolation | — |
 | [`exact-cert-foundations-9-lean`](exact-cert-foundations-9-lean/README.md) | `MixedPrecisionBitnetQloraCore`, `MuonShampooDiffusionCore`, `CoxeterDiracBellBernoulliCore`, `LaplaceIsingProjectiveSturmCore`, `ManufacturingMaterialsEngineeringCore` | `1,262` | `1,262 []` | Floating-point rounding, tensor preconditioning, diffusion schedules, Clifford matrices, projective incidence, spin chains and materials | — |
+| [`exact-cert-foundations-10-lean`](exact-cert-foundations-10-lean/README.md) | `QuantizationRotationCodebookCore`, `DistributedOptimizationRlDecodingCore`, `AnalyticNumberPellTopologyCore`, `ElectrochemistryThermoelectricPhotovoltaicCore`, `MechanicsFractureViscoelasticResonatorCore` | `1,364` | `1,364 []` | Orthogonal rotations, sharding and decoding, prime valuations, finite chains, thermoelectric conversion, heat exchange and fracture | — |
 
 ## Verification
 
@@ -75,7 +76,7 @@ python3 -I -B scripts/verify_lean_packages.py > ledger.json
 
 For live verification, the following command builds each package in a
 temporary directory, checks the manifest against Lean output and runs
-`leanchecker --fresh` on all 125 targets. To select one package, add
+`leanchecker --fresh` on all 131 targets. To select one package, add
 `--package` followed by its directory name.
 
 ```bash
