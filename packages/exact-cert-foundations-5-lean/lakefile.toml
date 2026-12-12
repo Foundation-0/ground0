@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-5-lean"
+version = "0.1.0"
+defaultTargets = ["ArakawaCoriolisFluidCore", "MuonAdamWOptimizerCore", "BooleanFourierBentCore", "ContinuedFracPellJacobiCore", "KrawtchoukMacWilliamsCore", "VerifyAxioms"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "ArakawaCoriolisFluidCore"
+
+[[lean_lib]]
+name = "MuonAdamWOptimizerCore"
+
+[[lean_lib]]
+name = "BooleanFourierBentCore"
+
+[[lean_lib]]
+name = "ContinuedFracPellJacobiCore"
+
+[[lean_lib]]
+name = "KrawtchoukMacWilliamsCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"

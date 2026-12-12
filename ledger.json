@@ -4,7 +4,7 @@
     "propext_only": 212,
     "propext_quot": 567,
     "quot_only": 5,
-    "zero_axioms": 8851
+    "zero_axioms": 9773
   },
   "leanchecker_modules_replayed": 0,
   "packages": [
@@ -211,6 +211,26 @@
       "private_theorems": 59,
       "public_theorems": 758,
       "slug": "exact-cert-foundations-4-lean"
+    },
+    {
+      "axioms_manifest_sha256": "ca01115a5b490ef40bb023bfc8f57c9117dd959cd30b5c4945f5702b3b477eca",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 922
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "ArakawaCoriolisFluidCore",
+        "MuonAdamWOptimizerCore",
+        "BooleanFourierBentCore",
+        "ContinuedFracPellJacobiCore",
+        "KrawtchoukMacWilliamsCore"
+      ],
+      "private_theorems": 52,
+      "public_theorems": 922,
+      "slug": "exact-cert-foundations-5-lean"
     },
     {
       "axioms_manifest_sha256": "ed61be1ce5bb7bfa4a61c0089451a419952f2cc312fe1e96504597eb223487c5",
@@ -608,9 +628,9 @@
       "slug": "ws-compiler-cert-lean"
     }
   ],
-  "packages_checked": 36,
-  "private_theorems": 170,
-  "public_theorems": 9635,
+  "packages_checked": 37,
+  "private_theorems": 222,
+  "public_theorems": 10557,
   "toolchain": "leanprover/lean4:v4.36.0",
   "verdict": "PASS"
 }
