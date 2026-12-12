@@ -53,7 +53,7 @@ finite incidence matrix.
 For logits on the log-two grid, each split stores a maximum and two
 integer numerators over the common power of two at that maximum.
 `online_rescale` changes frames and `merge_offset` transports a common
-shift through the merge. A split with zero mass is the identity. A
+shift through the merge. The canonical `empty` split is the identity (arbitrary zero-mass states such as `translate 5 empty` shift the common power-of-two frame and alter the displayed numerators). A
 fictitious zero logit adds a unit of mass. The least number of splits
 for full occupancy is characterized by the ceiling inequalities.
 
@@ -74,10 +74,10 @@ $3r,-2r$ reverse the gradient sign for positive $n,r$.
 
 Pick's formula follows from Euler characteristic and side incidence in a
 primitive triangulation. Cubic Ehrhart reciprocity separates boundary
-and interior terms at scale six. For the Reeve tetrahedron the determinant
-is $r$, the shifted simplex coefficients are $(1,0,r-1,0)$ and the
-linear coefficient is $(12-r)/6$. No intermediate integer height contains
-a lattice point.
+and interior terms at scale six. For the prescribed cubic polynomial in `reeve`, `reeve_hstar` rewrites the
+shifted coefficients as $(1,0,r-1,0)$ and the linear coefficient as $(12-r)/6$
+(determinant $r$), while the separate slice lemmas check that the unit Reeve
+tetrahedron contains no lattice point at any intermediate integer height.
 
 The Ferrers algorithm scans a bounded decreasing row profile and
 recovers it after two transpositions. The partition product computes the
