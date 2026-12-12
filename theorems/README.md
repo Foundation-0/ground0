@@ -1,0 +1,10 @@
+# Accrued Theorems & Exact-Rational Certificates
+
+Standalone theorem dossiers, verified Pure-`Init` Lean `4.36.0` closures, algebraic derivations, and standard-library exact-integer / exact-$\mathbb{Q}$ checkers accrued directly into Ground Zero.
+
+| Cluster | Domain | Formal / Oracle Artifacts | Scope & Novelty Note |
+| --- | --- | --- | --- |
+| [`barba-completion-dyadic-extremal/`](barba-completion-dyadic-extremal/README.md) | Unique Barba completion & $M(2^t) = 2^t$ ($t \ge 3$) | Pure-`Init` Lean `4.36.0` (`401` theorems, `[]` axioms at origin commit `8781a397dd4a`) + [`verify.py`](barba-completion-dyadic-extremal/verify.py) & [`rigidity_tests.py`](barba-completion-dyadic-extremal/rigidity_tests.py) | `N1` candidate pending full prior-art check |
+| [`relativistic-verge-invariants/`](relativistic-verge-invariants/README.md) | Relativistic $O^+(1, d)$ invariants & signature obstructions | [`packages/relativistic-verge-causalgram-lean/`](../packages/relativistic-verge-causalgram-lean/README.md) (`181/181 []`, `24` new in `RelativisticVerge`) + [`relativistic_verge_oracle.py`](relativistic-verge-invariants/relativistic_verge_oracle.py) (`121/121` arrows) | Exact `Int`/`Q` invariants; continuous limits outside scope |
+| [`gauge-quotient-pte-obstruction/`](gauge-quotient-pte-obstruction/README.md) | Exact weight-space gauge quotients & width-4 PTE collision | [`packages/gauge-quotient-weightspace-lean/`](../packages/gauge-quotient-weightspace-lean/README.md) (`55` public + `35` `private` = `90/90 []`) + [`verify_pte_and_traces.py`](gauge-quotient-pte-obstruction/verify_pte_and_traces.py) | `(1,5,8,12)` vs. `(2,3,10,11)` at $(26, 234, 2366)$; algebraic identities only |
+| [`tropical-farkas-and-gl-merge/`](tropical-farkas-and-gl-merge/README.md) | Farkas tropical ReLU folding & GL merge nilpotence $(D - I)^2 = 0$ | [`replay.py`](tropical-farkas-and-gl-merge/tropical_farkas/replay.py) (`27` proof bundles) & [`exact.py`](tropical-farkas-and-gl-merge/gl_merge/exact.py) (`2,012` exact `Fraction` equalities) | Exact real-box folds & finite-factor algebraic identities |
