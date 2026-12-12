@@ -83,6 +83,8 @@ jobs:
           - caelis-continuum-inversion-v1-lean
           - gw-pcwsc-cocycle-v1-lean
           - qhw-cayley-schur-0pi-v1-lean
+          - relativistic-verge-causalgram-lean
+          - gauge-quotient-weightspace-lean
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:

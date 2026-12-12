@@ -10,8 +10,8 @@ Ground Zero combines two complementary layers: a provenance preservation ledger 
 | --- | ---: |
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **32** (`39` modules, **7,312** public theorems + `30` private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **13,355** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **34** (`53` modules, **7,548** public theorems + `65` private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **13,591** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -31,8 +31,18 @@ Thirty-two standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zer
 - **Continuum Cayley–Menger factorization, Thomson–Schur generating functions, chiral Jacobians & quotient-collapse null theory (`206/206 []` Wave-6 addition):** [`caelis-continuum-inversion-v1-lean`](packages/caelis-continuum-inversion-v1-lean/README.md) (`206 []` in `CaelisContinuumInversion`, companion to [`Foundation-0/continuum#43`](https://github.com/Foundation-0/continuum/pull/43)).
 - **Jacobian-space Householder swap / causal-triangle quadrature / bilinear Kronecker risk & exact $\mathbb{Q}[i]$ Cayley–Schur / `0-π` qubit decoupling (`423/423 []` Wave-7 additions):** [`gw-pcwsc-cocycle-v1-lean`](packages/gw-pcwsc-cocycle-v1-lean/README.md) (`198 []` in `GwPcwscCocycle`) and [`qhw-cayley-schur-0pi-v1-lean`](packages/qhw-cayley-schur-0pi-v1-lean/README.md) (`225 []` in `QhwCayleySchurZeroPi`, companion to [`aska-physical/optifab#31`](https://github.com/aska-physical/optifab/pull/31)).
 - **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
+- **Relativistic $O^+(1,d)$ Minkowski invariants & neural weight-space gauge quotients (`236 []` public + `35 []` private):** [`relativistic-verge-causalgram-lean`](packages/relativistic-verge-causalgram-lean/README.md) (`181 []` across `CausalGramArithmetic`–`CausalGramFrames` and `RelativisticVerge`) and [`gauge-quotient-weightspace-lean`](packages/gauge-quotient-weightspace-lean/README.md) (`55` public + `35` private `[]` across `GaugeMatrix`, `GaugeOrbit`, `GaugeTraces`, and `GaugeExamples`).
 
 See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.
+
+## Accrued theorem dossiers (`theorems/`)
+
+Standalone mathematical theorems, Pure-`Init` Lean `4.36.0` closures, exact derivations, and standard-library rational/integer checkers live under [`theorems/`](theorems/README.md):
+
+- **Unique Barba completion & dyadic extremal theorem (`M(2^t) = 2^t` for $t \ge 3$):** [`barba-completion-dyadic-extremal`](theorems/barba-completion-dyadic-extremal/README.md) (`401` Pure-`Init` `[]`-axiom theorems at source verification, `389/389` mutants, `N1` candidate pending full prior-art check).
+- **Relativistic $O^+(1, d)$ invariants & signature obstructions:** [`relativistic-verge-invariants`](theorems/relativistic-verge-invariants/README.md) (`121/121` exact-$\mathbb{Q}$ directed causal queries, zero Casimir drift, boost recovery vs. Euclidean $SO(3)$ breakdown).
+- **Exact gauge quotients & width-4 PTE collision:** [`gauge-quotient-pte-obstruction`](theorems/gauge-quotient-pte-obstruction/README.md) (`(1, 5, 8, 12)` vs. `(2, 3, 10, 11)` collision at `(26, 234, 2366)`, width-8 parity collision, and Faddeev–LeVerrier traces).
+- **Exact Farkas tropical ReLU folding & GL merge nilpotence law (`(D - I)^2 = 0`):** [`tropical-farkas-and-gl-merge`](theorems/tropical-farkas-and-gl-merge/README.md) (`27` dual Farkas proof bundles and `2,012` exact `Fraction` equalities).
 
 ## Lean theorem entries in the ledger
 
