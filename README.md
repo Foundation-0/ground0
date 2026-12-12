@@ -4,7 +4,7 @@
 
 **14,493 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 8,450 hosted in `packages/`.**
 
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `36` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`63` modules, `8,450` public theorems + `65` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `14,493` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
+Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `36` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`63` modules, `8,450` public theorems + `71` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `14,493` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
 
 ## At a glance
 
