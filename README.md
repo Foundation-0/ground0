@@ -1,10 +1,13 @@
 # Ground Zero
 
-**A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
+Ground Zero records the provenance of 100 entries across 56 public
+repositories. Each entry pins the originating commit and UTC timestamp.
+Of these entries, 92 also have annotated preservation tags and repository anchors.
 
-**13,755 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,712 hosted in `packages/`.**
-
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `33` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`44` modules, `7,712` public theorems, `0` Mathlib, `0` `sorry`, `77/77` `leanchecker --fresh` passes) — `13,755` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
+The ledger indexes **6,043 Lean 4.36.0 public declarations**. Another
+**8,877 public theorems** live in the standalone [packages](packages/README.md),
+bringing the combined count to **14,920**. Of the hosted theorems, **8,093**
+have empty axiom sets.
 
 ## At a glance
 
@@ -12,8 +15,8 @@ Ground Zero combines two complementary layers: a provenance preservation ledger 
 | --- | ---: |
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **33** (`44` modules, **7,712** public theorems + `30` private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **13,755** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **35** (54 proof modules, **8,877** public theorems and 111 private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **14,920** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -22,7 +25,10 @@ Ground Zero combines two complementary layers: a provenance preservation ledger 
 
 ## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
 
-Thirty-three standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`) now live directly under [`packages/`](packages/README.md) (`6,928 []`, `212 [propext]`, `5 [Quot.sound]`, `567 [propext, Quot.sound]`, `0` disallowed axioms; `77/77` `leanchecker --fresh` passes). They include:
+The 35 packages use Lean 4.36.0 with no external Lake dependencies.
+The [package inventory](ledger.json) records the axiom sets from each
+manifest. Of the 784 theorems with a nonempty set, 212 use only
+`propext`, five use only `Quot.sound` and 567 use both.
 
 - **Sum-vs-OR wire record (`N1`):** [`sum-or-gap-148-q149-lean`](packages/sum-or-gap-148-q149-lean/README.md) (`306/306 []`), tightening the 24-rectangle disjoint partition of $B \otimes B$ to `|P| + |Q| = 63 + 85 = 148 < 154 < 157` so the constructive projective-plane separation triggers at prime `q = 149` ($N = 22{,}351$: unequal `83,771,548 < 83,816,250`, equal `1,872,377,869,348 < 1,873,377,003,750`).
 - **Pure mathematics & classical exactness:** [`sum-or-gap-ulas18-lean`](packages/sum-or-gap-ulas18-lean/README.md) (`331`), [`alkashi-iterative-cert-lean`](packages/alkashi-iterative-cert-lean/README.md) (`295 []`), [`incentre-cwc-bridge-lean`](packages/incentre-cwc-bridge-lean/README.md) (`243 []`), [`f4-octonion-cert-lean`](packages/f4-octonion-cert-lean/README.md) (`168 []`), and [`open-math-probformer-holonomy-lean`](packages/open-math-probformer-holonomy-lean/README.md) (`703 []` across `OpenMathLifts`, `ProbFormerShift`, and `WeightSpaceHolonomy`).
@@ -33,6 +39,8 @@ Thirty-three standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, z
 - **Continuum Cayley–Menger factorization, Thomson–Schur generating functions, chiral Jacobians & quotient-collapse null theory (`206/206 []` Wave-6 addition):** [`caelis-continuum-inversion-v1-lean`](packages/caelis-continuum-inversion-v1-lean/README.md) (`206 []` in `CaelisContinuumInversion`, companion to [`Foundation-0/continuum#43`](https://github.com/Foundation-0/continuum/pull/43)).
 - **Jacobian-space Householder swap / causal-triangle quadrature / bilinear Kronecker risk & exact $\mathbb{Q}[i]$ Cayley–Schur / `0-π` qubit decoupling (`423/423 []` Wave-7 additions):** [`gw-pcwsc-cocycle-v1-lean`](packages/gw-pcwsc-cocycle-v1-lean/README.md) (`198 []` in `GwPcwscCocycle`) and [`qhw-cayley-schur-0pi-v1-lean`](packages/qhw-cayley-schur-0pi-v1-lean/README.md) (`225 []` in `QhwCayleySchurZeroPi`, companion to [`aska-physical/optifab#31`](https://github.com/aska-physical/optifab/pull/31)).
 - [**Exact certificate foundations**](packages/exact-cert-foundations-lean/README.md) (`400/400 []`) covers symplectic maps, ultrametric balls and Hensel lifting, transport and speculative decoding, parity obstructions and information loss, and exact attention with a sharp cache eviction bound.
+- [**Rotations, transforms and obstructions**](packages/exact-cert-foundations-2-lean/README.md) contains 502 theorems with empty axiom sets, including exact fourth moments, rotary attention and convergence certificates.
+- [**Streaming, coupling, integration, optimisation and coding**](packages/exact-cert-foundations-3-lean/README.md) contains 663 theorems with empty axiom sets. These include the block merge law for online attention, lossless speculative decoding, a Verlet stability obstruction, graphic matroid rank and the sharp energy bound for two-of-four sparsity.
 - **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
 
 See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.
@@ -177,9 +185,16 @@ The nineteen indexed theorem entries ship their own `LICENSE` inside their packa
 ## Verification
 
 ```bash
-python3 -I -B scripts/verify_ground0.py
-python3 -I -B scripts/verify_lean_packages.py
+python3 -I -B verify_ledger.py
 sha256sum -c SHA256SUMS
 ```
 
-The ledger verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. The package verifier audits all `33` hosted libraries and their `7,712` public theorems; its optional `--build` pass runs isolated `lake build`, `VerifyAxioms`, and `leanchecker --fresh`. These checks run in CI on every push and pull request.
+The [ledger verifier](verify_ledger.py) checks the provenance records and
+checksums with [the preservation verifier](scripts/verify_ground0.py).
+It then compares [the package inventory](ledger.json) byte for byte with
+the output of [the static package verifier](scripts/verify_lean_packages.py).
+The inventory records zero live replays because the static check reads
+the committed manifests. CI runs the separate `--build` check for each
+package, including a fresh kernel replay of every proof module and
+`VerifyAxioms`. The [package index](packages/README.md#verification)
+gives the commands for both checks.

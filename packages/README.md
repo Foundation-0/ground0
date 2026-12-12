@@ -1,9 +1,14 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-Thirty-three standalone Lean `4.36.0` packages (`44` proof modules, `7,712` public theorems plus `30` `private` internal helper theorems in `BF16BitPack`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) verified inside `Foundation-0/ground0` with isolated `lake build`, live `VerifyAxioms.lean` manifests, and `leanchecker --fresh` kernel replay (`77/77` compiled modules passing with exit status `0`).
+The 35 packages contain 54 proof modules, 8,877 public theorems and 111
+private helpers. Each package builds on its own with Lean 4.36.0, imports
+only `Init` and local modules, and has no external Lake dependencies.
 
-Across all `7,712` public theorems, `6,928` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
+The [static inventory](../ledger.json) counts 8,093 public theorems with
+empty axiom sets. Of the remainder, 212 use only `propext`, five use only
+`Quot.sound` and 567 use both. Each package includes a manifest in the
+same order as its `#print axioms` queries.
 
 ## Package Inventory
 
@@ -42,15 +47,31 @@ Across all `7,712` public theorems, `6,928` depend on no axioms at all (`[]`), `
 | [`gw-pcwsc-cocycle-v1-lean`](gw-pcwsc-cocycle-v1-lean/README.md) | `GwPcwscCocycle` | `198` | `198 []` | Unit-Sphere (`Caelis`) Householder swap gate & exact 2D oblique Frobenius blow-up law $\|S_{\mathrm{obl}}\|_F^2 = 2(ac)^2 + (b^2+c^2-a^2)^2$ (`37.49x` witness), arbitrary-`(d,k)` KKT nonnegative cone optimality & strict span separation, zero-error 2D causal-triangle midpoint quadrature ($w_{\mathrm{diag}}=1/M^2, w_{\mathrm{off}}=2/M^2$) curing the `56x` `M=111` blow-up, Platonic Jacobian cocycle & two-sided bilinear Kronecker risk obstruction | — |
 | [`qhw-cayley-schur-0pi-v1-lean`](qhw-cayley-schur-0pi-v1-lean/README.md) | `QhwCayleySchurZeroPi` | `225` | `225 []` | Gaussian-integer $\mathbb{Z}[i]$ complex matrix algebra, arbitrary-dimension Cayley scattering $S=(Z-I)(Z+I)^{-1}=(I+Y)^{-1}(I-Y)$ & exact passivity defect $I-S^\dagger S = 2 A_{\mathrm{inv}}^\dagger(Y+Y^\dagger)A_{\mathrm{inv}}$, complex Schur reciprocity/losslessness, universal $2\times 2$ Foster adjugate residue sum rule $\sum(-2i)\operatorname{Res} Z = C^{-1}$, `0-π` qubit decoupling ($\det M=2$) & exact kinetic leakage $k_{\theta\zeta}^2 = C\varepsilon^2/(C+C_J(1-\varepsilon^2))$, Caves `595/199`, Friis dominance & SQL uniqueness | [`aska-physical/optifab#31`](https://github.com/aska-physical/optifab/pull/31) |
 | [`exact-cert-foundations-lean`](exact-cert-foundations-lean/README.md) | `SymplecticCore`, `UltrametricCore`, `TransportCouplingCore`, `ContextualityInfoCore`, `AttentionMonoidCore` | `400` | `400 []` | Symplectic integration, polynomial Hensel lifting, optimal transport and residual sampling, parity and χ² contraction, tiled attention and sharp eviction bounds | — |
+| [`exact-cert-foundations-2-lean`](exact-cert-foundations-2-lean/README.md) | `CayleyOrthogonalityCore`, `HadamardKurtosisCore`, `MlaRopeAbsorptionCore`, `NewtonSchulzPolarCore`, `NumberHomologyObstructionCore` | `502` | `502 []` | Rotations, sign transforms, rotary attention, cubic iteration and arithmetic obstructions | — |
+| [`exact-cert-foundations-3-lean`](exact-cert-foundations-3-lean/README.md) | `OnlineSoftmaxMonoidCore`, `SpeculativeCouplingCore`, `SymplecticStiffPadeCore`, `TropicalMatroidDualityCore`, `MicroscalingCodingCore` | `663` | `663 []` | Attention merges, lossless coupling, Verlet and Padé stability, duality, matroid rank, shared scales and syndrome decoding | — |
 
 ## Verification
 
-```bash
-# Static Pure-Init audit and 3-mode isolated parity (zero .lake/ created):
-for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
-  PYTHONDONTWRITEBYTECODE=1 python3 $flags scripts/verify_lean_packages.py
-done
+Run the ledger and static package checks from the repository root.
 
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 33 packages:
-PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
+```bash
+for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
+  python3 $flags verify_ledger.py
+done
+```
+
+After updating a package or its manifest, regenerate the static inventory
+before refreshing `SHA256SUMS`.
+
+```bash
+python3 -I -B scripts/verify_lean_packages.py > ledger.json
+```
+
+For live verification, the following command builds each package in a
+temporary directory, checks the manifest against Lean output and runs
+`leanchecker --fresh` on all 89 targets. To select one package, add
+`--package` followed by its directory name.
+
+```bash
+python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
 ```
