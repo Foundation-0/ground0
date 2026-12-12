@@ -84,6 +84,7 @@ jobs:
           - gw-pcwsc-cocycle-v1-lean
           - qhw-cayley-schur-0pi-v1-lean
           - exact-cert-foundations-lean
+          - exact-cert-foundations-2-lean
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
