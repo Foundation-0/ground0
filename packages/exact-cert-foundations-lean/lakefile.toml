@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-lean"
+version = "0.1.0"
+defaultTargets = ["SymplecticCore", "UltrametricCore", "TransportCouplingCore", "ContextualityInfoCore", "AttentionMonoidCore", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "SymplecticCore"
+
+[[lean_lib]]
+name = "UltrametricCore"
+
+[[lean_lib]]
+name = "TransportCouplingCore"
+
+[[lean_lib]]
+name = "ContextualityInfoCore"
+
+[[lean_lib]]
+name = "AttentionMonoidCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"
