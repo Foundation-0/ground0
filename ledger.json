@@ -4,7 +4,7 @@
     "propext_only": 212,
     "propext_quot": 567,
     "quot_only": 5,
-    "zero_axioms": 10745
+    "zero_axioms": 11832
   },
   "leanchecker_modules_replayed": 0,
   "packages": [
@@ -251,6 +251,26 @@
       "private_theorems": 45,
       "public_theorems": 972,
       "slug": "exact-cert-foundations-6-lean"
+    },
+    {
+      "axioms_manifest_sha256": "0ea0557870aec7cf2e0e85c3ab61e93e57fe59c6fadfdda12d9b800a7cd5e62a",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 1087
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "NetworkFlowMatchingOrderCore",
+        "FlashDecodingDeltaNetMoDCore",
+        "PolytopeEhrhartPartitionFieldsCore",
+        "ShallowWaterBoltzmannPhaseCore",
+        "QuantumHallHydrogenHarmonicOpticsCore"
+      ],
+      "private_theorems": 69,
+      "public_theorems": 1087,
+      "slug": "exact-cert-foundations-7-lean"
     },
     {
       "axioms_manifest_sha256": "ed61be1ce5bb7bfa4a61c0089451a419952f2cc312fe1e96504597eb223487c5",
@@ -648,9 +668,9 @@
       "slug": "ws-compiler-cert-lean"
     }
   ],
-  "packages_checked": 38,
-  "private_theorems": 267,
-  "public_theorems": 11529,
+  "packages_checked": 39,
+  "private_theorems": 336,
+  "public_theorems": 12616,
   "toolchain": "leanprover/lean4:v4.36.0",
   "verdict": "PASS"
 }
