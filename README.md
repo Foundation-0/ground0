@@ -5,8 +5,8 @@ repositories. Each entry pins the originating commit and UTC timestamp.
 Of these entries, 92 also have annotated preservation tags and repository anchors.
 
 The ledger indexes **6,043 Lean 4.36.0 public declarations**. Another
-**12,616 public theorems** live in the standalone [packages](packages/README.md),
-bringing the combined count to **18,659**. Of the hosted theorems, **11,832**
+**13,838 public theorems** live in the standalone [packages](packages/README.md),
+bringing the combined count to **19,881**. Of the hosted theorems, **13,054**
 have empty axiom sets.
 
 ## At a glance
@@ -15,8 +15,8 @@ have empty axiom sets.
 | --- | ---: |
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **39** (74 proof modules, **12,616** public theorems and 336 private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **18,659** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **40** (79 proof modules, **13,838** public theorems and 376 private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **19,881** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -25,7 +25,7 @@ have empty axiom sets.
 
 ## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
 
-The 39 packages use Lean 4.36.0 with no external Lake dependencies.
+The 40 packages use Lean 4.36.0 with no external Lake dependencies.
 The [package inventory](ledger.json) records the axiom sets from each
 manifest. Of the 784 theorems with a nonempty set, 212 use only
 `propext`, five use only `Quot.sound` and 567 use both.
@@ -45,6 +45,7 @@ manifest. Of the 784 theorems with a nonempty set, 212 use only
 - [**Periodic flow, optimisation, Boolean spectra, continued fractions and codes**](packages/exact-cert-foundations-5-lean/README.md) contains 922 theorems with empty axiom sets. These include the Arakawa conservation laws, Newton–Schulz thresholds, bent duality, Eisenstein reciprocity and the Delsarte bound.
 - [**Relativity, frames, cohomology, plasma waves and arithmetic**](packages/exact-cert-foundations-6-lean/README.md) contains 972 theorems with empty axiom sets. These include the Schwarzschild stability threshold, the Welch bound, projective-plane torsion, the two-stream growth maximum and Möbius inversion.
 - [**Flows, decoding, lattice points, fluids and quantum systems**](packages/exact-cert-foundations-7-lean/README.md) contains 1,087 theorems with empty axiom sets. These include cut optimality, gated memory updates, the Reeve tetrahedron, phase stability and Hall gap labels.
+- [**Attention, braids, radiation, transforms and stability**](packages/exact-cert-foundations-8-lean/README.md) contains 1,222 theorems with empty axiom sets. These include causal ring coverage, braid noncommutativity, production thresholds, rigid-body stability and finite product-measure inequalities.
 - **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
 
 See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.

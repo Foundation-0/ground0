@@ -4,7 +4,7 @@
     "propext_only": 212,
     "propext_quot": 567,
     "quot_only": 5,
-    "zero_axioms": 11832
+    "zero_axioms": 13054
   },
   "leanchecker_modules_replayed": 0,
   "packages": [
@@ -271,6 +271,26 @@
       "private_theorems": 69,
       "public_theorems": 1087,
       "slug": "exact-cert-foundations-7-lean"
+    },
+    {
+      "axioms_manifest_sha256": "ebc8a464d9279e6f95e984deb2591a44e7c4822f5a085b8f5cbb7aff54882339",
+      "buckets": {
+        "propext_only": 0,
+        "propext_quot": 0,
+        "quot_only": 0,
+        "zero_axioms": 1222
+      },
+      "leanchecker_modules": 0,
+      "modules": [
+        "QuantizationAttentionRingCore",
+        "SymmetricOrthogonalBraidCore",
+        "RelativityQuantumStatsCore",
+        "RigidBodyFourierNttCore",
+        "NumericalStabilityPercolationCore"
+      ],
+      "private_theorems": 40,
+      "public_theorems": 1222,
+      "slug": "exact-cert-foundations-8-lean"
     },
     {
       "axioms_manifest_sha256": "ed61be1ce5bb7bfa4a61c0089451a419952f2cc312fe1e96504597eb223487c5",
@@ -668,9 +688,9 @@
       "slug": "ws-compiler-cert-lean"
     }
   ],
-  "packages_checked": 39,
-  "private_theorems": 336,
-  "public_theorems": 12616,
+  "packages_checked": 40,
+  "private_theorems": 376,
+  "public_theorems": 13838,
   "toolchain": "leanprover/lean4:v4.36.0",
   "verdict": "PASS"
 }
