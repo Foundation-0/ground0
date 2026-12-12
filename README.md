@@ -2,9 +2,9 @@
 
 **A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
 
-**13,755 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,712 hosted in `packages/`.**
+**13,991 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,948 hosted in `packages/`.**
 
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `33` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`44` modules, `7,712` public theorems, `0` Mathlib, `0` `sorry`, `77/77` `leanchecker --fresh` passes) — `13,755` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
+Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `35` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`58` modules, `7,948` public theorems + `65` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,991` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
 
 ## At a glance
 
@@ -12,8 +12,8 @@ Ground Zero combines two complementary layers: a provenance preservation ledger 
 | --- | ---: |
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **33** (`44` modules, **7,712** public theorems + `30` private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **13,755** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **35** (`58` modules, **7,948** public theorems + `65` private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **13,991** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -22,7 +22,7 @@ Ground Zero combines two complementary layers: a provenance preservation ledger 
 
 ## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
 
-Thirty-three standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`) now live directly under [`packages/`](packages/README.md) (`6,928 []`, `212 [propext]`, `5 [Quot.sound]`, `567 [propext, Quot.sound]`, `0` disallowed axioms; `77/77` `leanchecker --fresh` passes). They include:
+Thirty-five standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`) now live directly under [`packages/`](packages/README.md) (`7,164 []`, `212 [propext]`, `5 [Quot.sound]`, `567 [propext, Quot.sound]`, `0` disallowed axioms; `71/71` baseline `leanchecker --fresh` passes plus CI kernel replay across all 35 hosted packages). They include:
 
 - **Sum-vs-OR wire record (`N1`):** [`sum-or-gap-148-q149-lean`](packages/sum-or-gap-148-q149-lean/README.md) (`306/306 []`), tightening the 24-rectangle disjoint partition of $B \otimes B$ to `|P| + |Q| = 63 + 85 = 148 < 154 < 157` so the constructive projective-plane separation triggers at prime `q = 149` ($N = 22{,}351$: unequal `83,771,548 < 83,816,250`, equal `1,872,377,869,348 < 1,873,377,003,750`).
 - **Pure mathematics & classical exactness:** [`sum-or-gap-ulas18-lean`](packages/sum-or-gap-ulas18-lean/README.md) (`331`), [`alkashi-iterative-cert-lean`](packages/alkashi-iterative-cert-lean/README.md) (`295 []`), [`incentre-cwc-bridge-lean`](packages/incentre-cwc-bridge-lean/README.md) (`243 []`), [`f4-octonion-cert-lean`](packages/f4-octonion-cert-lean/README.md) (`168 []`), and [`open-math-probformer-holonomy-lean`](packages/open-math-probformer-holonomy-lean/README.md) (`703 []` across `OpenMathLifts`, `ProbFormerShift`, and `WeightSpaceHolonomy`).
@@ -34,8 +34,18 @@ Thirty-three standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, z
 - **Jacobian-space Householder swap / causal-triangle quadrature / bilinear Kronecker risk & exact $\mathbb{Q}[i]$ Cayley–Schur / `0-π` qubit decoupling (`423/423 []` Wave-7 additions):** [`gw-pcwsc-cocycle-v1-lean`](packages/gw-pcwsc-cocycle-v1-lean/README.md) (`198 []` in `GwPcwscCocycle`) and [`qhw-cayley-schur-0pi-v1-lean`](packages/qhw-cayley-schur-0pi-v1-lean/README.md) (`225 []` in `QhwCayleySchurZeroPi`, companion to [`aska-physical/optifab#31`](https://github.com/aska-physical/optifab/pull/31)).
 - [**Exact certificate foundations**](packages/exact-cert-foundations-lean/README.md) (`400/400 []`) covers symplectic maps, ultrametric balls and Hensel lifting, transport and speculative decoding, parity obstructions and information loss, and exact attention with a sharp cache eviction bound.
 - **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
+- **Relativistic $O^+(1,d)$ Minkowski invariants & neural weight-space gauge quotients (`236 []` public + `35 []` private):** [`relativistic-verge-causalgram-lean`](packages/relativistic-verge-causalgram-lean/README.md) (`181 []` across `CausalGramArithmetic`–`CausalGramFrames` and `RelativisticVerge`) and [`gauge-quotient-weightspace-lean`](packages/gauge-quotient-weightspace-lean/README.md) (`55` public + `35` private `[]` across `GaugeMatrix`, `GaugeOrbit`, `GaugeTraces`, and `GaugeExamples`).
 
 See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.
+
+## Accrued theorem dossiers (`theorems/`)
+
+Standalone mathematical theorems, Pure-`Init` Lean `4.36.0` closures, exact derivations, and standard-library rational/integer checkers live under [`theorems/`](theorems/README.md):
+
+- **Unique Barba completion & dyadic extremal theorem (`M(2^t) = 2^t` for $t \ge 3$):** [`barba-completion-dyadic-extremal`](theorems/barba-completion-dyadic-extremal/README.md) (`401` Pure-`Init` `[]`-axiom theorems at source verification, `389/389` mutants, `N1` candidate pending full prior-art check).
+- **Relativistic $O^+(1, d)$ invariants & signature obstructions:** [`relativistic-verge-invariants`](theorems/relativistic-verge-invariants/README.md) (`121/121` exact-$\mathbb{Q}$ directed causal queries, zero Casimir drift, boost recovery vs. Euclidean $SO(3)$ breakdown).
+- **Exact gauge quotients & width-4 PTE collision:** [`gauge-quotient-pte-obstruction`](theorems/gauge-quotient-pte-obstruction/README.md) (`(1, 5, 8, 12)` vs. `(2, 3, 10, 11)` collision at `(26, 234, 2366)`, width-8 parity collision, and Faddeev–LeVerrier traces).
+- **Exact Farkas tropical ReLU folding & GL merge nilpotence law (`(D - I)^2 = 0`):** [`tropical-farkas-and-gl-merge`](theorems/tropical-farkas-and-gl-merge/README.md) (`27` dual Farkas proof bundles and `2,012` exact `Fraction` equalities).
 
 ## Lean theorem entries in the ledger
 
@@ -182,4 +192,4 @@ python3 -I -B scripts/verify_lean_packages.py
 sha256sum -c SHA256SUMS
 ```
 
-The ledger verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. The package verifier audits all `33` hosted libraries and their `7,712` public theorems; its optional `--build` pass runs isolated `lake build`, `VerifyAxioms`, and `leanchecker --fresh`. These checks run in CI on every push and pull request.
+The ledger verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. The package verifier audits all `35` hosted libraries and their `7,948` public theorems; its optional `--build` pass runs isolated `lake build`, `VerifyAxioms`, and `leanchecker --fresh`. These checks run in CI on every push and pull request.
