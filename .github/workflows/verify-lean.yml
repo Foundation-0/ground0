@@ -86,6 +86,7 @@ jobs:
           - exact-cert-foundations-lean
           - exact-cert-foundations-2-lean
           - exact-cert-foundations-3-lean
+          - exact-cert-foundations-4-lean
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
