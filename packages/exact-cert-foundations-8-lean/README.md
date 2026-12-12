@@ -1,12 +1,15 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Exact certificates for attention, braids, radiation, transforms and stability
 
-A scaling that leaves a matrix product unchanged can still make its
-rounded approximation worse. For example, take weights 2 and 3 on a
-grid with seven intervals. Scaling the first weight by two moves the
-grid endpoint from 3 to 4. The first channel becomes exact, while the
-second acquires an error of one seventh. The proof computes both codes
-and compares the squared errors.
+A scaling that leaves a matrix product unchanged trades rounding error
+across channels and can either improve or worsen the total squared error.
+In `awq_net_improvement` (weights 2 and 3 on seven intervals), scaling the
+first channel by two moves the grid endpoint from 3 to 4: the second channel
+acquires an error of 1/7, while the first becomes exact and total squared
+error drops from 16/49 to 1/49. Conversely, `awq_net_regression` (weights
+1 and 1 on three intervals, scaling the first channel from 1 to 2) turns an
+exact quantization into a net regression, raising total squared error from
+0 to 1/9. Both proofs compute the exact codes and compare squared errors.
 
 This standalone Lean 4.36.0 package imports only `Init` and local modules.
 All 1,222 public theorems and 40 private helpers have empty axiom sets.

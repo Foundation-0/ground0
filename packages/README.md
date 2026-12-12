@@ -1,14 +1,15 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-The 40 packages contain 79 proof modules, 13,838 public theorems and 376
-private helpers. Each package builds on its own with Lean 4.36.0, imports
+The 42 packages contain 93 proof modules, 14,074 public theorems, and 411
+private helpers (across 9 packages; individual private helper counts appear in the table
+below and in `ledger.json`). Each package builds on its own with Lean 4.36.0, imports
 only `Init` and local modules, and has no external Lake dependencies.
 
-The [static inventory](../ledger.json) counts 13,054 public theorems with
-empty axiom sets. Of the remainder, 212 use only `propext`, five use only
-`Quot.sound` and 567 use both. Each package includes a manifest in the
-same order as its `#print axioms` queries.
+The [static inventory](../ledger.json) counts 13,290 public theorems with
+empty axiom sets (`[]`). Of the remainder, 212 use only `propext`, 5 use only
+`Quot.sound`, and 567 use both, with 0 disallowed axioms. Each package includes a
+manifest in the same order as its `#print axioms` queries.
 
 ## Package Inventory
 
@@ -46,15 +47,17 @@ same order as its `#print axioms` queries.
 | [`caelis-continuum-inversion-v1-lean`](caelis-continuum-inversion-v1-lean/README.md) | `CaelisContinuumInversion` | `206` | `206 []` | Continuum Faddeev–LeVerrier $O(N^p) \to O(N d^2)$ Cayley–Menger factorization ($e_p(S)$, $u^\top B_m(S)u$), 2-plane Schur conditioning & Thomson–Schur resolvent generating polynomial, $O(N d^2)$ chiral Cross-Covariance Jacobian vs. $O(d)$ reflection blindness & isotropic Krylov collapse, quotient-collapse null-variance distortion (`3/64`, `S_4` `1/16`), and 4-node critical-pair diamond soundness | [`Foundation-0/continuum#43`](https://github.com/Foundation-0/continuum/pull/43) |
 | [`gw-pcwsc-cocycle-v1-lean`](gw-pcwsc-cocycle-v1-lean/README.md) | `GwPcwscCocycle` | `198` | `198 []` | Unit-Sphere (`Caelis`) Householder swap gate & exact 2D oblique Frobenius blow-up law $\|S_{\mathrm{obl}}\|_F^2 = 2(ac)^2 + (b^2+c^2-a^2)^2$ (`37.49x` witness), arbitrary-`(d,k)` KKT nonnegative cone optimality & strict span separation, zero-error 2D causal-triangle midpoint quadrature ($w_{\mathrm{diag}}=1/M^2, w_{\mathrm{off}}=2/M^2$) curing the `56x` `M=111` blow-up, Platonic Jacobian cocycle & two-sided bilinear Kronecker risk obstruction | — |
 | [`qhw-cayley-schur-0pi-v1-lean`](qhw-cayley-schur-0pi-v1-lean/README.md) | `QhwCayleySchurZeroPi` | `225` | `225 []` | Gaussian-integer $\mathbb{Z}[i]$ complex matrix algebra, arbitrary-dimension Cayley scattering $S=(Z-I)(Z+I)^{-1}=(I+Y)^{-1}(I-Y)$ & exact passivity defect $I-S^\dagger S = 2 A_{\mathrm{inv}}^\dagger(Y+Y^\dagger)A_{\mathrm{inv}}$, complex Schur reciprocity/losslessness, universal $2\times 2$ Foster adjugate residue sum rule $\sum(-2i)\operatorname{Res} Z = C^{-1}$, `0-π` qubit decoupling ($\det M=2$) & exact kinetic leakage $k_{\theta\zeta}^2 = C\varepsilon^2/(C+C_J(1-\varepsilon^2))$, Caves `595/199`, Friis dominance & SQL uniqueness | [`aska-physical/optifab#31`](https://github.com/aska-physical/optifab/pull/31) |
+| [`relativistic-verge-causalgram-lean`](relativistic-verge-causalgram-lean/README.md) | `CausalGramArithmetic`..`CausalGramFrames`, `RelativisticVerge` (`10`) | `181` | `181 []` | Minkowski $O^+(1,d)$ denominator-cleared invariants: skew Lorentz-force Casimir & future-cone preservation (`lorentz_casimir_exact`, `lorentz_worldline_future`), conformal quartic Hamiltonian $H_\eta$ & boost/angular bivectors $K_i, L_{ij}$, signature-indefiniteness obstructions (null stiffness blindness, negative Gram det, noncoercive zero shell), and `CausalGram` three-event arrow inversion | — |
+| [`gauge-quotient-weightspace-lean`](gauge-quotient-weightspace-lean/README.md) | `GaugeMatrix`, `GaugeOrbit`, `GaugeTraces`, `GaugeExamples` (`4`) | `55` *(+35 priv)* | `55 []` | Finite matrix semiring & full-rank `GL`/orthogonal separation on $XY, Q^\top K, VO$; monomial hidden-unit quotient & width-2/3 moment completeness vs. width-4 PTE collision `(1,5,8,12)` vs. `(2,3,10,11)` at $(26,234,2366)$ and width-8 parity collision; fixed-whitening Wishart spectral invariance & Faddeev–LeVerrier Newton identities | — |
 | [`exact-cert-foundations-lean`](exact-cert-foundations-lean/README.md) | `SymplecticCore`, `UltrametricCore`, `TransportCouplingCore`, `ContextualityInfoCore`, `AttentionMonoidCore` | `400` | `400 []` | Symplectic integration, polynomial Hensel lifting, optimal transport and residual sampling, parity and χ² contraction, tiled attention and sharp eviction bounds | — |
-| [`exact-cert-foundations-2-lean`](exact-cert-foundations-2-lean/README.md) | `CayleyOrthogonalityCore`, `HadamardKurtosisCore`, `MlaRopeAbsorptionCore`, `NewtonSchulzPolarCore`, `NumberHomologyObstructionCore` | `502` | `502 []` | Rotations, sign transforms, rotary attention, cubic iteration and arithmetic obstructions | — |
-| [`exact-cert-foundations-3-lean`](exact-cert-foundations-3-lean/README.md) | `OnlineSoftmaxMonoidCore`, `SpeculativeCouplingCore`, `SymplecticStiffPadeCore`, `TropicalMatroidDualityCore`, `MicroscalingCodingCore` | `663` | `663 []` | Attention merges, lossless coupling, Verlet and Padé stability, duality, matroid rank, shared scales and syndrome decoding | — |
-| [`exact-cert-foundations-4-lean`](exact-cert-foundations-4-lean/README.md) | `KalmanJosephSchurCore`, `TransferMatrixChebyshevCore`, `ShamirLagrangeVandermondeCore`, `StokesLorentzMhdCore`, `ZeroShardFlashRingCore` | `758` | `758 []` | Joseph covariance, Chebyshev powers, secret sharing, Lorentz and MHD identities, sharding and causal attention | — |
-| [`exact-cert-foundations-5-lean`](exact-cert-foundations-5-lean/README.md) | `ArakawaCoriolisFluidCore`, `MuonAdamWOptimizerCore`, `BooleanFourierBentCore`, `ContinuedFracPellJacobiCore`, `KrawtchoukMacWilliamsCore` | `922` | `922 []` | Periodic stencils, polar updates, Walsh spectra, continued fractions and code bounds | — |
-| [`exact-cert-foundations-6-lean`](exact-cert-foundations-6-lean/README.md) | `LorentzSchwarzschildRelativityCore`, `WelchSuperpositionGaLoreGqaCore`, `HodgeSimplicialCohomologyCore`, `PlasmaWaveguideQuantumSpinCore`, `DirichletCyclotomicCatalanCore` | `972` | `972 []` | Schwarzschild orbits, frame bounds, simplicial cohomology, plasma dispersion, spin and finite Dirichlet rings | — |
-| [`exact-cert-foundations-7-lean`](exact-cert-foundations-7-lean/README.md) | `NetworkFlowMatchingOrderCore`, `FlashDecodingDeltaNetMoDCore`, `PolytopeEhrhartPartitionFieldsCore`, `ShallowWaterBoltzmannPhaseCore`, `QuantumHallHydrogenHarmonicOpticsCore` | `1,087` | `1,087 []` | Flows and matchings, split decoding, lattice enumeration, fluid and gas laws, Hall tensors and optical interference | — |
-| [`exact-cert-foundations-8-lean`](exact-cert-foundations-8-lean/README.md) | `QuantizationAttentionRingCore`, `SymmetricOrthogonalBraidCore`, `RelativityQuantumStatsCore`, `RigidBodyFourierNttCore`, `NumericalStabilityPercolationCore` | `1,222` | `1,222 []` | Quantization and attention, symmetric functions and braids, radiation, rigid bodies and transforms, stability and percolation | — |
+| [`exact-cert-foundations-2-lean`](exact-cert-foundations-2-lean/README.md) | `CayleyOrthogonalityCore`, `HadamardKurtosisCore`, `MlaRopeAbsorptionCore`, `NewtonSchulzPolarCore`, `NumberHomologyObstructionCore` | `502` *(+6 priv)* | `502 []` | Rotations, sign transforms, rotary attention, cubic iteration and arithmetic obstructions | — |
+| [`exact-cert-foundations-3-lean`](exact-cert-foundations-3-lean/README.md) | `OnlineSoftmaxMonoidCore`, `SpeculativeCouplingCore`, `SymplecticStiffPadeCore`, `TropicalMatroidDualityCore`, `MicroscalingCodingCore` | `663` *(+75 priv)* | `663 []` | Attention merges, lossless coupling, Verlet and Padé stability, duality, matroid rank, shared scales and syndrome decoding | — |
 
+| [`exact-cert-foundations-4-lean`](exact-cert-foundations-4-lean/README.md) | `KalmanJosephSchurCore`, `TransferMatrixChebyshevCore`, `ShamirLagrangeVandermondeCore`, `StokesLorentzMhdCore`, `ZeroShardFlashRingCore` | `758` *(+59 priv)* | `758 []` | Joseph covariance, Chebyshev powers, secret sharing, Lorentz and MHD identities, sharding and causal attention | — |
+| [`exact-cert-foundations-5-lean`](exact-cert-foundations-5-lean/README.md) | `ArakawaCoriolisFluidCore`, `MuonAdamWOptimizerCore`, `BooleanFourierBentCore`, `ContinuedFracPellJacobiCore`, `KrawtchoukMacWilliamsCore` | `922` *(+52 priv)* | `922 []` | Periodic stencils, polar updates, Walsh spectra, continued fractions and code bounds | — |
+| [`exact-cert-foundations-6-lean`](exact-cert-foundations-6-lean/README.md) | `LorentzSchwarzschildRelativityCore`, `WelchSuperpositionGaLoreGqaCore`, `HodgeSimplicialCohomologyCore`, `PlasmaWaveguideQuantumSpinCore`, `DirichletCyclotomicCatalanCore` | `972` *(+45 priv)* | `972 []` | Schwarzschild orbits, frame bounds, simplicial cohomology, plasma dispersion, spin and finite Dirichlet rings | — |
+| [`exact-cert-foundations-7-lean`](exact-cert-foundations-7-lean/README.md) | `NetworkFlowMatchingOrderCore`, `FlashDecodingDeltaNetMoDCore`, `PolytopeEhrhartPartitionFieldsCore`, `ShallowWaterBoltzmannPhaseCore`, `QuantumHallHydrogenHarmonicOpticsCore` | `1,087` *(+69 priv)* | `1,087 []` | Flows and matchings, split decoding, lattice enumeration, fluid and gas laws, Hall tensors and optical interference | — |
+| [`exact-cert-foundations-8-lean`](exact-cert-foundations-8-lean/README.md) | `QuantizationAttentionRingCore`, `SymmetricOrthogonalBraidCore`, `RelativityQuantumStatsCore`, `RigidBodyFourierNttCore`, `NumericalStabilityPercolationCore` | `1,222` *(+40 priv)* | `1,222 []` | Quantization and attention, symmetric functions and braids, radiation, rigid bodies and transforms, stability and percolation | — |
 ## Verification
 
 Run the ledger and static package checks from the repository root.
@@ -74,9 +77,9 @@ python3 -I -B scripts/verify_lean_packages.py > ledger.json
 
 For live verification, the following command builds each package in a
 temporary directory, checks the manifest against Lean output and runs
-`leanchecker --fresh` on all 119 targets. To select one package, add
+`leanchecker --fresh` on all 135 targets (`93` proof modules + `42` `VerifyAxioms`). To select one package, add
 `--package` followed by its directory name.
 
 ```bash
-python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
+PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
 ```
