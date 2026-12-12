@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-7-lean"
+version = "0.1.0"
+defaultTargets = ["NetworkFlowMatchingOrderCore", "FlashDecodingDeltaNetMoDCore", "PolytopeEhrhartPartitionFieldsCore", "ShallowWaterBoltzmannPhaseCore", "QuantumHallHydrogenHarmonicOpticsCore", "VerifyAxioms"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "NetworkFlowMatchingOrderCore"
+
+[[lean_lib]]
+name = "FlashDecodingDeltaNetMoDCore"
+
+[[lean_lib]]
+name = "PolytopeEhrhartPartitionFieldsCore"
+
+[[lean_lib]]
+name = "ShallowWaterBoltzmannPhaseCore"
+
+[[lean_lib]]
+name = "QuantumHallHydrogenHarmonicOpticsCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"
