@@ -14,18 +14,18 @@ attained on two $W(B_4)$-orbits (`192 + 96 = 288` Voronoi deep holes): $\frac{1}
 
 Information-theoretic spherical-cap volume $p_{\mathrm{cap}}(\gamma) = \frac{1}{\pi}(\arccos\sqrt{\gamma} - \sqrt{\gamma(1-\gamma)})$ and Schläfli's 3-sphere regular-tetrahedron covering density bound (Coxeter-Few-Rogers) pin down the minimum cardinality required to clear `0.81` and `0.85` globally on $S^3$:
 
-| Codebook / Bound on $S^3$ | $\|\mathcal{C}\|$ (Pairs) | Rate (`bpw`) | Exact Global $\min_{x \in S^3} \max_v (x^\top v)^2$ | Dual Facets | Status vs `0.81` / `0.85` |
+| Codebook / Bound on $S^3$ | $\|\mathcal{C}\|$ (Pairs) | Rate (`bpw`) | Exact Global $\min_{x \in S^3} \max_v (x^\top v)^2$ | Hull Facets | Status vs `0.81` / `0.85` |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | $D_4$ Shell 1 (or $D_4^*$ alone) | `24` (`12`) | `1.1462` | $1/2 = 0.5000000000$ | `96` | Fails both |
 | $F_4 = \hat{D}_4 \cup \hat{D}_4^*$ | `48` (`24`) | `1.3962` | $(3 + 2\sqrt{2})/8 \approx 0.7285533906$ | `288` | Leaves $\ge 10.28\%$ of $S^3$ below `0.81` |
 | Cap-volume lower bound (`>= 0.81`) | `>= 53.50` | `>= 1.4353` | `0.8100000000` (necessary) | — | Proves no `48`-vector code can clear `0.81` |
 | Coxeter-simplex lower bound (`>= 0.81`) | `>= 77.54` (`39`) | `>= 1.5692` | `0.8100000000` (necessary) | — | Projective ternary (`80`) reaches `0.7438` |
 | Coxeter-simplex lower bound (`>= 0.85`) | `>= 111.77` (`56`) | `>= 1.7011` | `0.8500000000` (necessary) | — | Universal `0.85` floor (`>= 112` antipodal) |
-| **Regular `600`-cell ($2I \subset S^3$)** | **`120` (`60`)** | **`1.7267`** | **$(7 + 3\sqrt{5})/16 \approx 0.8567627458$** | **`600`** | **Clears `0.85`; `120.00/120` (`100.0%`) Coxeter optimal** |
-| **`600`-cell `+ 8` dual `120`-cell holes** | **`128` (`64`)** | **`1.7500`** | **$(7 + 3\sqrt{5})/16 \approx 0.8567627458$** | **`668`** | **Byte-clean `7b` direction (`+ 1b` $\chi_4$ gain = `2.00 bpw`, `1 KiB` L1 LUT)** |
+| **Regular `600`-cell ($2I \subset S^3$)** | **`120` (`60`)** | **`1.7267`** | **$(7 + 3\sqrt{5})/16 \approx 0.8567627458$** | **`600`** | **Clears `0.85`; `120/120` (`100.0%`) Coxeter optimal** |
+| **`600`-cell `+ 8` dual `120`-cell vertices** | **`128` (`64`)** | **`1.7500`** | **$(7 + 3\sqrt{5})/16 \approx 0.8567627458$** | **`668`** | **Byte-clean `7b` direction (`+ 1b` $\chi_4$ gain = `2.00 bpw`, `1 KiB` L1 LUT)** |
 | Nested $D_4$ Shells $1 \cup 2 \cup 3$ | `144` (`72`) | `1.7925` | $\frac{1}{2(11+\sqrt{2}-4\sqrt{3}-2\sqrt{6})} \approx 0.8517439977$ | `768` | Pure quadratic-radical lattice code clearing `0.85` |
 
-Because every facet of the dual `120`-cell is a regular spherical tetrahedron, the `120`-vertex `600`-cell (`11`-design) saturates the universal Coxeter-Few-Rogers 3-sphere simplex covering bound with zero slack (`120.00` required for $(7+3\sqrt{5})/16$, `120` used). Appending `4` antipodal pairs of dual `120`-cell deep holes fills `7` bits (`128` directions) cleanly; pairing with a `1`-bit two-level $\chi_4$ radial gain (`{1.3561, 2.4300}`) yields a `1`-byte-per-4D (`2.0000 bpw`, `1 KiB` L1D-resident) quantiser that cuts `1024`-D spherical row MSE by `-44.84%` relative to `Hone-0` deadzone ternary (`0.105808` vs `0.191807`) and `-10.18%` relative to `2`-bit scalar Lloyd-Max (`0.117793`).
+Because every facet (cell) of the primal `600`-cell is a regular spherical tetrahedron—whereas its dual `120`-cell has `120` dodecahedral cells whose `600` vertices sit at the circumcenters of those primal tetrahedral facets—and $H_4$ acts transitively on all `600` tetrahedral facets, the `120`-vertex primal `600`-cell tiles $S^3$ into `600` congruent regular spherical tetrahedra of dihedral angle $\alpha = 2\pi/5$ and volume $V_{\mathrm{tet}} = \pi^2/300$. That gives exact equality in the universal Coxeter–Few–Rogers 3-sphere simplex covering bound: $2\pi(3\alpha - \pi)/V_{\mathrm{tet}} = 120$ required for $(7+3\sqrt{5})/16$, `120` used. Appending `4` antipodal pairs of primal tetrahedral deep holes (vertices of the dual `120`-cell) fills `7` bits (`128` directions) cleanly; pairing with a `1`-bit two-level $\chi_4$ radial gain (`{1.3561, 2.4300}`) yields a `1`-byte-per-4D (`2.0000 bpw`, `1 KiB` L1D-resident) quantiser that cuts `1024`-D spherical row MSE by `-44.84%` relative to `Hone-0` deadzone ternary (`0.105808` vs `0.191807`) and `-10.18%` relative to `2`-bit scalar Lloyd-Max (`0.117793`).
 
 ---
 
@@ -67,16 +67,18 @@ Four working hypotheses motivate the preregistered Scale-2 ablation comparing `H
 
 ## 5. Reproduction
 
+Run from the dossier root (`theorems/hone-core-sphere-covering-s3/`):
+
 ```bash
 # 1. Pure-Init Lean 4.36.0 zero-axiom proof & independent kernel replay (116/116 literal [] axioms)
-cd lean && LEAN_NUM_THREADS=1 lake build && LEAN_NUM_THREADS=1 lake env lean VerifyAxioms.lean && LEAN_NUM_THREADS=1 lake env leanchecker --fresh HoneCore
+(cd lean && LEAN_NUM_THREADS=1 lake build && LEAN_NUM_THREADS=1 lake env lean VerifyAxioms.lean && LEAN_NUM_THREADS=1 lake env leanchecker --fresh HoneCore)
 
 # 2. Exact S^3 covering & Scale-2 byte-footprint oracle (3-mode bit-identical SHA-256)
-python3 -I -B studies/s3_covering_and_hone0_v2/s3_covering_and_e8_oracle.py
-python3 -I -O -B studies/s3_covering_and_hone0_v2/s3_covering_and_e8_oracle.py
-python3 -I -B -W error studies/s3_covering_and_hone0_v2/s3_covering_and_e8_oracle.py
+python3 -I -B study/s3_covering_and_e8_oracle.py
+python3 -I -O -B study/s3_covering_and_e8_oracle.py
+python3 -I -B -W error study/s3_covering_and_e8_oracle.py
 
 # 3. 3-seed CPU root-cause diagnosis & iso-byte Hone-0 v2 ablation
-python3 -I -B studies/s3_covering_and_hone0_v2/hone0_v2_cpu_ablation.py --fast-selfcheck
-python3 -I -B studies/s3_covering_and_hone0_v2/hone0_v2_cpu_ablation.py --steps 160
+python3 -I -B study/hone0_v2_cpu_ablation.py --fast-selfcheck
+python3 -I -B study/hone0_v2_cpu_ablation.py --steps 160
 ```

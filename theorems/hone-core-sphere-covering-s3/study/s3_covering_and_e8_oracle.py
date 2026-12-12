@@ -286,30 +286,55 @@ def exact_hull_minimax(codebook: np.ndarray) -> Tuple[float, int]:
     return min_cos * min_cos, int(len(hull.equations))
 
 
-def cap_and_coxeter_lower_bounds_s3(gamma: float) -> Dict[str, float]:
+def cap_and_coxeter_lower_bounds_s3(gamma: float, *, exact_600cell: bool = False) -> Dict[str, Any]:
     c0 = math.sqrt(gamma)
     s0 = math.sqrt(1.0 - gamma)
     theta0 = math.acos(c0)
     p_cap = (theta0 - s0 * c0) / math.pi
     cap_lb = 1.0 / p_cap
 
-    ts = np.linspace(1e-7, theta0, 4000)
+    # On [0, theta0] (gamma > 1/4 => theta0 < pi/3), edge length ell(t) and dihedral
+    # angle alpha(t) are both strictly increasing, so the right-endpoint Riemann sum
+    # of Schlafli's dV = 3 * ell(t) d(alpha) upper-bounds the regular simplex volume,
+    # giving a certified lower enclosure on the Coxeter-Few-Rogers covering cardinality.
+    ts = np.linspace(0.0, theta0, 8000)
     v_dots = np.cos(ts) ** 2 - (1.0 / 3.0) * (np.sin(ts) ** 2)
     ells = np.arccos(np.clip(v_dots, -1.0, 1.0))
     ci = -v_dots / (1.0 + 2.0 * v_dots)
     dihs = math.pi - np.arccos(np.clip(ci, -1.0, 1.0))
-    vol_tet = float(np.sum(1.5 * (ells[:-1] + ells[1:]) * np.diff(dihs)))
+    d_dih = np.diff(dihs)
+    require(bool(np.all(d_dih >= 0.0)) and bool(np.all(np.diff(ells) >= 0.0)), "Schlafli monotonicity failed")
+    vol_tet_lower = float(np.sum(3.0 * ells[:-1] * d_dih))
+    vol_tet_upper = float(np.sum(3.0 * ells[1:] * d_dih))
+    vol_tet_mid = 0.5 * (vol_tet_lower + vol_tet_upper)
+    require(vol_tet_lower <= vol_tet_mid <= vol_tet_upper, "Schlafli volume enclosure invalid")
+
     solid_frac = (3.0 * float(dihs[-1]) - math.pi) / (4.0 * math.pi)
     cap_vol = 2.0 * math.pi * (theta0 - s0 * c0)
-    density = (4.0 * solid_frac * cap_vol) / vol_tet
-    coxeter_lb = density / p_cap
-    sym_even_lb = 2 * math.ceil(coxeter_lb / 2.0)
+    # Certified lower enclosure on Coxeter-Few-Rogers cardinality (with tiny FP safety margin)
+    density_lower = (4.0 * solid_frac * cap_vol) / (vol_tet_upper * (1.0 + 1e-11))
+    coxeter_lb_lower = density_lower / p_cap
+    coxeter_lb_upper = ((4.0 * solid_frac * cap_vol) / (vol_tet_lower * (1.0 - 1e-11))) / p_cap
+
+    if exact_600cell:
+        # Exact primal 600-cell tiling of S^3: 600 congruent regular spherical tetrahedra,
+        # dihedral angle 2*pi/5, cell volume pi^2/300 => exact CFR bound = 2*pi*(pi/5)/(pi^2/300) = 120.
+        require(coxeter_lb_lower <= 120.0 <= coxeter_lb_upper, "exact 600-cell bound outside Schlafli enclosure")
+        coxeter_lb = 120.0
+        density = 120.0 * p_cap
+        sym_even_lb = 120
+    else:
+        coxeter_lb = ((4.0 * solid_frac * cap_vol) / vol_tet_mid) / p_cap
+        density = (4.0 * solid_frac * cap_vol) / vol_tet_mid
+        sym_even_lb = 2 * math.ceil(coxeter_lb_lower / 2.0)
+
     return {
         "target_cos2": round(gamma, 10),
         "cap_volume_min_C": round(cap_lb, 2),
         "cap_volume_min_bpw": round(math.log2(cap_lb) / 4.0, 4),
         "coxeter_simplex_density": round(density, 5),
         "coxeter_simplex_min_C": round(coxeter_lb, 2),
+        "coxeter_simplex_min_C_lower_enclosure": round(coxeter_lb_lower, 4),
         "coxeter_antipodal_min_C": int(sym_even_lb),
         "coxeter_simplex_min_bpw": round(math.log2(coxeter_lb) / 4.0, 4),
     }
@@ -624,12 +649,21 @@ def run_oracle() -> Dict[str, Any]:
     lower_bounds = {
         "target_0p81": cap_and_coxeter_lower_bounds_s3(0.81),
         "target_0p85": cap_and_coxeter_lower_bounds_s3(0.85),
-        "target_600cell_exact": cap_and_coxeter_lower_bounds_s3((7.0 + 3.0 * math.sqrt(5.0)) / 16.0),
+        "target_600cell_exact": cap_and_coxeter_lower_bounds_s3((7.0 + 3.0 * math.sqrt(5.0)) / 16.0, exact_600cell=True),
     }
     require(
-        abs(lower_bounds["target_600cell_exact"]["coxeter_simplex_min_C"] - 120.0) < 0.05,
-        "600-cell must saturate Coxeter-Few-Rogers 3-sphere simplex bound at 120.00",
+        lower_bounds["target_600cell_exact"]["coxeter_antipodal_min_C"] == 120
+        and lower_bounds["target_600cell_exact"]["coxeter_simplex_min_C"] == 120.0,
+        "600-cell must attain exact Coxeter-Few-Rogers 3-sphere simplex bound of 120",
     )
+    # Guard: no certified lower bound may ever exceed an attained antipodal codebook witness.
+    for target_name, lb in lower_bounds.items():
+        for row in codebook_table:
+            if row["global_minimax_cos2"] >= lb["target_cos2"] - 1e-10:
+                require(
+                    lb["coxeter_antipodal_min_C"] <= row["cardinality"],
+                    f"lower bound {target_name} ({lb['coxeter_antipodal_min_C']}) exceeded witness {row['name']} ({row['cardinality']})",
+                )
 
     e8_and_bytes = audit_scale2_footprints_and_e8()
 

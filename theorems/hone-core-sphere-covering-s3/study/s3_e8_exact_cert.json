@@ -9,7 +9,7 @@
     "f4_witness_2110_cos2_exact": "3/4",
     "f4_witness_2110_cos2_float": 0.75
   },
-  "certificate_sha256": "7cd50a32d4c59969cab5b13fd1640b0c0bb8dd10def7e0797d9a7ce0ea812bee",
+  "certificate_sha256": "fb3b4f9b865eb7e7bf1f345a9a7836486276596d04ff74c4eda8f41f45b25739",
   "e8_shaping_constants": {
     "G_E8_exact": "929/12960",
     "G_Z8_exact": "1/12",
@@ -103,6 +103,7 @@
       "coxeter_antipodal_min_C": 78,
       "coxeter_simplex_density": 1.44951,
       "coxeter_simplex_min_C": 77.54,
+      "coxeter_simplex_min_C_lower_enclosure": 77.5356,
       "coxeter_simplex_min_bpw": 1.5692,
       "target_cos2": 0.81
     },
@@ -112,15 +113,17 @@
       "coxeter_antipodal_min_C": 112,
       "coxeter_simplex_density": 1.44546,
       "coxeter_simplex_min_C": 111.77,
+      "coxeter_simplex_min_C_lower_enclosure": 111.7614,
       "coxeter_simplex_min_bpw": 1.7011,
       "target_cos2": 0.85
     },
     "target_600cell_exact": {
       "cap_volume_min_C": 83.06,
       "cap_volume_min_bpw": 1.594,
-      "coxeter_antipodal_min_C": 122,
+      "coxeter_antipodal_min_C": 120,
       "coxeter_simplex_density": 1.4448,
       "coxeter_simplex_min_C": 120.0,
+      "coxeter_simplex_min_C_lower_enclosure": 119.989,
       "coxeter_simplex_min_bpw": 1.7267,
       "target_cos2": 0.8567627458
     }
