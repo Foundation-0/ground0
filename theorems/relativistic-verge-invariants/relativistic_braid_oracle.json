@@ -1,0 +1,46 @@
+{
+  "lorentz_particle_and_causal_gram_braid": {
+    "boost_table_invariance": true,
+    "casimir_drift_Q": "0",
+    "causal_gram_directed_queries": 121,
+    "causal_gram_exact_matches": 121,
+    "conserved_mass_shell_Q": "6",
+    "events": 11
+  },
+  "quartic_covariant_compiler_and_obstructions": {
+    "conserved_so13_generators_verified": [
+      "H_eta",
+      "K_1",
+      "K_2",
+      "K_3",
+      "L_12",
+      "L_23",
+      "L_31"
+    ],
+    "euclidean_so3_gram_breakdown_on_boosted": {
+      "exact_error_vs_truth": [
+        "4415/32",
+        "-7"
+      ],
+      "failed_as_expected": true,
+      "heldout_energy_residual": "67821/512",
+      "recovered_a_b": [
+        "4479/32",
+        "-6"
+      ]
+    },
+    "minkowski_gram_recovered_boosted_beta_3_5": [
+      "2",
+      "1"
+    ],
+    "minkowski_gram_recovered_rest": [
+      "2",
+      "1"
+    ],
+    "minkowski_heldout_residual": "0",
+    "obstructions_verified_Q": {
+      "null_ray_Q_zero": "0",
+      "timelike_spacelike_gram_det": "-36"
+    }
+  }
+}
