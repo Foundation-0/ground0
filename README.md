@@ -5,9 +5,10 @@ repositories. Each entry pins the originating commit and UTC timestamp.
 Of these entries, 92 also have annotated preservation tags and repository anchors.
 
 The ledger indexes **6,043 Lean 4.36.0 public declarations**. Another
-**11,529 public theorems** live in the standalone [packages](packages/README.md),
-bringing the combined count to **17,572**. Of the hosted theorems, **10,745**
-have empty axiom sets.
+**11,765 public theorems** (plus 302 private helpers across 7 packages)
+live in the 40 standalone [packages](packages/README.md), bringing the
+combined public count to **17,808**. Of the hosted public theorems,
+**10,981** have empty axiom sets.
 
 ## At a glance
 
@@ -15,8 +16,8 @@ have empty axiom sets.
 | --- | ---: |
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **38** (69 proof modules, **11,529** public theorems and 267 private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **17,572** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **40** (`83` proof modules, **11,765** public theorems + `302` private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **17,808** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -25,10 +26,7 @@ have empty axiom sets.
 
 ## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
 
-The 38 packages use Lean 4.36.0 with no external Lake dependencies.
-The [package inventory](ledger.json) records the axiom sets from each
-manifest. Of the 784 theorems with a nonempty set, 212 use only
-`propext`, five use only `Quot.sound` and 567 use both.
+The 40 packages use Lean 4.36.0 with no external Lake dependencies (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`). The [package inventory](ledger.json) records the axiom sets from each manifest (`10,981 []` plus `784` theorems with nonempty allowed sets: `212` use only `propext`, `5` use only `Quot.sound`, and `567` use both). They include:
 
 - **Sum-vs-OR wire record (`N1`):** [`sum-or-gap-148-q149-lean`](packages/sum-or-gap-148-q149-lean/README.md) (`306/306 []`), tightening the 24-rectangle disjoint partition of $B \otimes B$ to `|P| + |Q| = 63 + 85 = 148 < 154 < 157` so the constructive projective-plane separation triggers at prime `q = 149` ($N = 22{,}351$: unequal `83,771,548 < 83,816,250`, equal `1,872,377,869,348 < 1,873,377,003,750`).
 - **Pure mathematics & classical exactness:** [`sum-or-gap-ulas18-lean`](packages/sum-or-gap-ulas18-lean/README.md) (`331`), [`alkashi-iterative-cert-lean`](packages/alkashi-iterative-cert-lean/README.md) (`295 []`), [`incentre-cwc-bridge-lean`](packages/incentre-cwc-bridge-lean/README.md) (`243 []`), [`f4-octonion-cert-lean`](packages/f4-octonion-cert-lean/README.md) (`168 []`), and [`open-math-probformer-holonomy-lean`](packages/open-math-probformer-holonomy-lean/README.md) (`703 []` across `OpenMathLifts`, `ProbFormerShift`, and `WeightSpaceHolonomy`).
@@ -39,14 +37,24 @@ manifest. Of the 784 theorems with a nonempty set, 212 use only
 - **Continuum Cayley–Menger factorization, Thomson–Schur generating functions, chiral Jacobians & quotient-collapse null theory (`206/206 []` Wave-6 addition):** [`caelis-continuum-inversion-v1-lean`](packages/caelis-continuum-inversion-v1-lean/README.md) (`206 []` in `CaelisContinuumInversion`, companion to [`Foundation-0/continuum#43`](https://github.com/Foundation-0/continuum/pull/43)).
 - **Jacobian-space Householder swap / causal-triangle quadrature / bilinear Kronecker risk & exact $\mathbb{Q}[i]$ Cayley–Schur / `0-π` qubit decoupling (`423/423 []` Wave-7 additions):** [`gw-pcwsc-cocycle-v1-lean`](packages/gw-pcwsc-cocycle-v1-lean/README.md) (`198 []` in `GwPcwscCocycle`) and [`qhw-cayley-schur-0pi-v1-lean`](packages/qhw-cayley-schur-0pi-v1-lean/README.md) (`225 []` in `QhwCayleySchurZeroPi`, companion to [`aska-physical/optifab#31`](https://github.com/aska-physical/optifab/pull/31)).
 - [**Exact certificate foundations**](packages/exact-cert-foundations-lean/README.md) (`400/400 []`) covers symplectic maps, ultrametric balls and Hensel lifting, transport and speculative decoding, parity obstructions and information loss, and exact attention with a sharp cache eviction bound.
-- [**Rotations, transforms and obstructions**](packages/exact-cert-foundations-2-lean/README.md) contains 502 theorems with empty axiom sets, including exact fourth moments, rotary attention and convergence certificates.
-- [**Streaming, coupling, integration, optimisation and coding**](packages/exact-cert-foundations-3-lean/README.md) contains 663 theorems with empty axiom sets. These include the block merge law for online attention, lossless speculative decoding, a Verlet stability obstruction, graphic matroid rank and the sharp energy bound for two-of-four sparsity.
-- [**Covariance, transfer matrices, interpolation, waves and training**](packages/exact-cert-foundations-4-lean/README.md) contains 758 theorems with empty axiom sets. These include optimal Kalman gain, Floquet powers, cubic secret recovery, the Alfvén speed bounds and exact work balance for striped attention.
-- [**Periodic flow, optimisation, Boolean spectra, continued fractions and codes**](packages/exact-cert-foundations-5-lean/README.md) contains 922 theorems with empty axiom sets. These include the Arakawa conservation laws, Newton–Schulz thresholds, bent duality, Eisenstein reciprocity and the Delsarte bound.
-- [**Relativity, frames, cohomology, plasma waves and arithmetic**](packages/exact-cert-foundations-6-lean/README.md) contains 972 theorems with empty axiom sets. These include the Schwarzschild stability threshold, the Welch bound, projective-plane torsion, the two-stream growth maximum and Möbius inversion.
+- [**Exact certificate foundations 2**](packages/exact-cert-foundations-2-lean/README.md) (`502/502 []` public + `6` private helpers) covers Cayley rotations, Hadamard/fourth-moment sign transforms, MLA/RoPE absorption, Newton–Schulz polar iteration basins, and number-theoretic/homology obstructions.
+- [**Streaming, coupling, integration, optimisation and coding**](packages/exact-cert-foundations-3-lean/README.md) (`663/663 []` public + `75` private helpers) covers the block merge law for online attention, lossless speculative decoding, a Verlet stability obstruction, graphic matroid rank, and the sharp energy bound for two-of-four sparsity.
+- [**Covariance, transfer matrices, interpolation, waves and training**](packages/exact-cert-foundations-4-lean/README.md) (`758/758 []` public + `59` private helpers) covers optimal Kalman gain, Floquet powers, cubic secret recovery, the Alfvén speed bounds, and exact work balance for striped attention.
+- [**Periodic flow, optimisation, Boolean spectra, continued fractions and codes**](packages/exact-cert-foundations-5-lean/README.md) (`922/922 []` public + `52` private helpers) covers the Arakawa conservation laws, Newton–Schulz thresholds, bent duality, Eisenstein reciprocity, and the Delsarte bound.
+- [**Relativity, frames, cohomology, plasma waves and arithmetic**](packages/exact-cert-foundations-6-lean/README.md) (`972/972 []` public + `45` private helpers) covers the Schwarzschild stability threshold, the Welch bound, projective-plane torsion, the two-stream growth maximum, and Möbius inversion.
 - **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
+- **Relativistic $O^+(1,d)$ Minkowski invariants & neural weight-space gauge quotients (`236 []` public + `35 []` private):** [`relativistic-verge-causalgram-lean`](packages/relativistic-verge-causalgram-lean/README.md) (`181 []` across `CausalGramArithmetic`–`CausalGramFrames` and `RelativisticVerge`) and [`gauge-quotient-weightspace-lean`](packages/gauge-quotient-weightspace-lean/README.md) (`55` public + `35` private `[]` across `GaugeMatrix`, `GaugeOrbit`, `GaugeTraces`, and `GaugeExamples`).
 
 See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.
+
+## Accrued theorem dossiers (`theorems/`)
+
+Standalone mathematical theorems, Pure-`Init` Lean `4.36.0` closures, exact derivations, and standard-library rational/integer checkers live under [`theorems/`](theorems/README.md):
+
+- **Unique Barba completion & dyadic extremal theorem (`M(2^t) = 2^t` for $t \ge 3$):** [`barba-completion-dyadic-extremal`](theorems/barba-completion-dyadic-extremal/README.md) (`401` Pure-`Init` `[]`-axiom theorems at source verification, `389/389` mutants, `N1` candidate pending full prior-art check).
+- **Relativistic $O^+(1, d)$ invariants & signature obstructions:** [`relativistic-verge-invariants`](theorems/relativistic-verge-invariants/README.md) (`121/121` exact-$\mathbb{Q}$ directed causal queries, zero Casimir drift, boost recovery vs. Euclidean $SO(3)$ breakdown).
+- **Exact gauge quotients & width-4 PTE collision:** [`gauge-quotient-pte-obstruction`](theorems/gauge-quotient-pte-obstruction/README.md) (`(1, 5, 8, 12)` vs. `(2, 3, 10, 11)` collision at `(26, 234, 2366)`, width-8 parity collision, and Faddeev–LeVerrier traces).
+- **Exact Farkas tropical ReLU folding & GL merge nilpotence law (`(D - I)^2 = 0`):** [`tropical-farkas-and-gl-merge`](theorems/tropical-farkas-and-gl-merge/README.md) (`27` dual Farkas proof bundles and `2,012` exact `Fraction` equalities).
 
 ## Lean theorem entries in the ledger
 
@@ -195,7 +203,8 @@ sha256sum -c SHA256SUMS
 The [ledger verifier](verify_ledger.py) checks the provenance records and
 checksums with [the preservation verifier](scripts/verify_ground0.py).
 It then compares [the package inventory](ledger.json) byte for byte with
-the output of [the static package verifier](scripts/verify_lean_packages.py).
+the output of [the static package verifier](scripts/verify_lean_packages.py)
+across all `40` hosted packages (`11,765` public theorems, `302` private helpers).
 The inventory records zero live replays because the static check reads
 the committed manifests. CI runs the separate `--build` check for each
 package, including a fresh kernel replay of every proof module and
