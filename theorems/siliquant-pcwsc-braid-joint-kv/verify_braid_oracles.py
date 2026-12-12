@@ -107,6 +107,7 @@ def check_gt_thorp192():
     )
     probe_list = list(probes)
     max_entry_s1 = Q(0)
+    max_entry_s2_e0 = None
     for sweeps in (1, 2):
         imgs = [gt_thorp192_apply(e, sweeps=sweeps, inverse=False) for e in probe_list]
         for idx, (orig, img) in enumerate(zip(probe_list, imgs, strict=True)):
@@ -115,12 +116,20 @@ def check_gt_thorp192():
             require(sum(v * v for v in img) == 1, f"GT-Thorp-{sweeps} norm not 1 at probe {idx}")
             if sweeps == 1:
                 max_entry_s1 = max(max_entry_s1, max(abs(v) for v in img))
+            elif idx == 0:
+                max_entry_s2_e0 = max(abs(v) for v in img)
         for i in range(len(imgs)):
             for j in range(i + 1, len(imgs)):
                 ip = sum(a * b for a, b in zip(imgs[i], imgs[j], strict=True))
                 require(ip == 0, f"GT-Thorp-{sweeps} probes {i},{j} not orthogonal")
     require(max_entry_s1 == Q(1, 12), f"expected Thorp 1 max basis entry 1/12, got {max_entry_s1}")
-    return {"probes_checked": len(probe_list), "sweeps_verified": [1, 2], "thorp1_max_entry": str(max_entry_s1)}
+    require(max_entry_s2_e0 == Q(7, 24), f"expected Thorp 2 e0 max entry 7/24, got {max_entry_s2_e0}")
+    return {
+        "probes_checked": len(probe_list),
+        "sweeps_verified": [1, 2],
+        "thorp1_max_entry": str(max_entry_s1),
+        "thorp2_e0_max_entry": str(max_entry_s2_e0),
+    }
 
 
 def _spd_check(matrix):
@@ -157,14 +166,15 @@ def check_spd_whitening_oracle():
     z_pert = ((Q(1), Q(-1)), (Q(-1), Q(2) + Q(1, 8)))
     err_pert = whitening_error_squared(h, z_pert)
     require(err_pert > 0, "perturbed whitening residual should be positive")
-    # Indefinite negative control must be rejected.
-    rejected = False
-    try:
-        _spd_check(((1, 0), (0, -1)))
-    except ValueError:
-        rejected = True
-    require(rejected, "indefinite matrix was accepted")
-    return {"exact_residual": str(err0), "perturbed_residual": str(err_pert), "indefinite_rejected": rejected}
+    # Indefinite and zero-Gram negative controls must be rejected.
+    rejected = []
+    for label, mat in (("indefinite", ((1, 0), (0, -1))), ("zero_gram", ((0, 0), (0, 0)))):
+        try:
+            _spd_check(mat)
+        except ValueError:
+            rejected.append(label)
+    require(rejected == ["indefinite", "zero_gram"], f"bad SPD negative controls: {rejected}")
+    return {"exact_residual": str(err0), "perturbed_residual": str(err_pert), "rejected_controls": rejected}
 
 
 def check_wire_and_condition_identities():

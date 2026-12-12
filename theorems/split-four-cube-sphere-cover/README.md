@@ -7,7 +7,9 @@ $$L \ge \frac{34961521}{63245986} = 0.5527864013\ldots > \frac{11}{20} > \frac{6
 
 and reaching the exact algebraic endpoint $L \ge 1 - 1/\sqrt{5}$ in $\mathbb{Z}[\sqrt{5}]$. That endpoint is sharp among covers preserving the specified corner incidences; the unrestricted asymptotic optimum and independent mathematical review remain open.
 
-**Originating Public Study:** [`Foundation-0/incentre-lattices#121`](https://github.com/Foundation-0/incentre-lattices/pull/121) at commit [`15ea5092928591a945de74a801ba93812c4ddae5`](https://github.com/Foundation-0/incentre-lattices/commit/15ea5092928591a945de74a801ba93812c4ddae5) ([`studies/nonsimplex_sphere_cover/REPORT.md`](https://github.com/Foundation-0/incentre-lattices/blob/15ea5092928591a945de74a801ba93812c4ddae5/studies/nonsimplex_sphere_cover/REPORT.md)). Uses the sphere-covering normalization of Kalai (arXiv:1505.04952, §4.4) and the block-repetition reduction from Cinna Davis's *Solved conjectures*.
+**Originating Public Study (under open review):** [`Foundation-0/incentre-lattices#121`](https://github.com/Foundation-0/incentre-lattices/pull/121) at commit [`15ea5092928591a945de74a801ba93812c4ddae5`](https://github.com/Foundation-0/incentre-lattices/commit/15ea5092928591a945de74a801ba93812c4ddae5) ([`studies/nonsimplex_sphere_cover/REPORT.md`](https://github.com/Foundation-0/incentre-lattices/blob/15ea5092928591a945de74a801ba93812c4ddae5/studies/nonsimplex_sphere_cover/REPORT.md)). Uses the sphere-covering normalization of Kalai (arXiv:1505.04952, §4.4) and the block-repetition reduction from Cinna Davis's *Solved conjectures*.
+
+**Verification & Provenance Scope:** `verify_exact_q.py` and `odd.py` locally verify the exact rational and $\mathbb{Z}[\sqrt{5}]$ four-cube certificates, the 8D lift, the negative controls, and the $m = 6, 8$ algebraic obstructions. The finite-dimension repetition comparisons, `SmolLM2-135M` neural quantization numbers, and dyadic rank controls reported below are **provisional upstream summaries from `incentre-lattices#121` (under open review) and are not re-established by this dossier's verifier**.
 
 ## Exact Construction and Certificates
 

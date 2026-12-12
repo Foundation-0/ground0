@@ -5,7 +5,9 @@ Modular wrapping folds rare large coordinates into a coarse even lattice $G \in 
 
 **Mathematical Reference:** OpenAI, *Arithmetic tensor geometry* (December 11, 2026), Theorem 2.1 (`thm:robust-cut-rank`), and *Adelic comparison for tensors and Hodge filtrations* (December 11, 2026), Proposition A.12 (`prop:Abridge`).
 
-## Theorem Statement and Exact Arithmetic Oracle
+**Verification Scope:** This dossier ships and locally verifies only the standard-library exact-$\mathbb{Q}$ Python checks in `verify_robust_cut_rank.py` (`audit.py` cut-rank certification on the $I_{12}$ family and negative controls, `sweep.py` exact $\kappa^*$ thresholds and iso-moment regrouping counterexamples, and `oracle.py` Python-only codec/matvec consistency comparing `oracle.matvec` against the exact dot product of `oracle.decode`). No C implementation, native-vs-Python parity test, or full-model benchmark receipt ships here; the `SmolLM2-135M` readout in the final section is a **provisional unpinned empirical summary not verified by this dossier**.
+
+## Theorem Statement and Exact Arithmetic Oracle (Verified Locally)
 
 For a product of shared indices $Y = Z + G + E$ with $Z \in 2^{-b}\mathbb{Z}$ entrywise, $G \in 2^q\mathbb{Z}$ entrywise, $\|E\|_F \le \epsilon \|Y\|_F$, integers $b \ge 0$, $q \ge 1$, and $0 \le \epsilon < 1$, the flattening ranks $r = \operatorname{rank}(Y)$ and $R = \operatorname{rank}(Z)$ satisfy
 
@@ -29,9 +31,9 @@ Comparing 64-element group affine RTN against 3-slot modular wrap at equal wire 
 - **Non-monotonicity:** At `3` spikes and `4` bits, wrap wins at `37/16`, loses again at `39/16`, and resumes winning at `157/64`.
 - **No universal $\kappa^*$ or sparsity threshold (exact iso-moment counterexample):** Regrouping the same 128 rational values with four spikes at `4` ($\kappa = 158629373203/16423250959$, identical histogram and all population moments) as `2+2` versus `4+0` across two 64-element groups reverses the winner at every width (`2`, `3`, and `4` bits). At 2 bits, wrap vs. RTN SSE flips from `5371/1024 < 179539/9216` (`2+2`) to `27963/1024 > 26449/2304` (`4+0`).
 
-## Empirical `SmolLM2-135M` Readout and Honest Obstructions
+## Provisional Unpinned Empirical Summary: `SmolLM2-135M` Readout (Not Verified Here)
 
-Offline CPU full-model replay on `HuggingFaceTB/SmolLM2-135M` (`2,048` shifted targets, FP32 PPL `16.485325`, sealed KV at `2.3671875` / `3.3515625` bpe, all `210` projections at `2.5` / `3.5` / `4.5` bpw) with strict C11 kernels (`wrap.c`, exact rational wire parity via [`oracle.py`](oracle.py)):
+The following offline CPU `HuggingFaceTB/SmolLM2-135M` numbers (`2,048` shifted targets, FP32 PPL `16.485325`, sealed KV at `2.3671875` / `3.3515625` bpe, all `210` projections at `2.5` / `3.5` / `4.5` bpw) are recorded as **provisional empirical context only**; this dossier does not ship a C kernel, benchmark runner, run receipt, or native-vs-Python parity evidence for them (only Python-to-Python exact codec/matvec consistency is checked in [`oracle.py`](oracle.py)):
 
 - **2-bit sealed KV WIN (`2.3671875` bpe):** Centered Hadamard + wrap achieves `0.045818` nats KL and `17.113950` PPL (`86.279%` Top-1), cutting KL by `63.8%` vs. Centered KIVI (`0.126559` / `19.132992`) and `65.0%` vs. Centered Hadamard (`0.131073` / `18.744123`), with higher CPU pack/unpack cost.
 - **3-bit sealed KV split (`3.3515625` bpe):** Centered Hadamard + wrap achieves the lowest KL (`0.009119` vs. `0.010828` Centered KIVI), but PPL rises by `+0.0273` (`16.646641` vs. `16.619345`). Plain wrap loses to centered controls at both rates.

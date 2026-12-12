@@ -3,7 +3,9 @@
 
 Historical operator constructions from rational approximation and logarithmic tables survive modern CPU comparison only where their algebraic structure removes a real bottleneck—an ill-conditioned matrix spectrum, a floating-point underflow wall, or a division chain—and fail honestly everywhere else.
 
-**Originating Public Study:** `Foundation-0/hist0ria#6` at commit `1baa646c6a93734420ef6eb13a73a97872a53742` (`benchmarks_wave3/RESULTS.md`, `matrix.md`, `lns.md`, `activations.md`; CI 3/3 passed, strict C11 + ASan/UBSan + MPFR-128 reference on one Intel Core i9-11900H core). Cross-linked against real transformer Hessian measurements in [`Moissanite-Labs/siliquant#154`](https://github.com/Moissanite-Labs/siliquant/pull/154).
+**Originating Public Study (under open review):** `Foundation-0/hist0ria#6` at commit `1baa646c6a93734420ef6eb13a73a97872a53742` (`benchmarks_wave3/RESULTS.md`, `matrix.md`, `lns.md`, `activations.md`). Cross-linked against provisional real-Hessian measurements in [`Moissanite-Labs/siliquant#154`](https://github.com/Moissanite-Labs/siliquant/pull/154) (also under open review).
+
+**Verification & Provenance Scope:** `verify_classical_oracles.py` locally establishes only the exact rational algebraic identities (the $d = 2$ Zolotarev alternant, Gauss 1812 five-place table enclosures, and Lambert/Padé continuant identities). All CPU timing, ULP, and real-Hessian measurements below are **provisional upstream empirical summaries from `hist0ria#6` and `siliquant#154` (under open review) and are not re-established by this dossier's verifier**.
 
 ## 1. 1877 Zolotarev Rational Sign and Whitening Maps
 
