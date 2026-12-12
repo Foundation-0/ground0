@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-The 39 packages contain 74 proof modules, 12,616 public theorems and 336
+The 40 packages contain 79 proof modules, 13,838 public theorems and 376
 private helpers. Each package builds on its own with Lean 4.36.0, imports
 only `Init` and local modules, and has no external Lake dependencies.
 
-The [static inventory](../ledger.json) counts 11,832 public theorems with
+The [static inventory](../ledger.json) counts 13,054 public theorems with
 empty axiom sets. Of the remainder, 212 use only `propext`, five use only
 `Quot.sound` and 567 use both. Each package includes a manifest in the
 same order as its `#print axioms` queries.
@@ -53,6 +53,7 @@ same order as its `#print axioms` queries.
 | [`exact-cert-foundations-5-lean`](exact-cert-foundations-5-lean/README.md) | `ArakawaCoriolisFluidCore`, `MuonAdamWOptimizerCore`, `BooleanFourierBentCore`, `ContinuedFracPellJacobiCore`, `KrawtchoukMacWilliamsCore` | `922` | `922 []` | Periodic stencils, polar updates, Walsh spectra, continued fractions and code bounds | — |
 | [`exact-cert-foundations-6-lean`](exact-cert-foundations-6-lean/README.md) | `LorentzSchwarzschildRelativityCore`, `WelchSuperpositionGaLoreGqaCore`, `HodgeSimplicialCohomologyCore`, `PlasmaWaveguideQuantumSpinCore`, `DirichletCyclotomicCatalanCore` | `972` | `972 []` | Schwarzschild orbits, frame bounds, simplicial cohomology, plasma dispersion, spin and finite Dirichlet rings | — |
 | [`exact-cert-foundations-7-lean`](exact-cert-foundations-7-lean/README.md) | `NetworkFlowMatchingOrderCore`, `FlashDecodingDeltaNetMoDCore`, `PolytopeEhrhartPartitionFieldsCore`, `ShallowWaterBoltzmannPhaseCore`, `QuantumHallHydrogenHarmonicOpticsCore` | `1,087` | `1,087 []` | Flows and matchings, split decoding, lattice enumeration, fluid and gas laws, Hall tensors and optical interference | — |
+| [`exact-cert-foundations-8-lean`](exact-cert-foundations-8-lean/README.md) | `QuantizationAttentionRingCore`, `SymmetricOrthogonalBraidCore`, `RelativityQuantumStatsCore`, `RigidBodyFourierNttCore`, `NumericalStabilityPercolationCore` | `1,222` | `1,222 []` | Quantization and attention, symmetric functions and braids, radiation, rigid bodies and transforms, stability and percolation | — |
 
 ## Verification
 
@@ -73,7 +74,7 @@ python3 -I -B scripts/verify_lean_packages.py > ledger.json
 
 For live verification, the following command builds each package in a
 temporary directory, checks the manifest against Lean output and runs
-`leanchecker --fresh` on all 113 targets. To select one package, add
+`leanchecker --fresh` on all 119 targets. To select one package, add
 `--package` followed by its directory name.
 
 ```bash
