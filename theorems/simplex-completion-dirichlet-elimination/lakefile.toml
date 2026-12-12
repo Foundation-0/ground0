@@ -1,0 +1,8 @@
+name = "simplex-completion"
+version = "1.0.0"
+defaultTargets = ["SimplexCompletion"]
+
+[[lean_lib]]
+name = "SimplexCompletion"
+roots = ["SimplexCompletion", "Arithmetic", "Branches", "Gram", "Counts", "EdgeSplit", "DirichletElimination", "Counterexample", "Dimension", "Witnesses"]
+moreLeanArgs = ["-j1", "-DwarningAsError=true"]
