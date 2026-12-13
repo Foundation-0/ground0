@@ -1,0 +1,71 @@
+{
+  "architecture": {
+    "hidden_size": 576,
+    "layers": 30,
+    "linear_weights": 106168320,
+    "matrices": 210,
+    "output_channels": 155520,
+    "tied_embed_bytes": 113386752
+  },
+  "attribution_validation": {
+    "band_delta_nll_interaction": 0.021643750987536237,
+    "band_delta_nll_sum": 1.511443814819843,
+    "down_delta_nll": 0.445143704843765,
+    "down_kl": 0.44103757195158994,
+    "down_ppl": 57.601938554025054,
+    "fp32_val_ppl": 36.90741641632404,
+    "gate_kl": 0.21360825043903955,
+    "joint_nll_increase": 1.5330875658073793,
+    "joint_ppl": 170.9720484099846,
+    "k_kl": 0.03440052368662797,
+    "o_kl": 0.07333770686487533,
+    "proj_delta_nll_interaction": 0.29659489600921995,
+    "proj_delta_nll_sum": 1.2364926697981593,
+    "proj_interaction_multiplier": 1.345270214714894,
+    "proj_kl_sum": 1.2469219367470026,
+    "q_kl": 0.031168151644752857,
+    "target_ppl_wall": 55,
+    "up_kl": 0.3407695599056844,
+    "v_kl": 0.11260017225443252
+  },
+  "geometry_nearest_e15": {
+    "missing_orbit_sse": 40579.1231075917,
+    "nearest_e15_sse": 475331.27237841097,
+    "radius_clip_octets": 40159,
+    "radius_clip_sse": 1225.2952804345405,
+    "total_octets": 13271040,
+    "unbounded_e8_sse": 433526.8539903847
+  },
+  "streams": {
+    "e15zero_r128G": {
+      "linear_bytes": 25505280,
+      "test_ppl": 179.56603675725714,
+      "total_bytes": 138892032
+    },
+    "fp32": {
+      "linear_bytes": 424673280,
+      "test_ppl": 37.89682215830476,
+      "total_bytes": 538060032
+    },
+    "p-half": {
+      "linear_bytes": 27164160,
+      "test_ppl": 109.84738477559563,
+      "total_bytes": 140550912
+    },
+    "p-small-32": {
+      "linear_bytes": 33177600,
+      "test_ppl": 82.11653732895354,
+      "total_bytes": 146564352
+    },
+    "p-tuned-64": {
+      "linear_bytes": 29859840,
+      "test_ppl": 87.66563529150496,
+      "total_bytes": 143246592
+    },
+    "q2k": {
+      "linear_bytes": 43545600,
+      "test_ppl": 9050.777607799102,
+      "total_bytes": 156932352
+    }
+  }
+}
