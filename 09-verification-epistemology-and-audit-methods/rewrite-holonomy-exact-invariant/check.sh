@@ -27,7 +27,7 @@ done
 cp lean/{lean-toolchain,lakefile.toml,RewriteHolonomyCert.lean} "$tmp/"
 (
     cd "$tmp"
-    flock /tmp/aletheia_lean_build.lock python3 -I -B - <<'PY'
+    flock "${LEAN_BUILD_LOCK:-/tmp/lean_build.lock}" python3 -I -B - <<'PY'
 import os
 from pathlib import Path
 import re
