@@ -5,10 +5,10 @@ repositories. Each entry pins the originating commit and UTC timestamp.
 Of these entries, 92 also have annotated preservation tags and repository anchors.
 
 The ledger indexes **6,043 Lean 4.36.0 public declarations**. Another
-**15,336 public theorems** (plus 465 private helpers across 10 packages)
-live in the 43 standalone [packages](packages/README.md), bringing the
-combined public count to **21,379**. Of the hosted public theorems,
-**14,552** have empty axiom sets.
+**16,700 public theorems** (plus 548 private helpers across 11 packages)
+live in the 44 standalone [packages](packages/README.md), bringing the
+combined public count to **22,743**. Of the hosted public theorems,
+**15,916** have empty axiom sets.
 
 ## At a glance
 
@@ -16,8 +16,8 @@ combined public count to **21,379**. Of the hosted public theorems,
 | --- | ---: |
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **43** (`98` proof modules, **15,336** public theorems + `465` private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **21,379** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **44** (`103` proof modules, **16,700** public theorems + `548` private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **22,743** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -26,7 +26,7 @@ combined public count to **21,379**. Of the hosted public theorems,
 
 ## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
 
-The 43 packages use Lean 4.36.0 with no external Lake dependencies (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`). The [package inventory](ledger.json) records the axiom sets from each manifest (`14,552 []` plus `784` theorems with nonempty allowed sets: `212` use only `propext`, `5` use only `Quot.sound`, and `567` use both). They include:
+The 44 packages use Lean 4.36.0 with no external Lake dependencies (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`). The [package inventory](ledger.json) records the axiom sets from each manifest (`15,916 []` plus `784` theorems with nonempty allowed sets: `212` use only `propext`, `5` use only `Quot.sound`, and `567` use both). They include:
 
 - **Sum-vs-OR wire record (`N1`):** [`sum-or-gap-148-q149-lean`](packages/sum-or-gap-148-q149-lean/README.md) (`306/306 []`), tightening the 24-rectangle disjoint partition of $B \otimes B$ to `|P| + |Q| = 63 + 85 = 148 < 154 < 157` so the constructive projective-plane separation triggers at prime `q = 149` ($N = 22{,}351$: unequal `83,771,548 < 83,816,250`, equal `1,872,377,869,348 < 1,873,377,003,750`).
 - **Pure mathematics & classical exactness:** [`sum-or-gap-ulas18-lean`](packages/sum-or-gap-ulas18-lean/README.md) (`331`), [`alkashi-iterative-cert-lean`](packages/alkashi-iterative-cert-lean/README.md) (`295 []`), [`incentre-cwc-bridge-lean`](packages/incentre-cwc-bridge-lean/README.md) (`243 []`), [`f4-octonion-cert-lean`](packages/f4-octonion-cert-lean/README.md) (`168 []`), and [`open-math-probformer-holonomy-lean`](packages/open-math-probformer-holonomy-lean/README.md) (`703 []` across `OpenMathLifts`, `ProbFormerShift`, and `WeightSpaceHolonomy`).
@@ -45,6 +45,7 @@ The 43 packages use Lean 4.36.0 with no external Lake dependencies (`packages = 
 - [**Flows, decoding, lattice points, fluids and quantum systems**](packages/exact-cert-foundations-7-lean/README.md) (`1,087/1,087 []` public + `69` private helpers) covers cut optimality, gated memory updates, the Reeve tetrahedron, phase stability, and Hall gap labels.
 - [**Attention, braids, radiation, transforms and stability**](packages/exact-cert-foundations-8-lean/README.md) (`1,222/1,222 []` public + `40` private helpers) covers causal ring coverage, braid noncommutativity, production thresholds, rigid-body stability, and finite product-measure inequalities.
 - [**Mixed precision, preconditioning, spinors, geometry and materials**](packages/exact-cert-foundations-9-lean/README.md) (`1,262/1,262 []` public + `54` private helpers) covers sharp FP8 rounding bounds, tensor factorization tests, Bell inequalities, a quaternion obstruction to Pappus, and laminate coupling laws.
+- [**Quantization, sharding, arithmetic, heat transfer and mechanics**](packages/exact-cert-foundations-10-lean/README.md) (`1,364/1,364 []` public + `83` private helpers) covers asymmetric cache error, clipped policy objectives, the negative Pell obstruction, counterflow effectiveness, and resonator coupling.
 - **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
 - **Relativistic $O^+(1,d)$ Minkowski invariants & neural weight-space gauge quotients (`236 []` public + `35 []` private):** [`relativistic-verge-causalgram-lean`](packages/relativistic-verge-causalgram-lean/README.md) (`181 []` across `CausalGramArithmetic`–`CausalGramFrames` and `RelativisticVerge`) and [`gauge-quotient-weightspace-lean`](packages/gauge-quotient-weightspace-lean/README.md) (`55` public + `35` private `[]` across `GaugeMatrix`, `GaugeOrbit`, `GaugeTraces`, and `GaugeExamples`).
 
@@ -207,7 +208,7 @@ The [ledger verifier](verify_ledger.py) checks the provenance records and
 checksums with [the preservation verifier](scripts/verify_ground0.py).
 It then compares [the package inventory](ledger.json) byte for byte with
 the output of [the static package verifier](scripts/verify_lean_packages.py)
-across all `43` hosted packages (`15,336` public theorems, `465` private helpers).
+across all `44` hosted packages (`16,700` public theorems, `548` private helpers).
 The inventory records zero live replays because the static check reads
 the committed manifests. CI runs the separate `--build` check for each
 package, including a fresh kernel replay of every proof module and

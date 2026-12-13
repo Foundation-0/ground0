@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-10-lean"
+version = "0.1.0"
+defaultTargets = ["QuantizationRotationCodebookCore", "DistributedOptimizationRlDecodingCore", "AnalyticNumberPellTopologyCore", "ElectrochemistryThermoelectricPhotovoltaicCore", "MechanicsFractureViscoelasticResonatorCore", "VerifyAxioms"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "QuantizationRotationCodebookCore"
+
+[[lean_lib]]
+name = "DistributedOptimizationRlDecodingCore"
+
+[[lean_lib]]
+name = "AnalyticNumberPellTopologyCore"
+
+[[lean_lib]]
+name = "ElectrochemistryThermoelectricPhotovoltaicCore"
+
+[[lean_lib]]
+name = "MechanicsFractureViscoelasticResonatorCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"
