@@ -34,6 +34,8 @@ ENTRY_FIELDS = (
     "license", "novelty_tier", "oracle_type", "theorem_count", "summary",
     "verification_summary", "novelty_scope",
 )
+OPTIONAL_ENTRY_FIELDS = ("current_home",)
+CURRENT_HOME_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/[A-Za-z0-9_./-]+$")
 
 # Forbidden-token patterns are assembled from fragments so this scanner never
 # matches its own source when it sweeps every tracked file, including itself.
@@ -135,14 +137,27 @@ def load_json(rel, rep):
     return data
 
 
-def check_entry(e, rep, where):
+def check_entry(e, rep, where, allowed_homes=None):
     if not isinstance(e, dict):
         rep.fail("entry_not_object", where)
         return
     tag = e.get("slug", "<no-slug>")
     for field in ENTRY_FIELDS:
         rep.check(field in e, "entry_missing_field", "%s/%s" % (tag, field))
-    rep.check(sorted(e) == sorted(ENTRY_FIELDS), "entry_field_set", tag)
+    extra_fields = sorted(set(e) - set(ENTRY_FIELDS) - set(OPTIONAL_ENTRY_FIELDS))
+    rep.check(not extra_fields, "entry_field_set", "%s/%r" % (tag, extra_fields))
+    if "current_home" in e:
+        ch = e.get("current_home")
+        valid_ch = (
+            isinstance(ch, str)
+            and CURRENT_HOME_RE.match(ch) is not None
+            and ".." not in ch.split("/")
+            and not ch.endswith("/")
+        )
+        rep.check(valid_ch, "bad_current_home", "%s=%r" % (tag, ch))
+        if valid_ch and allowed_homes is not None:
+            home_repo = "/".join(ch.split("/")[:2])
+            rep.check(home_repo in allowed_homes, "current_home_not_in_public_allowlist", "%s/%s" % (tag, home_repo))
 
     slug = e.get("slug")
     rep.check(isinstance(slug, str) and SLUG_RE.match(slug) is not None, "bad_slug", tag)
@@ -227,7 +242,12 @@ def main():
 
     allow = manifest.get("public_origin_repos")
     rep.check(isinstance(allow, list) and allow == sorted(set(allow)), "allowlist_unsorted", "public_origin_repos")
-    allowed = set(allow or []) | {LEDGER}
+    homes = manifest.get("public_consolidated_homes", [])
+    rep.check(isinstance(homes, list) and homes == sorted(set(homes)), "consolidated_homes_unsorted", "public_consolidated_homes")
+    for h in homes if isinstance(homes, list) else []:
+        rep.check(isinstance(h, str) and re.match(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$", h) is not None,
+                  "bad_consolidated_home_repo", h)
+    allowed = set(allow or []) | set(homes or []) | {LEDGER}
     repos_used = {e.get("origin_repo") for e in entries if isinstance(e, dict)}
     rep.check(repos_used <= set(allow or []), "repo_not_in_public_allowlist", sorted(repos_used - set(allow or [])))
 
@@ -270,7 +290,7 @@ def main():
 
         readme = (base / "README.md").read_text(encoding="utf-8")
         for x in te:
-            check_entry(x, rep, folder)
+            check_entry(x, rep, folder, allowed)
             rep.check(x.get("topic_folder") == folder, "entry_topic_mismatch", x.get("slug"))
             for needle in (x.get("slug"), x.get("origin_commit_sha"),
                            x.get("original_published_utc"), x.get("preservation_tag")):
