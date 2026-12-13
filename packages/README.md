@@ -1,13 +1,12 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-The 37 packages contain 68 proof modules, 9,113 public theorems, and 146
-private helpers (across `bf16-bitpack-feistel-lean`, `gauge-quotient-weightspace-lean`,
-`exact-cert-foundations-2-lean`, and `exact-cert-foundations-3-lean`). Each package
-builds on its own with Lean 4.36.0, imports only `Init` and local modules, and has
-no external Lake dependencies.
+The 38 packages contain 73 proof modules, 9,871 public theorems, and 205
+private helpers (across 5 packages; individual private helper counts appear in the table
+below and in `ledger.json`). Each package builds on its own with Lean 4.36.0, imports
+only `Init` and local modules, and has no external Lake dependencies.
 
-The [static inventory](../ledger.json) counts 8,329 public theorems with
+The [static inventory](../ledger.json) counts 9,087 public theorems with
 empty axiom sets (`[]`). Of the remainder, 212 use only `propext`, 5 use only
 `Quot.sound`, and 567 use both, with 0 disallowed axioms. Each package includes a
 manifest in the same order as its `#print axioms` queries.
@@ -54,6 +53,7 @@ manifest in the same order as its `#print axioms` queries.
 | [`exact-cert-foundations-2-lean`](exact-cert-foundations-2-lean/README.md) | `CayleyOrthogonalityCore`, `HadamardKurtosisCore`, `MlaRopeAbsorptionCore`, `NewtonSchulzPolarCore`, `NumberHomologyObstructionCore` | `502` *(+6 priv)* | `502 []` | Rotations, sign transforms, rotary attention, cubic iteration and arithmetic obstructions | — |
 | [`exact-cert-foundations-3-lean`](exact-cert-foundations-3-lean/README.md) | `OnlineSoftmaxMonoidCore`, `SpeculativeCouplingCore`, `SymplecticStiffPadeCore`, `TropicalMatroidDualityCore`, `MicroscalingCodingCore` | `663` *(+75 priv)* | `663 []` | Attention merges, lossless coupling, Verlet and Padé stability, duality, matroid rank, shared scales and syndrome decoding | — |
 
+| [`exact-cert-foundations-4-lean`](exact-cert-foundations-4-lean/README.md) | `KalmanJosephSchurCore`, `TransferMatrixChebyshevCore`, `ShamirLagrangeVandermondeCore`, `StokesLorentzMhdCore`, `ZeroShardFlashRingCore` | `758` *(+59 priv)* | `758 []` | Joseph covariance, Chebyshev powers, secret sharing, Lorentz and MHD identities, sharding and causal attention | — |
 ## Verification
 
 Run the ledger and static package checks from the repository root.
@@ -73,7 +73,7 @@ python3 -I -B scripts/verify_lean_packages.py > ledger.json
 
 For live verification, the following command builds each package in a
 temporary directory, checks the manifest against Lean output and runs
-`leanchecker --fresh` on all 105 targets (`68` proof modules + `37` `VerifyAxioms`). To select one package, add
+`leanchecker --fresh` on all 111 targets (`73` proof modules + `38` `VerifyAxioms`). To select one package, add
 `--package` followed by its directory name.
 
 ```bash

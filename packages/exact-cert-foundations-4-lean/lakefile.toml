@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-4-lean"
+version = "0.1.0"
+defaultTargets = ["KalmanJosephSchurCore", "TransferMatrixChebyshevCore", "ShamirLagrangeVandermondeCore", "StokesLorentzMhdCore", "ZeroShardFlashRingCore", "VerifyAxioms"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "KalmanJosephSchurCore"
+
+[[lean_lib]]
+name = "TransferMatrixChebyshevCore"
+
+[[lean_lib]]
+name = "ShamirLagrangeVandermondeCore"
+
+[[lean_lib]]
+name = "StokesLorentzMhdCore"
+
+[[lean_lib]]
+name = "ZeroShardFlashRingCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"
