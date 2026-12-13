@@ -170,8 +170,12 @@ a:hover {
 }
 
 .stat {
-  padding: 0.6rem 1rem 0.65rem 0;
+  padding: 0.7rem 1.25rem 0.75rem;
   border-right: 1px solid var(--rule);
+}
+
+.stat:first-child {
+  padding-left: 0;
 }
 
 .stat:last-child {
@@ -189,7 +193,7 @@ a:hover {
 
 .stat span {
   display: block;
-  margin-top: 0.2rem;
+  margin-top: 0.3rem;
   font-family: var(--mono);
   font-size: 0.56rem;
   text-transform: uppercase;
@@ -199,7 +203,7 @@ a:hover {
 
 .stat small {
   display: block;
-  margin-top: 0.1rem;
+  margin-top: 0.15rem;
   color: var(--faint);
   font-size: 0.64rem;
 }
@@ -726,12 +730,11 @@ code {
   .stat {
     border-right: 0;
     border-bottom: 1px solid var(--rule);
-    padding-right: 0;
   }
 
   .stat:nth-child(odd) {
     border-right: 1px solid var(--rule);
-    padding-right: 1rem;
+    padding-left: 0;
   }
 
   .stat:nth-last-child(-n + 2) {
