@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-8-lean"
+version = "0.1.0"
+defaultTargets = ["QuantizationAttentionRingCore", "SymmetricOrthogonalBraidCore", "RelativityQuantumStatsCore", "RigidBodyFourierNttCore", "NumericalStabilityPercolationCore", "VerifyAxioms"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "QuantizationAttentionRingCore"
+
+[[lean_lib]]
+name = "SymmetricOrthogonalBraidCore"
+
+[[lean_lib]]
+name = "RelativityQuantumStatsCore"
+
+[[lean_lib]]
+name = "RigidBodyFourierNttCore"
+
+[[lean_lib]]
+name = "NumericalStabilityPercolationCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"
