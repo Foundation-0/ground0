@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-2-lean"
+version = "0.1.0"
+defaultTargets = ["CayleyOrthogonalityCore", "HadamardKurtosisCore", "MlaRopeAbsorptionCore", "NewtonSchulzPolarCore", "NumberHomologyObstructionCore", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "CayleyOrthogonalityCore"
+
+[[lean_lib]]
+name = "HadamardKurtosisCore"
+
+[[lean_lib]]
+name = "MlaRopeAbsorptionCore"
+
+[[lean_lib]]
+name = "NewtonSchulzPolarCore"
+
+[[lean_lib]]
+name = "NumberHomologyObstructionCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"

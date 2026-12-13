@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-Thirty-five standalone Lean `4.36.0` packages (`58` proof modules, `7,948` public theorems plus `65` `private` internal helper theorems across `BF16BitPack` and `gauge-quotient-weightspace-lean`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) audited under `Foundation-0/ground0` static purity and axiom-manifest parity (`71/71` `leanchecker --fresh` CI passes across the 32 baseline packages; the newly accrued packages carry `leanchecker --fresh` passes and are wired into CI matrix replay).
+Thirty-six standalone Lean `4.36.0` packages (`63` proof modules, `8,450` public theorems plus `71` `private` internal helper theorems across `BF16BitPack`, `gauge-quotient-weightspace-lean`, and `exact-cert-foundations-2-lean`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) audited under `Foundation-0/ground0` static purity and axiom-manifest parity (`71/71` `leanchecker --fresh` CI passes across the 32 baseline packages; the newly accrued packages carry `leanchecker --fresh` passes and are wired into CI matrix replay).
 
-Across all `7,948` public theorems, `7,164` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
+Across all `8,450` public theorems, `7,666` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
 
 ## Package Inventory
 
@@ -44,6 +44,7 @@ Across all `7,948` public theorems, `7,164` depend on no axioms at all (`[]`), `
 | [`relativistic-verge-causalgram-lean`](relativistic-verge-causalgram-lean/README.md) | `CausalGramArithmetic`..`CausalGramFrames`, `RelativisticVerge` (`10`) | `181` | `181 []` | Minkowski $O^+(1,d)$ denominator-cleared invariants: skew Lorentz-force Casimir & future-cone preservation (`lorentz_casimir_exact`, `lorentz_worldline_future`), conformal quartic Hamiltonian $H_\eta$ & boost/angular bivectors $K_i, L_{ij}$, signature-indefiniteness obstructions (null stiffness blindness, negative Gram det, noncoercive zero shell), and `CausalGram` three-event arrow inversion | — |
 | [`gauge-quotient-weightspace-lean`](gauge-quotient-weightspace-lean/README.md) | `GaugeMatrix`, `GaugeOrbit`, `GaugeTraces`, `GaugeExamples` (`4`) | `55` *(+35 priv)* | `55 []` | Finite matrix semiring & full-rank `GL`/orthogonal separation on $XY, Q^\top K, VO$; monomial hidden-unit quotient & width-2/3 moment completeness vs. width-4 PTE collision `(1,5,8,12)` vs. `(2,3,10,11)` at $(26,234,2366)$ and width-8 parity collision; fixed-whitening Wishart spectral invariance & Faddeev–LeVerrier Newton identities | — |
 | [`exact-cert-foundations-lean`](exact-cert-foundations-lean/README.md) | `SymplecticCore`, `UltrametricCore`, `TransportCouplingCore`, `ContextualityInfoCore`, `AttentionMonoidCore` | `400` | `400 []` | Symplectic integration, polynomial Hensel lifting, optimal transport and residual sampling, parity and χ² contraction, tiled attention and sharp eviction bounds | — |
+| [`exact-cert-foundations-2-lean`](exact-cert-foundations-2-lean/README.md) | `CayleyOrthogonalityCore`, `HadamardKurtosisCore`, `MlaRopeAbsorptionCore`, `NewtonSchulzPolarCore`, `NumberHomologyObstructionCore` | `502` *(+6 priv)* | `502 []` | Rotations, sign transforms, rotary attention, cubic iteration and arithmetic obstructions | — |
 
 ## Verification
 
@@ -53,6 +54,6 @@ for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
   PYTHONDONTWRITEBYTECODE=1 python3 $flags scripts/verify_lean_packages.py
 done
 
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 35 packages:
+# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 36 packages:
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
 ```
