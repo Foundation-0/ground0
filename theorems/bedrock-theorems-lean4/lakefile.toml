@@ -1,0 +1,7 @@
+name = "bedrock-theorems"
+version = "1.0.0"
+defaultTargets = ["BedrockTheorems"]
+
+[[lean_lib]]
+name = "BedrockTheorems"
+moreLeanArgs = ["-j1", "-DwarningAsError=true"]
