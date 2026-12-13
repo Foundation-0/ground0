@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-6-lean"
+version = "0.1.0"
+defaultTargets = ["LorentzSchwarzschildRelativityCore", "WelchSuperpositionGaLoreGqaCore", "HodgeSimplicialCohomologyCore", "PlasmaWaveguideQuantumSpinCore", "DirichletCyclotomicCatalanCore", "VerifyAxioms"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "LorentzSchwarzschildRelativityCore"
+
+[[lean_lib]]
+name = "WelchSuperpositionGaLoreGqaCore"
+
+[[lean_lib]]
+name = "HodgeSimplicialCohomologyCore"
+
+[[lean_lib]]
+name = "PlasmaWaveguideQuantumSpinCore"
+
+[[lean_lib]]
+name = "DirichletCyclotomicCatalanCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"

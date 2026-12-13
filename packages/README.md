@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-The 39 packages contain 78 proof modules, 10,793 public theorems, and 257
-private helpers (across 6 packages; individual private helper counts appear in the table
+The 40 packages contain 83 proof modules, 11,765 public theorems, and 302
+private helpers (across 7 packages; individual private helper counts appear in the table
 below and in `ledger.json`). Each package builds on its own with Lean 4.36.0, imports
 only `Init` and local modules, and has no external Lake dependencies.
 
-The [static inventory](../ledger.json) counts 10,009 public theorems with
+The [static inventory](../ledger.json) counts 10,981 public theorems with
 empty axiom sets (`[]`). Of the remainder, 212 use only `propext`, 5 use only
 `Quot.sound`, and 567 use both, with 0 disallowed axioms. Each package includes a
 manifest in the same order as its `#print axioms` queries.
@@ -55,6 +55,7 @@ manifest in the same order as its `#print axioms` queries.
 
 | [`exact-cert-foundations-4-lean`](exact-cert-foundations-4-lean/README.md) | `KalmanJosephSchurCore`, `TransferMatrixChebyshevCore`, `ShamirLagrangeVandermondeCore`, `StokesLorentzMhdCore`, `ZeroShardFlashRingCore` | `758` *(+59 priv)* | `758 []` | Joseph covariance, Chebyshev powers, secret sharing, Lorentz and MHD identities, sharding and causal attention | — |
 | [`exact-cert-foundations-5-lean`](exact-cert-foundations-5-lean/README.md) | `ArakawaCoriolisFluidCore`, `MuonAdamWOptimizerCore`, `BooleanFourierBentCore`, `ContinuedFracPellJacobiCore`, `KrawtchoukMacWilliamsCore` | `922` *(+52 priv)* | `922 []` | Periodic stencils, polar updates, Walsh spectra, continued fractions and code bounds | — |
+| [`exact-cert-foundations-6-lean`](exact-cert-foundations-6-lean/README.md) | `LorentzSchwarzschildRelativityCore`, `WelchSuperpositionGaLoreGqaCore`, `HodgeSimplicialCohomologyCore`, `PlasmaWaveguideQuantumSpinCore`, `DirichletCyclotomicCatalanCore` | `972` *(+45 priv)* | `972 []` | Schwarzschild orbits, frame bounds, simplicial cohomology, plasma dispersion, spin and finite Dirichlet rings | — |
 ## Verification
 
 Run the ledger and static package checks from the repository root.
@@ -74,7 +75,7 @@ python3 -I -B scripts/verify_lean_packages.py > ledger.json
 
 For live verification, the following command builds each package in a
 temporary directory, checks the manifest against Lean output and runs
-`leanchecker --fresh` on all 117 targets (`78` proof modules + `39` `VerifyAxioms`). To select one package, add
+`leanchecker --fresh` on all 123 targets (`83` proof modules + `40` `VerifyAxioms`). To select one package, add
 `--package` followed by its directory name.
 
 ```bash
