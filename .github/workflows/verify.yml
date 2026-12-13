@@ -23,9 +23,9 @@ jobs:
       - name: Isolated-mode parity
         run: |
           d="$(mktemp -d)"
-          python3 -I -B scripts/verify_ground0.py > "$d/a.txt"
-          python3 -I -O -B scripts/verify_ground0.py > "$d/b.txt"
-          python3 -I -B -W error scripts/verify_ground0.py > "$d/c.txt"
+          python3 -I -B verify_ledger.py > "$d/a.txt"
+          python3 -I -O -B verify_ledger.py > "$d/b.txt"
+          python3 -I -B -W error verify_ledger.py > "$d/c.txt"
           cmp "$d/a.txt" "$d/b.txt"
           cmp "$d/a.txt" "$d/c.txt"
       - name: Checksums

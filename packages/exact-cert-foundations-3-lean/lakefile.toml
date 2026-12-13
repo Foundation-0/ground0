@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "exact-cert-foundations-3-lean"
+version = "0.1.0"
+defaultTargets = ["OnlineSoftmaxMonoidCore", "SpeculativeCouplingCore", "SymplecticStiffPadeCore", "TropicalMatroidDualityCore", "MicroscalingCodingCore", "VerifyAxioms"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "OnlineSoftmaxMonoidCore"
+
+[[lean_lib]]
+name = "SpeculativeCouplingCore"
+
+[[lean_lib]]
+name = "SymplecticStiffPadeCore"
+
+[[lean_lib]]
+name = "TropicalMatroidDualityCore"
+
+[[lean_lib]]
+name = "MicroscalingCodingCore"
+
+[[lean_lib]]
+name = "VerifyAxioms"
