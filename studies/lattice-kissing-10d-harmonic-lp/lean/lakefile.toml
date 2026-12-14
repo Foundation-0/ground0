@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "lattice-kissing-10d-harmonic-lp"
+version = "0.1.0"
+defaultTargets = ["LatticeKissing10D", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "LatticeKissing10D"
+
+[[lean_lib]]
+name = "VerifyAxioms"
