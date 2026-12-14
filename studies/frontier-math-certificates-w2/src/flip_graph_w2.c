@@ -510,7 +510,7 @@ static int verify_mod4_dual_cert(const SchemeF2 *s, int support_only,
     int m = s->m, n = s->n, p = s->p, R = s->R;
     int mn = m * n, np = n * p, mp = m * p;
     int total_eqs = mn * np * mp;
-    if (n_triples <= 0) return 0;
+    if (n_triples <= 0 || total_eqs <= 0) return 0;
 
     uint32_t par_u[MAXR], par_v[MAXR], par_w[MAXR];
     memset(par_u, 0, sizeof(par_u));
@@ -520,7 +520,7 @@ static int verify_mod4_dual_cert(const SchemeF2 *s, int support_only,
 
     for (int idx = 0; idx < n_triples; idx++) {
         uint32_t code = triples[idx];
-        if ((int)code >= total_eqs) return 0;
+        if (code >= (uint32_t)total_eqs) return 0;
         int c = (int)(code % (uint32_t)mp);
         uint32_t q = code / (uint32_t)mp;
         int b = (int)(q % (uint32_t)np);
@@ -1352,12 +1352,19 @@ static int parse_i64(const char **pp, int64_t *out) {
     int neg = 0;
     if (*p == '-') { neg = 1; p++; }
     if (!isdigit((unsigned char)*p)) return 0;
+    uint64_t limit = neg ? ((uint64_t)INT64_MAX + 1ULL) : (uint64_t)INT64_MAX;
     uint64_t v = 0;
     while (isdigit((unsigned char)*p)) {
-        v = v * 10ULL + (uint64_t)(*p - '0');
+        uint64_t d = (uint64_t)(*p - '0');
+        if (v > (limit - d) / 10ULL) return 0;
+        v = v * 10ULL + d;
         p++;
     }
-    *out = neg ? -(int64_t)v : (int64_t)v;
+    if (neg) {
+        *out = (v == (uint64_t)INT64_MAX + 1ULL) ? INT64_MIN : -(int64_t)v;
+    } else {
+        *out = (int64_t)v;
+    }
     *pp = p;
     return 1;
 }
@@ -1460,7 +1467,7 @@ static int parse_u32_vec_dyn(const char **pp, uint32_t **out_arr, int *out_n) {
     if (*p == ']') { *pp = p + 1; *out_arr = arr; *out_n = 0; return 1; }
     for (;;) {
         int64_t v;
-        if (!parse_i64(&p, &v) || v < 0) { free(arr); return 0; }
+        if (!parse_i64(&p, &v) || v < 0 || v > (int64_t)UINT32_MAX) { free(arr); return 0; }
         if (n >= cap) {
             cap *= 2;
             uint32_t *nb = (uint32_t *)realloc(arr, (size_t)cap * sizeof(uint32_t));
@@ -1508,7 +1515,9 @@ static int parse_bitmask_terms(const char **pp, SchemeF2 *s, int *out_R) {
         int64_t triple[3];
         int cnt = 0;
         if (!parse_int_array(&p, triple, 3, &cnt) || cnt != 3) return 0;
-        if (triple[0] < 0 || triple[1] < 0 || triple[2] < 0) return 0;
+        if (triple[0] < 0 || triple[1] < 0 || triple[2] < 0 ||
+            triple[0] > (int64_t)UINT32_MAX || triple[1] > (int64_t)UINT32_MAX ||
+            triple[2] > (int64_t)UINT32_MAX) return 0;
         s->v[0][r] = (uint32_t)triple[0];
         s->v[1][r] = (uint32_t)triple[1];
         s->v[2][r] = (uint32_t)triple[2];
