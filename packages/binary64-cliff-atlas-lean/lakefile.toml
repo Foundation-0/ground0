@@ -1,0 +1,15 @@
+name = "binary64-cliff-atlas-lean"
+version = "0.1.0"
+defaultTargets = ["SylvesterSchur", "OrbitalAndACPF", "ConcreteWitnesses", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "SylvesterSchur"
+
+[[lean_lib]]
+name = "OrbitalAndACPF"
+
+[[lean_lib]]
+name = "ConcreteWitnesses"
+
+[[lean_lib]]
+name = "VerifyAxioms"

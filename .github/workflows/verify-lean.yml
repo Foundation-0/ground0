@@ -88,6 +88,17 @@ jobs:
           - exact-cert-foundations-lean
           - incentre-elastic-all-n-lean
           - gf7-delsarte-sharpness-lean
+          - qsqrt7-square-packing-lean
+          - dual-projection-hadamard-lean
+          - cad-truss-equivariant-dekker-lean
+          - honex24-causal-controller-lean
+          - hist0ria-dead-branch-certs-lean
+          - qldpc-bposd-wilkinson-tube-lean
+          - yangmills-orthogonal-bootstrap-lean
+          - wilkinson-rigidity-guard-lean
+          - quantum-bootstrap-hankel-lean
+          - binary64-cliff-atlas-lean
+          - qldpc-weight6-frontier-lean
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:

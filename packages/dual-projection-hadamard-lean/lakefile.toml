@@ -1,0 +1,9 @@
+name = "dual-projection-hadamard-lean"
+version = "0.1.0"
+defaultTargets = ["DualProjectionHadamard", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "DualProjectionHadamard"
+
+[[lean_lib]]
+name = "VerifyAxioms"

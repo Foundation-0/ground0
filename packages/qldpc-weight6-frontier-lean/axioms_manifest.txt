@@ -1,0 +1,29 @@
+'QldpcW6Cert.HalfWeightPruning.wt_xor_add_two_and' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.min_weight_stab_overlap_le_half' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.min_weight_stab_overlap_le_div2' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.wt_split_by_mask' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.length_zeros' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.length_bor' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.length_unionAll' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.wt_band_zeros' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.wt_band_bor_disjoint' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.odd_overlap_ge_one' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.validPacking_lengths' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.validPacking_union_lb' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.disjoint_packing_lower_bound' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.disjoint_packing_tight_ban' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.even_coset_intersection_in_kernel' depends on axioms: [propext]
+'QldpcW6Cert.HalfWeightPruning.fom_obj1_closure_15_exact' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.fom_gb_z105_beats_gross' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.fom_gb_z126_beats_gross' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.fom_na_z42_beats_gross' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.fom_na_z42_beats_abelian_z126_same_n' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.fom_bravyi_and_z36x4_beat_na_z42' does not depend on any axioms
+'QldpcW6Cert.HalfWeightPruning.z36x4_not_isomorphic_z12x12_exponent' depends on axioms: [propext]
+'QldpcW6Cert.DualPlaquetteCouplerQi.zi_cayley_passivity_identity' depends on axioms: [propext]
+'QldpcW6Cert.DualPlaquetteCouplerQi.cliff_inputs_exact_binary64' does not depend on any axioms
+'QldpcW6Cert.DualPlaquetteCouplerQi.cliff_exact_det_negative' does not depend on any axioms
+'QldpcW6Cert.DualPlaquetteCouplerQi.cliff_rne_quotient_unique' does not depend on any axioms
+'QldpcW6Cert.DualPlaquetteCouplerQi.cliff_rne_product_unique' does not depend on any axioms
+'QldpcW6Cert.DualPlaquetteCouplerQi.cliff_ieee754_schur_flips_positive' does not depend on any axioms
+'QldpcW6Cert.DualPlaquetteCouplerQi.cliff_port_witness_and_crosstalk_ratio' does not depend on any axioms

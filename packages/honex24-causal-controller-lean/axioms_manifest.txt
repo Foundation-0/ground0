@@ -1,0 +1,40 @@
+'HoneX24CausalCert.state_bits_eq_192' does not depend on any axioms
+'HoneX24CausalCert.state_bytes_eq_24' does not depend on any axioms
+'HoneX24CausalCert.compression_ratio_w2048_exact' does not depend on any axioms
+'HoneX24CausalCert.pack192_lt_pow192' does not depend on any axioms
+'HoneX24CausalCert.unpack192_pack192' depends on axioms: [propext]
+'HoneX24CausalCert.pack192_injective' depends on axioms: [propext]
+'HoneX24CausalCert.encodeI64_lt_u64Mod' depends on axioms: [propext]
+'HoneX24CausalCert.decodeI64_encodeI64' depends on axioms: [propext]
+'HoneX24CausalCert.clampInt_bounds' depends on axioms: [propext]
+'HoneX24CausalCert.clampInt_le_right' depends on axioms: [propext]
+'HoneX24CausalCert.clampInt_eq_self' depends on axioms: [propext]
+'HoneX24CausalCert.fshr_zero' depends on axioms: [propext]
+'HoneX24CausalCert.c11_neg_fshr_exact' depends on axioms: [propext]
+'HoneX24CausalCert.fshr_nonneg' depends on axioms: [propext]
+'HoneX24CausalCert.fshr_le_of_mul_ge' depends on axioms: [propext]
+'HoneX24CausalCert.fshr_ge_of_mul_le' depends on axioms: [propext]
+'HoneX24CausalCert.fshr_abs_le' depends on axioms: [propext]
+'HoneX24CausalCert.fshr_mono_right' depends on axioms: [propext]
+'HoneX24CausalCert.default_config_p10_valid' does not depend on any axioms
+'HoneX24CausalCert.default_config_p05_valid' does not depend on any axioms
+'HoneX24CausalCert.init_in_box' depends on axioms: [propext]
+'HoneX24CausalCert.in_box_fits_int64' depends on axioms: [propext]
+'HoneX24CausalCert.state24_pack_unpack_roundtrip' depends on axioms: [propext]
+'HoneX24CausalCert.step_scale_bounds' depends on axioms: [propext]
+'HoneX24CausalCert.step_prod_and_adj_no_overflow' depends on axioms: [propext]
+'HoneX24CausalCert.step_eta_and_tau_no_overflow' depends on axioms: [propext]
+'HoneX24CausalCert.step_debt_and_drift_no_overflow' depends on axioms: [propext]
+'HoneX24CausalCert.step_no_overflow_all_intermediates' depends on axioms: [propext]
+'HoneX24CausalCert.step_preserves_box' depends on axioms: [propext]
+'HoneX24CausalCert.step_esc_binary' does not depend on any axioms
+'HoneX24CausalCert.trace_preserves_box' depends on axioms: [propext]
+'HoneX24CausalCert.init_upper_debt_safe' depends on axioms: [propext]
+'HoneX24CausalCert.step_preserves_upper_debt_safe' depends on axioms: [propext]
+'HoneX24CausalCert.step_debt_super_telescoping' depends on axioms: [propext]
+'HoneX24CausalCert.trace_super_telescoping' depends on axioms: [propext]
+'HoneX24CausalCert.unconditional_adversarial_budget_bound' depends on axioms: [propext]
+'HoneX24CausalCert.exact_telescoping_conservation' depends on axioms: [propext]
+'HoneX24CausalCert.unsaturated_window_two_sided_bound' depends on axioms: [propext]
+'HoneX24CausalCert.anti_windup_hard_cap_still_descends' depends on axioms: [propext]
+'HoneX24CausalCert.step_jump_single_step_growth_obstruction' depends on axioms: [propext]

@@ -1,0 +1,9 @@
+name = "honex24-causal-controller-lean"
+version = "0.1.0"
+defaultTargets = ["HoneX24CausalCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "HoneX24CausalCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"
