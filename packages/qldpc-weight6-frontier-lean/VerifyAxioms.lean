@@ -1,0 +1,41 @@
+/-
+  VerifyAxioms.lean
+  Exact 1-to-1 ordered `#print axioms` audit for `qldpc-weight6-frontier-lean`.
+  Origin: Foundation-0/math0#109 @ fe4eb8c58e1f28beb71973addc1d3ae97052921c
+-/
+
+import HalfWeightPruning
+import DualPlaquetteCouplerQi
+
+-- HalfWeightPruning.lean (22 public theorems)
+#print axioms QldpcW6Cert.HalfWeightPruning.wt_xor_add_two_and
+#print axioms QldpcW6Cert.HalfWeightPruning.min_weight_stab_overlap_le_half
+#print axioms QldpcW6Cert.HalfWeightPruning.min_weight_stab_overlap_le_div2
+#print axioms QldpcW6Cert.HalfWeightPruning.wt_split_by_mask
+#print axioms QldpcW6Cert.HalfWeightPruning.length_zeros
+#print axioms QldpcW6Cert.HalfWeightPruning.length_bor
+#print axioms QldpcW6Cert.HalfWeightPruning.length_unionAll
+#print axioms QldpcW6Cert.HalfWeightPruning.wt_band_zeros
+#print axioms QldpcW6Cert.HalfWeightPruning.wt_band_bor_disjoint
+#print axioms QldpcW6Cert.HalfWeightPruning.odd_overlap_ge_one
+#print axioms QldpcW6Cert.HalfWeightPruning.validPacking_lengths
+#print axioms QldpcW6Cert.HalfWeightPruning.validPacking_union_lb
+#print axioms QldpcW6Cert.HalfWeightPruning.disjoint_packing_lower_bound
+#print axioms QldpcW6Cert.HalfWeightPruning.disjoint_packing_tight_ban
+#print axioms QldpcW6Cert.HalfWeightPruning.even_coset_intersection_in_kernel
+#print axioms QldpcW6Cert.HalfWeightPruning.fom_obj1_closure_15_exact
+#print axioms QldpcW6Cert.HalfWeightPruning.fom_gb_z105_beats_gross
+#print axioms QldpcW6Cert.HalfWeightPruning.fom_gb_z126_beats_gross
+#print axioms QldpcW6Cert.HalfWeightPruning.fom_na_z42_beats_gross
+#print axioms QldpcW6Cert.HalfWeightPruning.fom_na_z42_beats_abelian_z126_same_n
+#print axioms QldpcW6Cert.HalfWeightPruning.fom_bravyi_and_z36x4_beat_na_z42
+#print axioms QldpcW6Cert.HalfWeightPruning.z36x4_not_isomorphic_z12x12_exponent
+
+-- DualPlaquetteCouplerQi.lean (7 public theorems)
+#print axioms QldpcW6Cert.DualPlaquetteCouplerQi.zi_cayley_passivity_identity
+#print axioms QldpcW6Cert.DualPlaquetteCouplerQi.cliff_inputs_exact_binary64
+#print axioms QldpcW6Cert.DualPlaquetteCouplerQi.cliff_exact_det_negative
+#print axioms QldpcW6Cert.DualPlaquetteCouplerQi.cliff_rne_quotient_unique
+#print axioms QldpcW6Cert.DualPlaquetteCouplerQi.cliff_rne_product_unique
+#print axioms QldpcW6Cert.DualPlaquetteCouplerQi.cliff_ieee754_schur_flips_positive
+#print axioms QldpcW6Cert.DualPlaquetteCouplerQi.cliff_port_witness_and_crosstalk_ratio

@@ -1,0 +1,14 @@
+'QuantumBootstrapCerts.int_sq_nonneg' does not depend on any axioms
+'QuantumBootstrapCerts.virial_quartic_from_kinetic' depends on axioms: [propext]
+'QuantumBootstrapCerts.hankel_k2_virial_m2_bound' depends on axioms: [propext]
+'QuantumBootstrapCerts.negative_energy_impossible_nonneg_potential' depends on axioms: [propext]
+'QuantumBootstrapCerts.rescaling_half_hamiltonian_identity' depends on axioms: [propext]
+'QuantumBootstrapCerts.gaussian_global_caps_verified' does not depend on any axioms
+'QuantumBootstrapCerts.hankel_2x2_witness_identity' depends on axioms: [propext]
+'QuantumBootstrapCerts.hankel_2x2_witness_obstruction' depends on axioms: [propext]
+'QuantumBootstrapCerts.hankel_3x3_adjugate_rows' depends on axioms: [propext]
+'QuantumBootstrapCerts.hankel_3x3_sylvester_obstruction' depends on axioms: [propext]
+'QuantumBootstrapCerts.harmonic_E0_k6_moments_exact' does not depend on any axioms
+'QuantumBootstrapCerts.harmonic_E0_k6_ldlt_strict_pd' depends on axioms: [propext]
+'QuantumBootstrapCerts.harmonic_off_eigenstate_exclusions_verified' depends on axioms: [propext]
+'QuantumBootstrapCerts.anharmonic_g1_boundary_witnesses_verified' depends on axioms: [propext]

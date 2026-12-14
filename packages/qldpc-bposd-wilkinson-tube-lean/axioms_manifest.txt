@@ -1,0 +1,40 @@
+'QldpcBposdCert.CssSyndromeSoundness.bxor_self' does not depend on any axioms
+'QldpcBposdCert.CssSyndromeSoundness.bxor_false_right' does not depend on any axioms
+'QldpcBposdCert.CssSyndromeSoundness.bxor_false_left' does not depend on any axioms
+'QldpcBposdCert.CssSyndromeSoundness.bxor_comm' does not depend on any axioms
+'QldpcBposdCert.CssSyndromeSoundness.bxor_assoc' does not depend on any axioms
+'QldpcBposdCert.CssSyndromeSoundness.band_bxor_right' does not depend on any axioms
+'QldpcBposdCert.CssSyndromeSoundness.dotBool_zeroVec_right' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.dotBool_xor_right' does not depend on any axioms
+'QldpcBposdCert.CssSyndromeSoundness.syndrome_xor_linear' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.xorVec_self_zero' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.xorVec_false_right' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.syndrome_length' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.xorVec_length' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.zeroVec_length' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.inRowSpace_length' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.dotBool_inRowSpace_zero' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.syndrome_inRowSpace_zero' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.css_syndrome_invariance' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.residual_in_kernel_of_valid_decode' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.logical_parity_stabilizer_invariant' depends on axioms: [propext]
+'QldpcBposdCert.CssSyndromeSoundness.fom_champions_and_null_exact' does not depend on any axioms
+'QldpcBposdCert.MinSumAlgebra.smul_assoc' does not depend on any axioms
+'QldpcBposdCert.MinSumAlgebra.smul_comm' does not depend on any axioms
+'QldpcBposdCert.MinSumAlgebra.smul_involution' does not depend on any axioms
+'QldpcBposdCert.MinSumAlgebra.signProd_append' depends on axioms: [propext]
+'QldpcBposdCert.MinSumAlgebra.signProd_extrinsic_cancel' depends on axioms: [propext]
+'QldpcBposdCert.MinSumAlgebra.signedMsg_natAbs' does not depend on any axioms
+'QldpcBposdCert.MinSumAlgebra.signedMsg_roundtrip' depends on axioms: [propext]
+'QldpcBposdCert.MinSumAlgebra.listMinMag_le_mem' depends on axioms: [propext]
+'QldpcBposdCert.MinSumAlgebra.listMinMag_nonneg_int' does not depend on any axioms
+'QldpcBposdCert.MinSumAlgebra.scale58Rne_zero' does not depend on any axioms
+'QldpcBposdCert.MinSumAlgebra.scale58Rne_contractive' depends on axioms: [propext]
+'QldpcBposdCert.MinSumAlgebra.scale58Rne_monotone' depends on axioms: [propext]
+'QldpcBposdCert.OsdWilkinsonTube.wilkinson_tube_preserves_lt' depends on axioms: [propext]
+'QldpcBposdCert.OsdWilkinsonTube.wilkinson_tube_no_inversion' depends on axioms: [propext]
+'QldpcBposdCert.OsdWilkinsonTube.wilkinson_observed_gap_certifies_exact' depends on axioms: [propext]
+'QldpcBposdCert.OsdWilkinsonTube.wilkinson_boundary_tie_witness' depends on axioms: [propext]
+'QldpcBposdCert.OsdWilkinsonTube.wilkinson_subboundary_inversion_witness' depends on axioms: [propext]
+'QldpcBposdCert.OsdWilkinsonTube.osd_comparator_invariant_when_tube_separated' depends on axioms: [propext]
+'QldpcBposdCert.OsdWilkinsonTube.wilkinson_guarded_comparator_exact' depends on axioms: [propext]

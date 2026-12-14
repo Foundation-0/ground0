@@ -1,0 +1,21 @@
+name = "hist0ria-dead-branch-certs-lean"
+version = "0.1.0"
+defaultTargets = ["IntPolyNorm", "TusiCubic", "HaythamMirror", "KashiContraction", "BiruniNonagon", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "IntPolyNorm"
+
+[[lean_lib]]
+name = "TusiCubic"
+
+[[lean_lib]]
+name = "HaythamMirror"
+
+[[lean_lib]]
+name = "KashiContraction"
+
+[[lean_lib]]
+name = "BiruniNonagon"
+
+[[lean_lib]]
+name = "VerifyAxioms"

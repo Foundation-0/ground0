@@ -1,0 +1,131 @@
+/-
+  VerifyAxioms.lean
+  Exact 1-to-1 ordered `#print axioms` audit for `wilkinson-rigidity-guard-lean`.
+  Origin: Foundation-0/rigid-realizations#28 @ c13ea095983452688d0badd77f647a891fb21bac
+-/
+
+import IntRing
+import WilkinsonTubeGuard
+import ExactDet
+import K33ConicPureCondition
+import StewartGoughPlucker
+import ConnellyStressMatrix
+
+-- IntRing.lean (37 public theorems)
+#print axioms WilkinsonRigidityGuard.cmpNat_eq_iff
+#print axioms WilkinsonRigidityGuard.cmpMon_eq_iff
+#print axioms WilkinsonRigidityGuard.evalMon_insertVar
+#print axioms WilkinsonRigidityGuard.evalMon_mulMon
+#print axioms WilkinsonRigidityGuard.evalPoly_insertTerm
+#print axioms WilkinsonRigidityGuard.evalPoly_addPoly
+#print axioms WilkinsonRigidityGuard.evalPoly_negPoly
+#print axioms WilkinsonRigidityGuard.evalPoly_mulTerm
+#print axioms WilkinsonRigidityGuard.evalPoly_mulPoly
+#print axioms WilkinsonRigidityGuard.evalPoly_normExpr
+#print axioms WilkinsonRigidityGuard.evalExpr_eq_of_normExpr_eq
+#print axioms WilkinsonRigidityGuard.int_ne_of_lt
+#print axioms WilkinsonRigidityGuard.int_ne_of_gt
+#print axioms WilkinsonRigidityGuard.int_le_of_not_lt
+#print axioms WilkinsonRigidityGuard.int_lt_or_ge
+#print axioms WilkinsonRigidityGuard.int_lt_of_not_le
+#print axioms WilkinsonRigidityGuard.int_not_lt_of_le
+#print axioms WilkinsonRigidityGuard.int_not_le_of_lt
+#print axioms WilkinsonRigidityGuard.int_neg_le_neg
+#print axioms WilkinsonRigidityGuard.int_neg_lt_neg
+#print axioms WilkinsonRigidityGuard.int_neg_pos_of_neg
+#print axioms WilkinsonRigidityGuard.int_neg_neg_of_pos
+#print axioms WilkinsonRigidityGuard.int_neg_nonneg_of_nonpos
+#print axioms WilkinsonRigidityGuard.int_add_pos_of_nonneg_of_pos
+#print axioms WilkinsonRigidityGuard.int_add_pos_of_pos_of_nonneg
+#print axioms WilkinsonRigidityGuard.int_add_nonneg
+#print axioms WilkinsonRigidityGuard.int_pos_of_sub_ge_neg_of_gt
+#print axioms WilkinsonRigidityGuard.int_neg_of_sub_le_of_lt_neg
+#print axioms WilkinsonRigidityGuard.int_nonneg_of_neg_le_self
+#print axioms WilkinsonRigidityGuard.int_eq_zero_of_eq_neg
+#print axioms WilkinsonRigidityGuard.int_eq_neg_of_add_eq_zero
+#print axioms WilkinsonRigidityGuard.int_pos_of_sub_pos
+#print axioms WilkinsonRigidityGuard.int_sub_eq_zero_iff
+#print axioms WilkinsonRigidityGuard.int_add_four_swap
+#print axioms WilkinsonRigidityGuard.nat_lt_of_not_lt_of_ne
+#print axioms WilkinsonRigidityGuard.nat_pred_lt_of_lt_succ
+#print axioms WilkinsonRigidityGuard.nat_pred_add_one
+
+-- WilkinsonTubeGuard.lean (31 public theorems)
+#print axioms WilkinsonRigidityGuard.intSign_pos
+#print axioms WilkinsonRigidityGuard.intSign_neg
+#print axioms WilkinsonRigidityGuard.intSign_zero
+#print axioms WilkinsonRigidityGuard.intSign_eq_zero_iff
+#print axioms WilkinsonRigidityGuard.intSign_neg_arg
+#print axioms WilkinsonRigidityGuard.wilkinson_tube_sign_int
+#print axioms WilkinsonRigidityGuard.wilkinson_tube_sign_rat
+#print axioms WilkinsonRigidityGuard.positive_homotopy_det_sign
+#print axioms WilkinsonRigidityGuard.congruence_scaling_preserves_sign
+#print axioms WilkinsonRigidityGuard.rump_shifted_psd_sound
+#print axioms WilkinsonRigidityGuard.rayleigh_negative_witness_sound
+#print axioms WilkinsonRigidityGuard.bareiss_3x3_exact_identity
+#print axioms WilkinsonRigidityGuard.quad2_complete_square
+#print axioms WilkinsonRigidityGuard.sym2_psd_of_bareiss_nonneg
+#print axioms WilkinsonRigidityGuard.sym2_spd_of_bareiss_pos
+#print axioms WilkinsonRigidityGuard.sym2_indef_of_det_neg
+#print axioms WilkinsonRigidityGuard.hyperbolic_2x2_indefinite
+#print axioms WilkinsonRigidityGuard.quad3_complete_square
+#print axioms WilkinsonRigidityGuard.sym3_psd_of_bareiss_nonneg
+#print axioms WilkinsonRigidityGuard.sym3_spd_of_bareiss_pos
+#print axioms WilkinsonRigidityGuard.sym3_indef_of_det3_neg
+#print axioms WilkinsonRigidityGuard.finSum_zero
+#print axioms WilkinsonRigidityGuard.finSum_congr
+#print axioms WilkinsonRigidityGuard.finSum_add
+#print axioms WilkinsonRigidityGuard.finSum_mul_left
+#print axioms WilkinsonRigidityGuard.finSum_mul_right
+#print axioms WilkinsonRigidityGuard.finSum_comm
+#print axioms WilkinsonRigidityGuard.finSum_six
+#print axioms WilkinsonRigidityGuard.finSum_delta
+#print axioms WilkinsonRigidityGuard.matVec_matMul
+#print axioms WilkinsonRigidityGuard.kernel_trivial_of_adjugate
+
+-- ExactDet.lean (11 public theorems)
+#print axioms WilkinsonRigidityGuard.altSign_succ
+#print axioms WilkinsonRigidityGuard.altSign_zero
+#print axioms WilkinsonRigidityGuard.det_congr
+#print axioms WilkinsonRigidityGuard.det_col_zero
+#print axioms WilkinsonRigidityGuard.det_col_scale
+#print axioms WilkinsonRigidityGuard.det_col_add
+#print axioms WilkinsonRigidityGuard.det_swap_adj
+#print axioms WilkinsonRigidityGuard.det_swap_cols
+#print axioms WilkinsonRigidityGuard.det_col_dup
+#print axioms WilkinsonRigidityGuard.det_col_add_mul
+#print axioms WilkinsonRigidityGuard.det_eq_zero_of_col_nullvec
+
+-- K33ConicPureCondition.lean (11 public theorems)
+#print axioms WilkinsonRigidityGuard.bolker_roth_conic_flex_identity
+#print axioms WilkinsonRigidityGuard.k33_on_any_conic_infinitesimal_flex
+#print axioms WilkinsonRigidityGuard.conic_det6_vanishes_on_any_conic
+#print axioms WilkinsonRigidityGuard.conic_det6_vanishes_on_any_parabola
+#print axioms WilkinsonRigidityGuard.conic_det6_vanishes_on_any_circle
+#print axioms WilkinsonRigidityGuard.conic_det6_vanishes_on_any_hyperbola
+#print axioms WilkinsonRigidityGuard.bolker_roth_parabola_flex_nontrivial
+#print axioms WilkinsonRigidityGuard.k33_off_conic_det6_nonzero
+#print axioms WilkinsonRigidityGuard.k33_off_conic_white_whiteley_factor
+#print axioms WilkinsonRigidityGuard.k33_off_conic_adjugate_identity
+#print axioms WilkinsonRigidityGuard.k33_off_conic_infinitesimally_rigid
+
+-- StewartGoughPlucker.lean (7 public theorems)
+#print axioms WilkinsonRigidityGuard.plucker_cross_diff_identity
+#print axioms WilkinsonRigidityGuard.plucker_moment_translate
+#print axioms WilkinsonRigidityGuard.merlet_linear_complex_det6_zero
+#print axioms WilkinsonRigidityGuard.hunt_33_octahedral_det6_zero
+#print axioms WilkinsonRigidityGuard.sg_off_singularity_det6_nonzero
+#print axioms WilkinsonRigidityGuard.sg_off_singularity_adjugate_identity
+#print axioms WilkinsonRigidityGuard.sg_off_singularity_infinitesimally_rigid
+
+-- ConnellyStressMatrix.lean (10 public theorems)
+#print axioms WilkinsonRigidityGuard.stressMatrix_symm
+#print axioms WilkinsonRigidityGuard.stressMatrix_mul_vec_eq_diff_sum
+#print axioms WilkinsonRigidityGuard.stressMatrix_constant_kernel
+#print axioms WilkinsonRigidityGuard.stressMatrix_det_zero
+#print axioms WilkinsonRigidityGuard.stressMatrix_coord_kernel
+#print axioms WilkinsonRigidityGuard.connelly_equilibrium_implies_affine_kernel_2d
+#print axioms WilkinsonRigidityGuard.connelly_equilibrium_implies_affine_kernel_3d
+#print axioms WilkinsonRigidityGuard.quadForm_congruence_reduction
+#print axioms WilkinsonRigidityGuard.connelly_omega_psd_of_reduced_psd
+#print axioms WilkinsonRigidityGuard.connelly_negative_witness_inheritance

@@ -1,0 +1,18 @@
+name = "anisotropic-qra-newton-schulz-lean"
+version = "0.1.0"
+defaultTargets = ["Algebra", "HOrthogonal", "QraNullspace", "NewtonSchulz", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "Algebra"
+
+[[lean_lib]]
+name = "HOrthogonal"
+
+[[lean_lib]]
+name = "QraNullspace"
+
+[[lean_lib]]
+name = "NewtonSchulz"
+
+[[lean_lib]]
+name = "VerifyAxioms"

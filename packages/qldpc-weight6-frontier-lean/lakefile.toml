@@ -1,0 +1,12 @@
+name = "qldpc-weight6-frontier-lean"
+version = "0.1.0"
+defaultTargets = ["HalfWeightPruning", "DualPlaquetteCouplerQi", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "HalfWeightPruning"
+
+[[lean_lib]]
+name = "DualPlaquetteCouplerQi"
+
+[[lean_lib]]
+name = "VerifyAxioms"

@@ -1,0 +1,21 @@
+name = "fern-cayley-tangent-braid-lean"
+version = "0.1.0"
+defaultTargets = ["FieldQ", "FernCayley", "RidgeWoodbury", "RmsNormTangent", "CayleyMengerGram", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "FieldQ"
+
+[[lean_lib]]
+name = "FernCayley"
+
+[[lean_lib]]
+name = "RidgeWoodbury"
+
+[[lean_lib]]
+name = "RmsNormTangent"
+
+[[lean_lib]]
+name = "CayleyMengerGram"
+
+[[lean_lib]]
+name = "VerifyAxioms"

@@ -1,0 +1,51 @@
+/-
+  VerifyAxioms.lean
+  Exact 1-to-1 ordered `#print axioms` audit for `batched-dual-proj-honex-lean`.
+  Origin: Moissanite-Labs/silikernels#36 @ 845f4229de0e1aee27ba1bf03f6701091447d730
+-/
+
+import BatchedDualProjectionHoneX
+
+-- BatchedDualProjectionHoneX.lean (42 public theorems)
+#print axioms BatchedDualProjectionHoneX.sumN_congr
+#print axioms BatchedDualProjectionHoneX.sumN_add
+#print axioms BatchedDualProjectionHoneX.sumN_mul_left
+#print axioms BatchedDualProjectionHoneX.sumN_mul_right
+#print axioms BatchedDualProjectionHoneX.sumN_swap
+#print axioms BatchedDualProjectionHoneX.h16_symm
+#print axioms BatchedDualProjectionHoneX.h16_orthog_self
+#print axioms BatchedDualProjectionHoneX.h16_orthog_ne
+#print axioms BatchedDualProjectionHoneX.batched_block_dual_proj
+#print axioms BatchedDualProjectionHoneX.batched_dual_proj_gated_partition
+#print axioms BatchedDualProjectionHoneX.batched_dual_proj_multi_block
+#print axioms BatchedDualProjectionHoneX.scale_factor_commutes
+#print axioms BatchedDualProjectionHoneX.pretransform_amortization_strict
+#print axioms BatchedDualProjectionHoneX.exact_block_bit_widths
+#print axioms BatchedDualProjectionHoneX.joint1b46_vs_bf16_bw_bounds
+#print axioms BatchedDualProjectionHoneX.joint1b46_vs_plain_overhead_lt_24pct
+#print axioms BatchedDualProjectionHoneX.exceedsRidge_mono_B
+#print axioms BatchedDualProjectionHoneX.tc_dominates_simt_above_ridge
+#print axioms BatchedDualProjectionHoneX.sm120_concrete_ridge_witness
+#print axioms BatchedDualProjectionHoneX.clampInt_bounds
+#print axioms BatchedDualProjectionHoneX.fshrInt_eq_ediv
+#print axioms BatchedDualProjectionHoneX.validConfig_neg_dmax_le_dmax
+#print axioms BatchedDualProjectionHoneX.honex_step_preserves_box
+#print axioms BatchedDualProjectionHoneX.honex_hard_debt_cap_blocks_finite
+#print axioms BatchedDualProjectionHoneX.gpu_epilogue_nonfinite_fail_closed
+#print axioms BatchedDualProjectionHoneX.gpu_epilogue_preserves_box
+#print axioms BatchedDualProjectionHoneX.batched_disjoint_seq_commute
+#print axioms BatchedDualProjectionHoneX.batched_fold_preserves_all_boxes
+#print axioms BatchedDualProjectionHoneX.leEntry_refl
+#print axioms BatchedDualProjectionHoneX.leEntry_antisymm
+#print axioms BatchedDualProjectionHoneX.leEntry_trans
+#print axioms BatchedDualProjectionHoneX.leEntry_total
+#print axioms BatchedDualProjectionHoneX.maxEntry_comm
+#print axioms BatchedDualProjectionHoneX.maxEntry_le_right
+#print axioms BatchedDualProjectionHoneX.maxEntry_le_left
+#print axioms BatchedDualProjectionHoneX.maxEntry_lub
+#print axioms BatchedDualProjectionHoneX.maxEntry_assoc
+#print axioms BatchedDualProjectionHoneX.maxEntry_eq_right_of_le
+#print axioms BatchedDualProjectionHoneX.maxEntry_eq_left_of_le
+#print axioms BatchedDualProjectionHoneX.mergeTop2_ordered_and_nonneg_margin
+#print axioms BatchedDualProjectionHoneX.mergeTop2_comm
+#print axioms BatchedDualProjectionHoneX.mergeTop2_assoc

@@ -1,0 +1,24 @@
+name = "wilkinson-rigidity-guard-lean"
+version = "0.1.0"
+defaultTargets = ["IntRing", "WilkinsonTubeGuard", "ExactDet", "K33ConicPureCondition", "StewartGoughPlucker", "ConnellyStressMatrix", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "IntRing"
+
+[[lean_lib]]
+name = "WilkinsonTubeGuard"
+
+[[lean_lib]]
+name = "ExactDet"
+
+[[lean_lib]]
+name = "K33ConicPureCondition"
+
+[[lean_lib]]
+name = "StewartGoughPlucker"
+
+[[lean_lib]]
+name = "ConnellyStressMatrix"
+
+[[lean_lib]]
+name = "VerifyAxioms"

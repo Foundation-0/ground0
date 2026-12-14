@@ -1,0 +1,9 @@
+name = "k8v4-softmax-tube-law-lean"
+version = "0.1.0"
+defaultTargets = ["K8V4SoftmaxTubeLaw", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "K8V4SoftmaxTubeLaw"
+
+[[lean_lib]]
+name = "VerifyAxioms"
