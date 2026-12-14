@@ -63,7 +63,7 @@ def run_mutations() -> int:
     bad_trace = Fraction(0)
     k, l = 0, 1
     for i in range(d):
-        dk_ij = 1 if i == i else 0
+        dk_ij = 1  # diagonal contraction j = i
         dk_ik = 1 if i == k else 0
         dk_il = 1 if i == l else 0
         dk_jk = 1 if i == k else 0
@@ -81,21 +81,8 @@ def run_mutations() -> int:
     require(bad_trace != 0, "Mutant 3 survived: perturbed T4 remained traceless")
     killed += 1
 
-    # Mutant 4: perturb P_4^(10) constant term downward (-1/100) breaks Lemma 6.10 PSD on L_336
-    # On any spherical 4-design or shell with tight Gram sum, shifting by -1 destroys PSD for antipodal pair?
-    # Better: orthogonal pair (e1, e2) in R^10 has P_4^(10)(0) = 1/33, P_4^(10)(1) = 1 -> sum = 2*(1 + 1/33) = 68/33;
-    # for 10 orthonormal vectors e_1..e_10, sum_{i,j} P_4^(10)(<e_i,e_j>) = 10*1 + 90*(1/33) = 420/33 = 140/11.
-    # For signed weights w = (1, -1) on two vectors with t = 0: P(1) - 2*P(0) + P(1) = 2 - 2/33 > 0;
-    # instead mutate constant term from 1/33 to -1/33: for 10 orthonormal vectors, 10*1 + 90*(-1/33) = 10 - 30/11 > 0,
-    # while for 100 unit vectors on R^10 or 1000 copies... even cleaner: for a single vector u, T4(u) is nonzero,
-    # and if we flip the sign of the middle term (-24 -> +24) on orthogonal pair with w=(1,-1):
-    # Wait: test directly that subtracting 1 from P_4^(10) breaks PSD on two vectors with t^2 = 3/14 (wait: single vector has P(1)=1).
-    # Simplest exact PSD mutant: 100 orthogonal directions in R^100 with P_4^(10) (wrong dimension!) violates PSD!
-    # At d=100, 100 orthonormal basis vectors have sum P_4^(10)(delta_ij) = 100*1 + 9900*(1/33) > 0, wait:
-    # For 2 vectors with dot t and weights (1, -1): quadratic form is 2*(P(1) - P(t)).
-    # For 4 vectors with mutually dot = 1/2? Wait: in R^10, shift P_4^(10)(t) by -2/33 => sum over e_1..e_10 plus
-    # wait: for L_336, sum_{u,v in half-shell} P_4^(10)(<u,v>) = 648/11 (average over 168^2 pairs is 648/(11*28224) = 27/12936 = 9/4312).
-    # Subtracting 1/400 from P_4^(10) makes the L_336 half-shell Gram sum strictly negative!
+    # Mutant 4: shifting P_4^(10) downward by -1/400 breaks Lemma 6.10 PSD on the L_336 half-shell
+    # (exact half-shell sum is 648/11 across 168^2 = 28224 pairs, mean 9/4312 < 1/400).
     vecs = va.enumerate_l336_short_vectors(8)
     half = [v for v in vecs if v > tuple(-c for c in v)]
     exact_sum = Fraction(0)
@@ -154,9 +141,8 @@ def run_mutations() -> int:
     require(not va.in_l336(bad_vec), "Mutant 11 survived: off-glue vector accepted in L_336")
     killed += 1
 
-    # Mutant 12: adding a non-minimal / colliding vector breaks angular separation 2*<u,v> <= 8
-    # Take u = (2,2,0,...,0) and v = (2,0,2,0,...,0)? Wait: <u,v> = 4, 2*4 = 8 (allowed, 60 deg).
-    # Take u = (2,2,0,...,0) and v = (2,1,1,1,1,0,...,0) [norm 8]: <u,v> = 4+2 = 6 -> 2*6 = 12 > 8 (forbidden!).
+    # Mutant 12: adding a close off-lattice norm-8 vector breaks angular separation 2*<u,v> <= 8
+    # (u = (2,2,0,...,0) and v = (2,1,1,1,1,0,...,0) have <u,v> = 6, so 2*<u,v> = 12 > 8).
     u_good = (2, 2, 0, 0, 0, 0, 0, 0, 0, 0)
     v_close = (2, 1, 1, 1, 1, 0, 0, 0, 0, 0)
     require(va.gram10(u_good, u_good) == 8 and va.gram10(v_close, v_close) == 8, "Bad mutant 12 setup")

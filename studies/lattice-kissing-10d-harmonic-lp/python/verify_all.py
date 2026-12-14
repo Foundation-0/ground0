@@ -349,26 +349,14 @@ def delta_h(h: int) -> int:
 
 
 def eval_F_exact(h: int, mu: Fraction) -> Fraction:
-    """Exact rational evaluation of Li-Zong F_h(mu) = G_h(mu) - 0.6*delta(h) - 10.78 + ...
-    Specifically:
-      F_h(mu) = (1078/100) - h
-                + (1137/10000) * h*(h-1)*(3*mu - 8)/2
-                - 23 * h * P_4^(10)(1 - mu/4) / 2
-    Wait: check exact paper normalization!
-    In Lean: F_scaled h p q = 14229600 q^4 - 1320000 h q^4
-      + 25014 h (h-1) (3p - 8q) q^3
-      - 28750 h (7(4q-p)^4 - 48(4q-p)^2 q^2 + 32 q^4)
-    Divide by 1320000 q^4 = 10000 * 132 * q^4:
-      14229600 / 1320000 = 1078 / 100 = 10.78
-      -1320000 / 1320000 = -1
-      25014 / 1320000 = (1137 * 22) / (10000 * 132) = 1137 / 60000 = (1137 / 10000) / 6
-      Wait: 25014 / 1320000 * (3 mu - 8) = (1137 / 10000) * ((3 mu - 8) / 6) = (1137/10000) * (mu/2 - 4/3)
-      And 28750 * (7(4-mu)^4 - 48(4-mu)^2 + 32) / 1320000:
-      Notice P_4^(10)(1 - mu/4) = (56*(1 - mu/4)^4 - 24*(1 - mu/4)^2 + 1) / 33
-        = (56*(4-mu)^4/256 - 24*(4-mu)^2/16 + 1) / 33
-        = (7*(4-mu)^4 - 48*(4-mu)^2 + 32) / (32 * 33) = (...) / 1056.
-      So 28750 / 1320000 = 23 * 1250 / (1250 * 1056) = 23 / 1056!
-      Thus F_h(mu) = 1078/100 - h + (1137/10000) * h*(h-1) * (3*mu - 8)/6 - 23 * h * P_4^(10)(1 - mu/4)!
+    """Exact rational evaluation of the Li-Zong Theorem 1.4 coset function:
+
+        F_h(mu) = 1078/100 - h
+                  + (1137/10000) * h * (h - 1) * (3*mu - 8) / 6
+                  - 23 * h * P_4^(10)(1 - mu/4).
+
+    Multiplying by 1320000 * q^4 at mu = p/q recovers the integer form
+    `F_scaled h p q` used in `lean/LatticeKissing10D.lean`.
     """
     t = Fraction(1, 1) - mu / 4
     p_val = (56 * (t ** 4) - 24 * (t ** 2) + 1) / Fraction(33, 1)
@@ -452,21 +440,10 @@ def certify_F_pos_on_interval(h: int, lo: Fraction, hi: Fraction, max_depth: int
 
 
 def verify_theorem_14_analytic() -> Dict[str, object]:
-    # 1. G_6(4) = 239/13750 > 0
-    # Note: for (h, mu) = (6, 4), Li-Zong includes the -28548/10000 D4 bonus term:
-    # G_6(4) = F_6(4) + 5 - 28548/10000? Let's check exact definition in paper & Lean!
-    # In Lean: F_scaled 6 4 1 / 1320000 = F_6(4), and G_6(4) = F_6(4) + 5 - 28548/10000 + ...
-    # Wait: check exact F_6(4) directly!
+    # 1. G_6(4) = F_6(4) - 7137/2500 = 15797/5500 - 7137/2500 = 239/13750 > 0
+    # At (h, mu) = (6, 4), the D4-coset penalty 7137/2500 = 28548/10000 applies
+    # without the mu = 2 shift (+5).
     f6_4 = eval_F_exact(6, Fraction(4, 1))
-    # Let's check exact G_6(4) formula: at (h=6, mu=4), delta(6)=0, and the D4-coset penalty is 7137/2500 = 28548/10000!
-    # Wait: 5 - 28548/10000 = 21452/10000 = 5363/2500.
-    # Let's check f6_4 + 5 - Fraction(7137, 2500)!
-    #Wait: in Lemma 6.10, for h=6, mu=4:
-    # t = 1 - 4/4 = 0, P(0) = 1/33.
-    # F_6(4) = 1078/100 - 6 + (1137/10000)*30*(4/6) - 23*6*(1/33)
-    #        = 478/100 + 2274/1000 - 46/11 = 4.78 + 2.274 - 4.1818... = 7.054 - 46/11 = (77594 - 46000)/11000 = 31594/11000 = 15797/5500.
-    # And 15797/5500 - 7137/2500 = (78985 - 78507)/27500 = 478/27500 = 239/13750!!
-    # YES!! F_6(4) - 7137/2500 = 239/13750 (NO +5 because +5 is ONLY for mu=2!).
     g6_4 = f6_4 - Fraction(7137, 2500)
     check(g6_4 == Fraction(239, 13750) and g6_4 > 0, f"G_6(4) mismatch: {g6_4}")
 
@@ -749,13 +726,8 @@ def verify_cross_dimension_atlas() -> Dict[str, object]:
 
         # --- Degree-4 even antipodal LP ---
         if d <= 9:
-            # Exact feasible polynomial f_d(u) = -(u - 0)*(u - 1/4) normalized so c_0 = 1:
-            # Wait: f(u) = (d+2)(d+4) * 4*u*(u - 1/4) is <= 0 on [0, 1/4]!
-            # Let's compute exact Gegenbauer expansion of g(u) = 4*u*(u - 1/4) = 4*u^2 - u!
-            # Wait: at u=0 and u=1/4, g(0)=g(1/4)=0, g(1)=3.
-            # Expand g(u) = c0 + c2*P_2(u) + c4*P_4(u):
-            # Matching u^2: c4 * (d+2)(d+4)/((d-1)(d+1)) = 4 => c4 = 4(d-1)(d+1)/((d+2)(d+4))
-            # Remainder r(u) = g(u) - c4*P_4(u) is linear in u!
+            # Expand g(u) = 4*u*(u - 1/4) = 4*u^2 - u (nonpositive on [0, 1/4], g(1) = 3)
+            # in the even Gegenbauer basis: g(u) = c0 + c2*P_2^(d)(u) + c4*P_4^(d)(u).
             c4 = Fraction(4 * (d - 1) * (d + 1), (d + 2) * (d + 4))
             rem = poly_add([Fraction(0), Fraction(-1), Fraction(4)], poly_scale(-c4, p4u))
             check(len(rem) <= 2, f"Degree-4 remainder not linear at d={d}")
@@ -768,25 +740,9 @@ def verify_cross_dimension_atlas() -> Dict[str, object]:
             # Verify exact identity g(u) = c0 + c2*P_2 + c4*P_4
             recon = poly_add(poly_add([c0], poly_scale(c2, p2u)), poly_scale(c4, p4u))
             check(recon == [Fraction(0), Fraction(-1), Fraction(4)], f"Deg-4 recon failed at d={d}")
-            # Antipodal Delsarte bound: 2 * floor(g(1) / (2*c0)) = 2 * floor((1 + c2/c0 + c4/c0)/2)
-            # Wait: for antipodal sets X = -X, sum_{x,y in X} f(<x,y>) = |X|*(f(1) + f(-1)) + sum_{x != +-y} f(<x,y>)
-            # Since f is even, f(1) = f(-1), so |X| * 2 * f(1) + <= 0 >= c0 * |X|^2 => |X| <= 2 * f(1) / c0?
-            # Careful! sum_{x,y in X} c0 = c0 * |X|^2, and the x = +-y diagonal contributes 2*|X|*f(1),
-            # so c0 * |X|^2 <= 2 * |X| * f(1) => |X| <= 2 * f(1) / c0? NO!
-            # Wait: check d=3! For g(u) = 4u^2 - u, g(1) = 3.
-            # At d=3: c4 = 4*2*4/(5*7) = 32/35.
-            # P_4^(3)(u) = (35 u^2 - 30 u + 3)/8 => c4*P_4 = 4 u^2 - (24/7) u + 12/35.
-            # rem = (4u^2 - u) - (4u^2 - 24/7 u + 12/35) = (17/7) u - 12/35.
-            # c2 = (17/7) * (2/3) = 34/21.
-            # c0 = -12/35 + 17/21 = (-36 + 85)/105 = 49/105 = 7/15? Wait: 2*g(1)/c0 = 6 / (7/15) = 90/7 = 12.85 -> 12!!
-            # Check d=8! At d=8: c4 = 4*7*9/(10*12) = 21/10.
-            # P_4^(8)(u) = (120 u^2 - 60 u + 3)/63 = (40 u^2 - 20 u + 1)/21.
-            # c4*P_4 = 4 u^2 - 2 u + 1/10.
-            # rem = u - 1/10. c2 = 7/8. c0 = -1/10 + 1/8 = 1/40.
-            # 2 * g(1) / c0 = 6 / (1/40) = 240!! EXACT!!
-            # Wait: check d=4: c4=4*3*5/(6*8)=5/4, P4=(48u^2-36u+3)/15=(16u^2-12u+1)/5, c4*P4=4u^2-3u+1/4,
-            # rem = 2u - 1/4, c2 = 3/2, c0 = -1/4 + 1/2 = 1/4 => 2*3/(1/4) = 24!! EXACT!!
-            # Check d=5: 42! d=6: 72! d=7: 126! d=8: 240! d=9: 594!
+            # For an antipodal set X = -X and even f, diagonal + antipodal pairs contribute
+            # 2*|X|*f(1), while all other pairs satisfy f <= 0, giving c0*|X|^2 <= 2*|X|*f(1)
+            # and therefore |X| <= 2*floor(f(1)/c0) = 2*floor(3/c0).
             raw_bound = (2 * Fraction(3, 1)) / c0
             even_bound = 2 * (raw_bound.numerator // (2 * raw_bound.denominator))
             deg4_bounds[d] = even_bound
@@ -810,30 +766,12 @@ def verify_cross_dimension_atlas() -> Dict[str, object]:
 
         # --- Degree-6 even antipodal LP ---
         if d <= 17:
-            # For degree-6 even antipodal LP on [0, 1/4], the extremal polynomial has the form
-            # h(u) = (u - u_0)^2 * (u - 1/4) <= 0 on [0, 1/4], with u_0 in [0, 1/4] chosen to
-            # maximize c_0 / h(1) subject to c_2, c_4, c_6 >= 0!
-            # Wait: the unique double root u_0 that makes c_0/h(1) optimal (or makes c_2 = 0 if needed,
-            # actually for u_0 = (d-10)/((d-4)(d+2)) when d >= 10, Wait: check exact optimal u_0!).
-            # Let's solve the 1-parameter family h(u) = (u - r)^2 * (u - 1/4) by checking the exact
-            # optimal rational root r = (d + 2) / ...? Wait:
-            # In fact, for degree-6 even antipodal LP with 1 double root r in [0, 1/4] and 1 simple root at 1/4:
-            # Maximize c_0(r) / h_r(1) subject to c_0, c_2, c_4, c_6 >= 0!
-            # Notice h_r(u) = u^3 - (2r + 1/4)u^2 + (r^2 + r/2)u - r^2/4 has h_r(u) <= 0 for ALL u in [0, 1/4]
-            # unconditionally (since (u-r)^2 >= 0 and u - 1/4 <= 0)!
-            # Let's compute c_0(r), c_2(r), c_4(r), c_6(r) as exact functions of r via sphere_inner_product:
-            # c_k(r) = <h_r(t^2), P_k^(d)(t)> / <P_k^(d), P_k^(d)>!
-            # Even better: h_r(u) = A(u) + r*B(u) + r^2*C(u) where:
-            #   A(u) = u^3 - (1/4)u^2,  B(u) = -2 u^2 + (1/2) u,  C(u) = u - 1/4!
-            # So c_0(r) / h_r(1) is a ratio of quadratics in r!
-            # Specifically, what value of r maximizes c_0(r) / (1 - r)^2?
-            # Let q_0(r) = a0 + b0*r + d0*r^2 = c_0(r). Maximize q_0(r)/(1-r)^2:
-            # d/dr [q_0(r)/(1-r)^2] = 0 <=> (b0 + 2 d0 r)(1 - r) + 2(a0 + b0 r + d0 r^2) = 0
-            #   <=> (2 a0 + b0) + (b0 + 2 d0) r = 0  (LINEAR IN r!! Exact rational optimum!!)
-            # WHOA!! Check that calculus:
-            #   q'(1-r) + 2q = (b0 + 2 d0 r - b0 r - 2 d0 r^2) + (2 a0 + 2 b0 r + 2 d0 r^2)
-            #                = (2 a0 + b0) + (b0 + 2 d0) r !! The r^2 terms CANCEL IDENTICALLY!!
-            # So the unconstrained rational maximizer of c_0(r) / h_r(1) is EXACTLY r* = -(2 a0 + b0) / (b0 + 2 d0)!!
+            # One-parameter double-root ansatz h_r(u) = (u - r)^2 * (u - 1/4) <= 0 on [0, 1/4]:
+            # decompose h_r(u) = A(u) + r*B(u) + r^2*C(u) with
+            #   A(u) = u^3 - (1/4)u^2,  B(u) = -2*u^2 + (1/2)u,  C(u) = u - 1/4.
+            # Writing c_0(r) = a0 + b0*r + d0*r^2 and h_r(1) = (3/4)*(1 - r)^2, the stationarity
+            # equation d/dr [c_0(r)/(1 - r)^2] = 0 cancels r^2 identically, leaving the exact
+            # rational maximizer r* = -(2*a0 + b0) / (b0 + 2*d0).
             A_t = [Fraction(0), Fraction(0), Fraction(0), Fraction(0), Fraction(-1, 4), Fraction(0), Fraction(1)]
             B_t = [Fraction(0), Fraction(0), Fraction(1, 2), Fraction(0), Fraction(-2)]
             C_t = [Fraction(-1, 4), Fraction(0), Fraction(1)]
@@ -1017,6 +955,7 @@ def verify_lean_build_isolated() -> Dict[str, object]:
     lake_bin = shutil.which("lake")
     leanchecker_bin = shutil.which("leanchecker")
     check(lake_bin is not None, "`lake` binary not found in PATH for --build")
+    check(leanchecker_bin is not None, "`leanchecker` binary not found in PATH for --build")
 
     env = os.environ.copy()
     env["LEAN_NUM_THREADS"] = "1"
@@ -1049,21 +988,18 @@ def verify_lean_build_isolated() -> Dict[str, object]:
             "Live VerifyAxioms.lean output does not match lean/axioms_manifest.txt",
         )
 
-        lc_rc = None
-        if leanchecker_bin is not None:
-            lc_env = env.copy()
-            lc_env["LEAN_PATH"] = str(work / ".lake" / "build" / "lib" / "lean")
-            res_lc = subprocess.run(
-                [leanchecker_bin, "--fresh", "LatticeKissing10D"],
-                cwd=work,
-                env=lc_env,
-                capture_output=True,
-                text=True,
-                check=False,
-            )
-            check(res_lc.returncode == 0, f"`leanchecker --fresh` failed:\n{res_lc.stdout}\n{res_lc.stderr}")
-            lc_rc = res_lc.returncode
-        return {"lake_build_rc": 0, "axioms_match": True, "leanchecker_rc": lc_rc}
+        lc_env = env.copy()
+        lc_env["LEAN_PATH"] = str(work / ".lake" / "build" / "lib" / "lean")
+        res_lc = subprocess.run(
+            [leanchecker_bin, "--fresh", "LatticeKissing10D"],
+            cwd=work,
+            env=lc_env,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        check(res_lc.returncode == 0, f"`leanchecker --fresh` failed:\n{res_lc.stdout}\n{res_lc.stderr}")
+        return {"lake_build_rc": 0, "axioms_match": True, "leanchecker_rc": res_lc.returncode}
 
 
 def run_all(build_lean: bool = False, skip_sha256: bool = False) -> Dict[str, object]:
