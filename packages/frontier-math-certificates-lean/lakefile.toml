@@ -1,0 +1,26 @@
+name = "f0_frontier_math_certificates"
+defaultTargets = [
+  "FarkasPrunerCert",
+  "ErdosStrausReductionCert",
+  "BilinearMatMulCert",
+  "KissingDelsarteCert",
+  "VerifyAxioms"
+]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "FarkasPrunerCert"
+
+[[lean_lib]]
+name = "ErdosStrausReductionCert"
+
+[[lean_lib]]
+name = "BilinearMatMulCert"
+
+[[lean_lib]]
+name = "KissingDelsarteCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"
