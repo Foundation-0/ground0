@@ -1,0 +1,28 @@
+name: frontier-math-w2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'studies/frontier-math-certificates-w2/**'
+      - '.github/workflows/frontier-math-w2.yml'
+  pull_request:
+    paths:
+      - 'studies/frontier-math-certificates-w2/**'
+      - '.github/workflows/frontier-math-w2.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify-frontier-math-w2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Five-way exact C11 + ASan/UBSan + isolated Python + mutation suite
+        run: bash studies/frontier-math-certificates-w2/check.sh
