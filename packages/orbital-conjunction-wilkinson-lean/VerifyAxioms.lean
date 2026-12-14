@@ -1,0 +1,37 @@
+/-
+  VerifyAxioms.lean
+  Exact 1-to-1 ordered `#print axioms` audit for `orbital-conjunction-wilkinson-lean`.
+  Origin: Foundation-0/gravity#38 @ e57d4576fd9e96500b50020dd9867539f598ba76
+-/
+
+import OrbitalConjunctionCerts
+
+-- OrbitalConjunctionCerts.lean (28 public theorems)
+#print axioms OrbitalConjunctionCerts.mahalanobis2_sigma_adj_identity
+#print axioms OrbitalConjunctionCerts.mahalanobis2_adjugate_lagrange_identity
+#print axioms OrbitalConjunctionCerts.mahalanobis2_quad_nonneg
+#print axioms OrbitalConjunctionCerts.mahalanobis2_division_free_iff
+#print axioms OrbitalConjunctionCerts.mahalanobis2_pos_scale_iff
+#print axioms OrbitalConjunctionCerts.mahalanobis2_zero_miss_alert
+#print axioms OrbitalConjunctionCerts.dyadic_congruence2_det
+#print axioms OrbitalConjunctionCerts.dyadic_congruence2_quad
+#print axioms OrbitalConjunctionCerts.dyadic_congruence2_margin
+#print axioms OrbitalConjunctionCerts.dyadic_congruence2_pd_and_sign_invariant
+#print axioms OrbitalConjunctionCerts.orthogonal2_det_invariant
+#print axioms OrbitalConjunctionCerts.orthogonal2_quad_invariant
+#print axioms OrbitalConjunctionCerts.swap2_margin_invariant
+#print axioms OrbitalConjunctionCerts.dekker_det2x2_row_antisymmetric
+#print axioms OrbitalConjunctionCerts.dekker_det2x2_col_antisymmetric
+#print axioms OrbitalConjunctionCerts.dekker_det2x2_transpose_invariant
+#print axioms OrbitalConjunctionCerts.wilkinson_tube_positive_cert_sound
+#print axioms OrbitalConjunctionCerts.wilkinson_tube_negative_cert_sound
+#print axioms OrbitalConjunctionCerts.adaptive_guard_3tier_zero_false_decisions
+#print axioms OrbitalConjunctionCerts.bareiss3_pivot_identity
+#print axioms OrbitalConjunctionCerts.sylvester3_quad_lagrange_identity
+#print axioms OrbitalConjunctionCerts.sylvester3_psd_sound
+#print axioms OrbitalConjunctionCerts.sym3_mul_adj_eq_det_id
+#print axioms OrbitalConjunctionCerts.sylvester3_adj_quad_nonneg
+#print axioms OrbitalConjunctionCerts.dyadic_congruence3_det_and_pencil_invariant
+#print axioms OrbitalConjunctionCerts.s3_permutations_det3_quad3_invariant
+#print axioms OrbitalConjunctionCerts.primal_ellipsoid_overlap_refutes_dual
+#print axioms OrbitalConjunctionCerts.rimon_boyd_dual_separation_sound

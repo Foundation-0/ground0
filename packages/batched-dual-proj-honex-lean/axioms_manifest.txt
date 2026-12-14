@@ -1,0 +1,42 @@
+'BatchedDualProjectionHoneX.sumN_congr' does not depend on any axioms
+'BatchedDualProjectionHoneX.sumN_add' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.sumN_mul_left' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.sumN_mul_right' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.sumN_swap' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.h16_symm' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.h16_orthog_self' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.h16_orthog_ne' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.batched_block_dual_proj' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.batched_dual_proj_gated_partition' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.batched_dual_proj_multi_block' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.scale_factor_commutes' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.pretransform_amortization_strict' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.exact_block_bit_widths' does not depend on any axioms
+'BatchedDualProjectionHoneX.joint1b46_vs_bf16_bw_bounds' does not depend on any axioms
+'BatchedDualProjectionHoneX.joint1b46_vs_plain_overhead_lt_24pct' does not depend on any axioms
+'BatchedDualProjectionHoneX.exceedsRidge_mono_B' does not depend on any axioms
+'BatchedDualProjectionHoneX.tc_dominates_simt_above_ridge' does not depend on any axioms
+'BatchedDualProjectionHoneX.sm120_concrete_ridge_witness' does not depend on any axioms
+'BatchedDualProjectionHoneX.clampInt_bounds' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.fshrInt_eq_ediv' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.validConfig_neg_dmax_le_dmax' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.honex_step_preserves_box' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.honex_hard_debt_cap_blocks_finite' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.gpu_epilogue_nonfinite_fail_closed' does not depend on any axioms
+'BatchedDualProjectionHoneX.gpu_epilogue_preserves_box' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.batched_disjoint_seq_commute' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.batched_fold_preserves_all_boxes' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.leEntry_refl' does not depend on any axioms
+'BatchedDualProjectionHoneX.leEntry_antisymm' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.leEntry_trans' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.leEntry_total' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.maxEntry_comm' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.maxEntry_le_right' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.maxEntry_le_left' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.maxEntry_lub' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.maxEntry_assoc' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.maxEntry_eq_right_of_le' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.maxEntry_eq_left_of_le' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.mergeTop2_ordered_and_nonneg_margin' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.mergeTop2_comm' depends on axioms: [propext]
+'BatchedDualProjectionHoneX.mergeTop2_assoc' depends on axioms: [propext]

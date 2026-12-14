@@ -1,0 +1,9 @@
+name = "orbital-conjunction-wilkinson-lean"
+version = "0.1.0"
+defaultTargets = ["OrbitalConjunctionCerts", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "OrbitalConjunctionCerts"
+
+[[lean_lib]]
+name = "VerifyAxioms"

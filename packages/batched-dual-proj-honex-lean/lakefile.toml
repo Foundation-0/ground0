@@ -1,0 +1,9 @@
+name = "batched-dual-proj-honex-lean"
+version = "0.1.0"
+defaultTargets = ["BatchedDualProjectionHoneX", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "BatchedDualProjectionHoneX"
+
+[[lean_lib]]
+name = "VerifyAxioms"
