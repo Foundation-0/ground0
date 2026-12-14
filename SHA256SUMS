@@ -367,8 +367,8 @@ e96f37e722b6ef7d766b5a2d4600e4f5aeee098ac5a88f30e346938fb6ce22c5  site/assets/st
 5d518a6e019d5939461c8dd3c1a6a309ce86fc83c85dd8f28f5a1463e4e1ab57  site/build.py
 34498b549d020c33046a69e03462eacbff59b5c4626595e5bffa981ccc115914  site/template.html
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  studies/popper-to-lean-and-kissing-d17-23/LICENSE
-9411dc7d67d1e6c657171659facb5f0e20795e4684e0f006706eadc785d8a685  studies/popper-to-lean-and-kissing-d17-23/README.md
-8e5bbff4d57fd6197354daac9a807b3e14baee0e5ac1b7eb9a5a527fa4733202  studies/popper-to-lean-and-kissing-d17-23/SHA256SUMS
+c93d80dc9b8467bd91f0a1b0903339f21fd8b355850a9d6bc96db515fc1dcd3b  studies/popper-to-lean-and-kissing-d17-23/README.md
+a36d8976271e545707b4585b77f477e2544a1b80ae65043f7d291d78ecc1c328  studies/popper-to-lean-and-kissing-d17-23/SHA256SUMS
 3285560d7342d4acc20e55727cd1040c6a64b64a68128488a0b63796d7439893  studies/popper-to-lean-and-kissing-d17-23/certificates/kissing_d17_23_certs.json
 7c2c94b9436ad1a32d93d40c7192282c5e2fa742bbf7e960d31e83d0f1719bbc  studies/popper-to-lean-and-kissing-d17-23/certificates/popper_escalation_witnesses.json
 629633085f22d46c8fd41c5823dde30086449ea54226f82bb5b2b8fd2eb44462  studies/popper-to-lean-and-kissing-d17-23/check.sh
@@ -379,7 +379,7 @@ fd43d21ddc4b0e353fcd7a582ce325df90588c7f1b14606d285a7f2e7feff17f  studies/popper
 bba5bf67ce7cd51f8bf4450509066fff4c8f9815518eaf96e2ba2b0956e252d2  studies/popper-to-lean-and-kissing-d17-23/lean/lake-manifest.json
 cdc3d75052d1f63e1eb687a6dd948da915022641759aa8d134a5cc896e8cb08c  studies/popper-to-lean-and-kissing-d17-23/lean/lakefile.toml
 582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  studies/popper-to-lean-and-kissing-d17-23/lean/lean-toolchain
-74455fb1eb12d49513be08b938c3502ff7568922a92e95056ffd5d85bcf1ec4b  studies/popper-to-lean-and-kissing-d17-23/python/verify_all.py
+d1abaf2fed299c8963469b6de60259b66692cf2e125dd019b0f15d5ce9d4513d  studies/popper-to-lean-and-kissing-d17-23/python/verify_all.py
 b8f3a1d0af0c63a18729153353e4a4c723bcbe62e3bcce3b2c329bd5de2ea865  studies/popper-to-lean-and-kissing-d17-23/tests/test_mutations.py
 f77dfe210ccbc5a77d531623b668a72d50f432ee51261beb028fb8a8fcad9a31  theorems/README.md
 c28116e24e7bb18b12f6a4d4dd8e8bd8b8c89d2a717c0b032967c83ae341a4c3  theorems/balanced-product-depth-merge-scaling/DEPTH.md

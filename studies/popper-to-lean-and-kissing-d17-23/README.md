@@ -11,12 +11,12 @@ Together with the `d = 3..16, 24` certificates in this repository, `lean/Kissing
 | 17 | 13 | 12218 | 0 | `delsarte_cert_valid_d17`, `delsarte_nonpos_on_interval_d17`, `delsarte_kissing_bound_d17` |
 | 18 | 13 | 17877 | 0 | `delsarte_cert_valid_d18`, `delsarte_nonpos_on_interval_d18`, `delsarte_kissing_bound_d18` |
 | 19 | 13 | 25900 | 0 | `delsarte_cert_valid_d19`, `delsarte_nonpos_on_interval_d19`, `delsarte_kissing_bound_d19` |
-| 20 | 14 | 37974 | 0 | `delsarte_cert_valid_d20`, `delsarte_nonpos_on_interval_d20`, `delsarte_kissing_bound_d20` |
-| 21 | 14 | 56851 | 0 | `delsarte_cert_valid_d21`, `delsarte_nonpos_on_interval_d21`, `delsarte_kissing_bound_d21` |
+| 20 | 13 | 37974 | 0 | `delsarte_cert_valid_d20`, `delsarte_nonpos_on_interval_d20`, `delsarte_kissing_bound_d20` |
+| 21 | 13 | 56851 | 0 | `delsarte_cert_valid_d21`, `delsarte_nonpos_on_interval_d21`, `delsarte_kissing_bound_d21` |
 | 22 | 14 | 86537 | 0 | `delsarte_cert_valid_d22`, `delsarte_nonpos_on_interval_d22`, `delsarte_kissing_bound_d22` |
 | 23 | 14 | 128095 | 0 | `delsarte_cert_valid_d23`, `delsarte_nonpos_on_interval_d23`, `delsarte_kissing_bound_d23` |
 
-In `d = 23`, the degree-14 exact certificate machine-checks the classical Odlyzko–Sloane sharpening from `128096` down to `128095` directly inside Lean's kernel (`f_23(1) = 128095.887...`, verified in exact integer arithmetic).
+In `d = 23`, the degree-14 exact certificate machine-checks the classical Odlyzko–Sloane sharpening from `128096` down to `128095` directly inside Lean's kernel (`f_23(1) = 128095.947555...`, verified in exact integer arithmetic).
 
 ## Part B: Popper Machine Escalation (`PopperSurvivors.lean`)
 
@@ -29,7 +29,7 @@ The Popper Machine falsifier in [Foundation-0/f0](https://github.com/Foundation-
   - For every nonzero `x ∈ ℤ^n`: `196 · q4_rel_mse(x) ≤ ((n - 1)/n) · crest(x)^2` and `q4_rel_mse(x) ≤ (n - 1)/(195 + n)`.
   - Whenever a coordinate vanishes (automatic for `y = H_n(x)` of every mean-centered vector `x`, because `y_0 = ∑ x_i = 0`): `196 · q4_rel_mse(y) ≤ ((n - 2)/n) · crest(y)^2` and `q4_rel_mse(y) ≤ (n - 2)/(194 + n)`. At `n = 16`, those ceilings are exactly `7/8` and `1/15`.
 - **Number Theory and Sidon Sets (Family C):** Erdős–Straus necessary lower bound `4x > n` together with a constructive `3`-unit-fraction existence theorem for all `n ≥ 2` with `n ≢ 1 (mod 4)`, multiplicative prime-power theorems `φ(n)σ(n) < n^2` and `φ(n) + σ(n) ≥ 2n` for arbitrary nonempty prime factorisations, and universal Erdős–Turán Sidon bounds (`k(k - 1) ≤ 2·span`, `k^2 ≤ 4·span`, `2·sumset ≤ 3(span + 1)`).
-- **Binary Linear and Quantum CSS Codes (Family D):** Exact general-`n` Plotkin column-parity identity `2·sum_wt = nz_cols · 2^k` over `F_2^n`, repaired linear-code Singleton corollaries (`2(k + d) ≤ 3n` and `2kd ≤ n^2` for all `n ≥ 2`), CSS Singleton / non-degeneracy corollaries, and the **Binary CSS Strict Singleton Obstruction**: over `F_2`, achieving `d_X + d_Z = n + 1` with `r_X, r_Z, k ≥ 1` forces every pair `e_i + e_j` orthogonal to both parity-check spaces, collapsing both check spaces to `⟨11…1⟩` at `n = 3` (where `111 · 111 ≡ 1 ≠ 0 (mod 2)`). Therefore `d_X + d_Z ≤ n` and `4 d_X d_Z ≤ n^2` hold universally over `F_2`.
+- **Binary Linear and Quantum CSS Codes (Family D):** Exact general-`n` Plotkin column-parity identity `2·sum_wt = nz_cols · 2^k` over `F_2^n`, repaired linear-code Singleton corollaries (`2(k + d) ≤ 3n` and `2kd ≤ n^2` for all `n ≥ 2`), CSS Singleton / non-degeneracy / product corollaries (`k + 2 min(d_X, d_Z) ≤ n + 2`, `4 d_X d_Z ≤ n^2`), and the rank-`1` kernels of the **Binary CSS Strict Singleton Obstruction**: over `F_2`, requiring every pair `e_i + e_j` to be orthogonal to a nonzero parity-check vector forces the all-ones vector `11…1` (`css_all_pairs_orth_implies_const_bits`), and at `r_X = r_Z = k = 1` forces `n = 3` where `111 · 111 ≡ 1 ≠ 0 (mod 2)` (`css_strict_singleton_k1_obstruction`).
 
 ### Honest Escalation Refutations (`23` Distinct Empirical Survivors Refuted)
 
@@ -55,6 +55,7 @@ Ten refutation theorems are checked directly inside Lean's kernel in `PopperSurv
 
 - **Kissing bounds (`d = 17..23`):** `delsarte_kissing_bound_d17` through `delsarte_kissing_bound_d23` prove the full exact Delsarte LP upper-bound implication from the Schoenberg PSD finite-sum inequality and rational interval nonpositivity `[-1, 1/2]`. Re-deriving Schoenberg's spherical-harmonic positive-definiteness theorem over real inner-product spaces sits outside Pure-`Init` `ℤ` arithmetic and is taken as the theorem's explicit hypothesis `hpsd`.
 - **Erdős–Straus non-existence (`p = 526681`):** `erdos_straus_witness_526681` checks the exact minimal solution `(131682, 1475760162, 16194254137707)` and `4x - p = 47 > 40` inside Lean's kernel, while the exhaustive non-existence proof over `x ∈ [131671..131681]` (exact divisor enumeration of `(px)^2`) and the `[[25, 1, 5]]` exact distance enumeration (`2^{13} = 8192` kernel vectors) run in zero-float exact integer arithmetic in `python/verify_all.py`.
+- **Binary linear and CSS Singleton hypotheses (`PopperSurvivors.lean:2959-3003`):** `f2_singleton_repaired_n_ge_2` and `css_singleton_and_degen_corollaries` take the Singleton inequalities (`k + d ≤ n + 1`, `k + d_X + d_Z ≤ n + 2`, and `d_X + d_Z ≤ n`) as explicit hypotheses rather than re-deriving them from parity-check matrices inside Lean. Likewise, `css_all_pairs_orth_implies_const_bits` and `css_strict_singleton_k1_obstruction` machine-check the constant-bit and `n = 3` odd-weight contradiction kernels for the rank-`1` case; the matrix rank-reduction step ruling out `r_X ≥ 2` or `r_Z ≥ 2` sits outside the Lean proof term.
 
 ## Verification and Reproduction
 

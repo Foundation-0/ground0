@@ -204,18 +204,77 @@ def verify_kissing_atlas(study_root):
             rf"dLhsRed\s*:=\s*(\d+)\s+"
             rf"dRhsRed\s*:=\s*(\d+)\s+"
             rf"cScaled\s*:=\s*\[([^\]]+)\]\s+"
-            rf"cNum\s*:=\s*(\d+)",
+            rf"cNum\s*:=\s*(\d+)\s+"
+            rf"rlin\s*:=\s*\[([^\]]*)\]\s+"
+            rf"llin\s*:=\s*\[([^\]]*)\]\s+"
+            rf"quads\s*:=\s*\[([^\]]*)\]",
             re.MULTILINE,
         )
         m = block_re.search(lean_text)
         require(m is not None, f"d={d}: matching def cert_d{d} not found in KissingD17To23.lean")
         d_lhs = int(m.group(1))
+        d_lhs_red = int(m.group(2))
+        d_rhs_red = int(m.group(3))
         c_scaled = [int(tok.strip()) for tok in m.group(4).split(",") if tok.strip()]
         c_num = int(m.group(5))
+        rlin_raw = m.group(6).strip()
+        llin_raw = m.group(7).strip()
+        quads_raw = m.group(8).strip()
+
+        def parse_lean_pairs(raw, label):
+            if not raw:
+                return []
+            pat = re.compile(r"\(\s*(-?\d+)\s*,\s*(\d+)\s*\)")
+            pairs = [(int(a), int(b)) for a, b in pat.findall(raw)]
+            rebuilt = ", ".join(f"({a}, {b})" for a, b in pairs)
+            norm_raw = re.sub(r"\s+", " ", raw).replace("( ", "(").replace(" )", ")").replace(" ,", ",")
+            require(rebuilt == norm_raw, f"d={d}: malformed Lean {label} literal")
+            for _, den in pairs:
+                require(den > 0, f"d={d}: non-positive denominator in Lean {label}")
+            return pairs
+
+        def parse_lean_triples(raw, label):
+            if not raw:
+                return []
+            pat = re.compile(r"\(\s*(-?\d+)\s*,\s*(-?\d+)\s*,\s*(\d+)\s*\)")
+            triples = [(int(a), int(b), int(q)) for a, b, q in pat.findall(raw)]
+            rebuilt = ", ".join(f"({a}, {b}, {q})" for a, b, q in triples)
+            norm_raw = re.sub(r"\s+", " ", raw).replace("( ", "(").replace(" )", ")").replace(" ,", ",")
+            require(rebuilt == norm_raw, f"d={d}: malformed Lean {label} literal")
+            for _, _, den in triples:
+                require(den > 0, f"d={d}: non-positive denominator in Lean {label}")
+            return triples
+
+        lean_rlin = parse_lean_pairs(rlin_raw, "rlin")
+        lean_llin = parse_lean_pairs(llin_raw, "llin")
+        lean_quads = parse_lean_triples(quads_raw, "quads")
+
         require(c_num == cert["C"][0], f"d={d}: Lean cNum != JSON C[0]")
         require(len(c_scaled) == len(coeffs), f"d={d}: Lean cScaled length mismatch")
         for k, (cs, ck) in enumerate(zip(c_scaled, coeffs)):
             require(Fraction(cs, d_lhs) == ck, f"d={d}: Lean cScaled[{k}]/dLhs != c_{k}")
+        require(
+            [Fraction(a, b) for a, b in lean_rlin] == rlin,
+            f"d={d}: Lean rlin != JSON right_lin",
+        )
+        require(
+            [Fraction(a, b) for a, b in lean_llin] == llin,
+            f"d={d}: Lean llin != JSON left_lin",
+        )
+        require(
+            [(Fraction(rn, qd), Fraction(sn, qd)) for rn, sn, qd in lean_quads] == quads,
+            f"d={d}: Lean quads != JSON quads",
+        )
+        d_rhs = cert["C"][1]
+        for _, ad in lean_rlin:
+            d_rhs *= ad
+        for _, bd in lean_llin:
+            d_rhs *= bd
+        for _, _, qd in lean_quads:
+            d_rhs *= qd * qd
+        g_red = math.gcd(d_lhs, d_rhs)
+        require(d_lhs_red == d_lhs // g_red, f"d={d}: Lean dLhsRed != reduced dLhs")
+        require(d_rhs_red == d_rhs // g_red, f"d={d}: Lean dRhsRed != reduced dRhs")
 
         seen_dims[d] = {"degree": deg, "upper_bound": ub, "f1_exact": f"{f1_sum.numerator}/{f1_sum.denominator}"}
 
