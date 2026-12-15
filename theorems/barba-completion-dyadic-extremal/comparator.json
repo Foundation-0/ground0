@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BarbaDyadic.upper",
+    "BarbaDyadic.completion",
+    "BarbaDyadic.rigidity",
+    "BarbaDyadic.unique_completion",
+    "BarbaDyadic.necessary_square",
+    "BarbaDyadic.sharp_iff_barba",
+    "BarbaDyadic.nonsquare_upper",
+    "BarbaDyadic.dyadic_nonsquare",
+    "BarbaDyadic.sharp_dyadic",
+    "BarbaDyadic.sharp_four",
+    "BarbaDyadic.boundary_obstruction",
+    "BarbaDyadic.design_realizes",
+    "BarbaDyadic.sharp_12",
+    "BarbaDyadic.sharp_24",
+    "BarbaDyadic.sharp_112",
+    "BarbaDyadic.sharp_264",
+    "BarbaDyadic.sharp_760"
+  ],
+  "permitted_axioms": ["propext"]
+}

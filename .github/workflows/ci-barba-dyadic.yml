@@ -1,0 +1,38 @@
+name: CI (barba-dyadic)
+
+# Self-contained check for theorems/barba-completion-dyadic-extremal: builds the project
+# with the pinned toolchain and runs scripts/check.sh (build, source hygiene,
+# Challenge/Solution kernel parity, full zero-axiom audit, kernel replay, and
+# independent exact-integer verification).
+
+on:
+  push:
+    branches:
+      - palomar/barba-dyadic
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-barba-dyadic-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: theorems/barba-completion-dyadic-extremal
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan (toolchain is pinned by lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Run all checks
+        run: ./scripts/check.sh
