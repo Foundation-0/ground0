@@ -1,11 +1,15 @@
-name = "barba-frame"
+name = "barba_dyadic"
 version = "0.1.0"
-defaultTargets = ["BarbaFrame"]
+defaultTargets = ["Challenge", "Solution", "BarbaDyadic"]
+
+[leanOptions]
+autoImplicit = false
 
 [[lean_lib]]
-name = "CoreInit"
-moreLeanArgs = ["-DwarningAsError=true", "-j1"]
+name = "Challenge"
 
 [[lean_lib]]
-name = "BarbaFrame"
-moreLeanArgs = ["-DwarningAsError=true", "-j1"]
+name = "Solution"
+
+[[lean_lib]]
+name = "BarbaDyadic"

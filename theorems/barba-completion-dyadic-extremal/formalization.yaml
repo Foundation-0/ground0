@@ -1,0 +1,385 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/99c678e569c7c4c0772db297c5ddd5e4c9b6322e/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Barba Completion, Rigidity, and the Dyadic Extremal Law M(2^t) = 2^t"
+  description: >-
+    Let M(n) denote the maximum number of rows in an m × n sign matrix X ∈ {-1, +1}^{m × n}
+    whose distinct rows satisfy |⟨x_i, x_k⟩| ≤ 2 (equivalently ⟨x_i, x_k⟩² ≤ 4). Working
+    strictly inside pure constructive Lean 4.36.0 (Init only, zero external dependencies, zero
+    axioms — not even propext, Quot.sound, or Classical.choice), this formalisation establishes
+    a complete structural theory of these packed sign frames in every dimension n ≥ 8 divisible
+    by 4: (1) the universal upper bound M(n) ≤ n + 1 via a purely integer Frobenius-trace
+    double-counting obstruction; (2) canonical completion of every extremal (n + 1) × n frame
+    to an (n + 1) × (n + 1) Barba matrix Y = [diag(σ) X | p] satisfying Y Yᵀ = n I + J,
+    where p_i = ∏_j X_{i,j} is row parity and σ_i = orientation(⟨v, x_i⟩) is the sign of the
+    inner product against the column parity vector v_j = ∏_i X_{i,j}; (3) exact rigidity
+    identities r² = 2 n + 1 (for r = ∑_i p_i), column-Gram rigidity Xᵀ X = n I + v vᵀ, and
+    row-score squares s_i² = 2(n + 1) - 2 p_i r; (4) exact ↔ uniqueness showing that every
+    row-switched Barba completion (u, e) of X equals (s₁ · σ, s₂ · p) for two independent
+    global signs s₁, s₂ ∈ {-1, +1}; (5) the odd-square obstruction 2 n + 1 = r² (equivalently
+    n = 2 q (q + 1)), the extremal equivalence M(n) = n + 1 ↔ HasBarba n, the non-square drop
+    M(n) ≤ n, and the dyadic extremal law M(2^t) = 2^t for all t ≥ 3 (combining the parity
+    obstruction 2^(t+1) + 1 ≠ r² with Sylvester's recursive Hadamard construction); (6)
+    sharpness of both threshold hypotheses n ≥ 8 and t ≥ 3 at n = 4 = 2² via M(4) = 8 and an
+    explicit 5 × 4 packed frame admitting no Barba completion under any row switching despite
+    HasBarba 4; and (7) a general conference-matrix / affine-plane realisation family at
+    n = 2 q (q + 1) (sharp for all q ≥ 2) instantiated constructively to certify M(n) = n + 1
+    at n ∈ {12, 24, 112, 264, 760}. The realisation family of (7) re-derives A. E. Brouwer's
+    classical 1983 construction of Barba matrices at the same orders from conference matrices
+    and affine planes (deleting a column of the resulting Barba matrix gives the corresponding
+    packed frame); our contribution is the completion and rigidity theory of (2)-(4), not the
+    realisation construction itself. The dimension-12 witness sharp_12 is a separate certified
+    witness and is not presented as an instance of design_realizes at q = 2. All proofs live
+    inside integer matrix arithmetic; the
+    informal translation to self-complementary binary codes A(n, n/2 - 1), Barba's real
+    determinant inequality, and the rational two-point Krawtchouk LP comparison lie outside the
+    Lean proofs (stated precisely in README.md and checked in exact arithmetic in verification/).
+  authors:
+    - "Ahraz Arifuddin"
+  responsible_maintainers:
+    - "Ahraz Arifuddin"
+  license: "Apache-2.0"
+
+classification:
+  arxiv:
+    - "math.CO"
+  msc2020:
+    - "05B20"
+    - "05B30"
+    - "15B34"
+    - "94B65"
+    - "68V20"
+
+sources:
+  - title: "Barba Completion, Rigidity, and the Dyadic Extremal Law M(2^t) = 2^t (Pure-Init Zero-Axiom Lean 4 Formalisation)"
+    authors:
+      - "Ahraz Arifuddin"
+    type: "original-proof"
+    relationship: "other"
+    author_endorsement: "participated"
+    note: >-
+      Self-contained pure-Init, zero-axiom Lean 4 formalisation presenting the integer
+      double-counting upper bound M(n) ≤ n + 1, canonical parity-driven Barba completion,
+      parity/column-Gram/score rigidity, exact two-sign uniqueness, the odd-square obstruction
+      2 n + 1 = r², the equivalence M(n) = n + 1 ↔ HasBarba n, the dyadic extremal theorem
+      M(2^t) = 2^t (t ≥ 3), boundary sharpness at n = 4 (M(4) = 8 and a non-completable 5 × 4
+      frame despite HasBarba 4), and the conference-matrix / affine-plane realisation family
+      with witnesses at n ∈ {12, 24, 112, 264, 760}. No claim of mathematical priority beyond
+      this formal presentation is made without an exhaustive literature review.
+  - title: "Intorno al teorema di Hadamard sui determinanti a valore massimo"
+    authors:
+      - "Guido Barba"
+    id: "Barba 1933, Giorn. Mat. Battaglini 71 (1933), 70-86"
+    type: "paper"
+    location: "Giornale di Matematiche di Battaglini 71 (1933), 70-86"
+    relationship: "background"
+    author_endorsement: "n/a"
+    note: >-
+      Classical origin of Barba matrices (order m ≡ 1 mod 4 sign matrices with Gram matrix
+      (m - 1) I + J and necessary odd-square condition 2 m - 1 = r²).
+  - title: "Bounds for binary codes of length less than 25"
+    authors:
+      - "M. R. Best"
+      - "A. E. Brouwer"
+      - "F. J. MacWilliams"
+      - "A. M. Odlyzko"
+      - "N. J. A. Sloane"
+    id: "https://doi.org/10.1109/TIT.1978.1055827"
+    type: "paper"
+    location: "IEEE Transactions on Information Theory 24 (1978), no. 1, 81-93"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Classical coding-theoretic context relating antipodal / self-complementary binary packings
+      with minimum distance n/2 - 1 (pairwise inner product |⟨x, y⟩| ≤ 2) to Hadamard and Barba
+      bounds, including the dyadic threshold and small-length values.
+  - title: "An infinite series of symmetric designs"
+    authors:
+      - "A. E. Brouwer"
+    id: "Mathematisch Centrum Report ZW 202/83 (1983)"
+    type: "paper"
+    location: "Mathematisch Centrum, Amsterdam, Report ZW 202/83 (1983)"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Classical construction of symmetric designs / Barba matrices at order 2 q (q + 1) + 1
+      from conference matrices and affine planes. The Lean theorem BarbaDyadic.design_realizes
+      re-derives this construction from its stated hypotheses: deleting a column of the
+      resulting Barba matrix yields the corresponding (2q(q+1) + 1) × 2q(q+1) packed frame.
+      Brouwer's realisation construction is the substantive source; this package's own
+      contributions are the Barba completion and rigidity theorems, not the realisation.
+  - title: "Thoughts on inverse orthogonal matrices, simultaneous sign-successions, and tessellated pavements in two or more colours, with applications to Newton's rule, ornamental tile-work, and the theory of numbers"
+    authors:
+      - "J. J. Sylvester"
+    id: "Sylvester 1867, Philos. Mag. (4) 34 (1867), 461-475"
+    type: "paper"
+    location: "Philosophical Magazine (4) 34 (1867), 461-475"
+    relationship: "background"
+    author_endorsement: "n/a"
+    note: >-
+      Classical recursive Kronecker-doubling construction of Hadamard matrices of order 2^t
+      used here to realise M(2^t) ≥ 2^t.
+
+related_formalizations:
+  - id: "https://github.com/Foundation-0/ground0/tree/5c05b8c839034ac8ac48c2843845ef046f816356/theorems/barba-completion-dyadic-extremal"
+    relationship: "builds-on"
+    note: >-
+      Earlier development snapshot on main in Foundation-0/ground0 (initial commit 3c9ba35,
+      2026-12-11) containing the internal CoreInit and BarbaFrame modules. This branch keeps
+      the project at its original path theorems/barba-completion-dyadic-extremal/ in
+      Foundation-0/ground0 with full commit history intact, upgrades all modules to Lean v4.36.0
+      module format behind a self-contained, proof-free, Nat-indexed integer specification in
+      Challenge.lean, adds exact ↔ uniqueness in terms of two global signs, formalises
+      Sharp 4 8 (proving sharpness of both n ≥ 8 and t ≥ 3), strengthens boundary_obstruction
+      with HasBarba 4, and eliminates all axioms (including propext) across every exported and
+      internal declaration.
+
+status:
+  scope: >-
+    comparator.json audits all 17 declarations exported in Challenge.lean against Solution.lean
+    (pure Lean 4.36.0 Init, zero external dependencies, zero sorry in Solution and all internal
+    modules, zero native_decide, literal [] zero axioms — not even propext, Quot.sound, or
+    Classical.choice — across every exported theorem and every internal declaration in the
+    project; comparator.json sets permitted_axioms: ["propext"] solely because Lean v4.36.0's
+    Lake.CLI.Check.primitiveTargets unconditionally exports Nat.land, Nat.lor, and Nat.xor,
+    whose Init definitions depend on propext when replayed by external checkers). Every public statement uses only Nat, Int, finite range sums/products, and
+    the predicates IsSignedMatrix, IsPackedFrame, Realizes, Sharp, IsBarbaMatrix, and HasBarba
+    defined identically in BarbaDyadic/Defs.lean and Challenge.lean. What is NOT formalised in
+    Lean: (1) the dictionary identifying 2 M(n) with the maximum size of a self-complementary
+    binary code of length n and minimum distance n/2 - 1; (2) Barba's classical real determinant
+    bound det(B) ≤ (n + 1)^(1/2) n^(n/2); (3) the rational two-point Krawtchouk LP comparison
+    and exhaustive small-dimension clique census (n = 4, 8), which are checked in exact integer
+    and Fraction arithmetic in verification/rigidity_tests.py; and (4) Paley witnesses for
+    q ∈ {23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127}, which are checked outside Lean in
+    exact integer arithmetic by verification/verify.py (while q ∈ {2, 3, 7, 11, 19}, i.e.
+    n ∈ {12, 24, 112, 264, 760}, are formally proved in Lean).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+  main_results:
+    - declaration: "BarbaDyadic.upper"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.completion"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.rigidity"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.unique_completion"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.necessary_square"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.sharp_iff_barba"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.nonsquare_upper"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.dyadic_nonsquare"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.sharp_dyadic"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.sharp_four"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.boundary_obstruction"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.design_realizes"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.sharp_12"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.sharp_24"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.sharp_112"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.sharp_264"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+    - declaration: "BarbaDyadic.sharp_760"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: []
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "ai-assisted"
+      tool_setup: >-
+        AI models assisted under the direction of the human author: Gemini (argument
+        development and proof-strategy sketches), Codex/GPT (Lean 4 proof drafting and
+        repair), Mistral/Vibe (repository orchestration, prose editing, and verification
+        plumbing), and Qwen (auxiliary proof attempts and exact-integer cross-checks),
+        applied to mathematical proof engineering, pure-Init zero-axiom Lean 4.36.0
+        formalisation, pre-submission audit, and kernel/axiom verification.
+  notes: >-
+    Gemini, Codex/GPT, Mistral/Vibe, and Qwen assisted with formal proof construction,
+    zero-axiom constructive bridging, sharpness strengthening, and pre-submission
+    verification. The human author Ahraz Arifuddin directed the research, developed the
+    arguments, verified all theorem statements and scope boundaries, and assumes sole
+    human authorship and maintenance responsibility.
+
+fidelity:
+  divergences: >-
+    (1) Matrix formulation vs. self-complementary binary codes: Challenge.lean defines packed
+    sign frames directly via Nat-indexed integer sign matrices X : Nat → Nat → Int restricted
+    to 0 ≤ i < m, 0 ≤ j < n with dotRange n (X i) (X k) ^ 2 ≤ 4. The elementary bijection
+    sending a sign row x to the antipodal pair {x, -x} in {0, 1}^n of minimum Hamming distance
+    n/2 - 1 (yielding 2 M(n) codewords) is stated in README.md and not formalised as a separate
+    code-theoretic theorem.
+    (2) Nat-indexed public API vs. list-enumerated internal proof engine: Challenge.lean and
+    BarbaDyadic/Defs.lean expose a proof-free Nat-indexed interface (216 lines, ~11 KiB) using
+    sumRange, dotRange, and prodRange over {0, …, n - 1}, while the internal modules in
+    BarbaDyadic/BarbaFrame/ work over arbitrary duplicate-free lists rs : List α, cs : List β
+    with DecidableEq. BarbaDyadic/Bridge.lean establishes zero-axiom constructive equivalences
+    between the two formulations so that Realizes, Sharp, and HasBarba coincide exactly without
+    any custom-type trust gap.
+    (3) Row-switched Barba completion vs. real determinant maximality: Barba matrices are
+    defined by the exact integer Gram condition dotRange n (Y i) (Y k) + e i * e k = 1 for
+    distinct rows i ≠ k (equivalently B Bᵀ = n I + J for B = [Y | e]). Barba's original 1933
+    real determinant maximality theorem over ℝ is outside the scope of this integer formalisation.
+    (4) Witness set in Lean vs. extended replay in Python: Lean formally proves Sharp n (n + 1)
+    for n ∈ {12, 24, 112, 264, 760} (q ∈ {2, 3, 7, 11, 19}), while verification/verify.py
+    independently replays exact integer certificates for all 16 primes q ≡ 3 (mod 4) up to 127
+    (n ≤ 32512, checking all 2,909,868 row pairs explicitly through q = 31 and character/block
+    conditions through q = 127) together with 389 adversarial mutation checks, and
+    verification/rigidity_tests.py independently verifies small-dimension censuses (n = 4, 8),
+    n = 12 row/column switching masks, and the rational two-point Krawtchouk LP comparison.
+    (5) Scoped internal compiler options: Challenge.lean and Solution.lean contain zero
+    set_option directives. Four internal proof files under BarbaDyadic/ use narrowly scoped
+    `set_option ... in` directives strictly for build determinism and large witness elaboration
+    (genInjectivity / genSizeOf on recursive polynomial/frame types and maxHeartbeats on
+    explicit large-q finite-field witnesses in Examples.lean and Square.lean); no linter is
+    suppressed anywhere in the repository.
+
+review:
+  status: "self-assessed"
+  notes: >-
+    Verified on Lean v4.36.0 with zero external dependencies via scripts/check.sh (lake build,
+    source hygiene, Challenge/Solution exact kernel Expr and levelParams parity across all 17
+    theorems and transitive local definitions, full-repository zero-axiom audit asserting
+    literal [] axioms across every local declaration, lake env leanchecker --fresh Solution,
+    and both independent stdlib Python verification suites under verification/) together with
+    Palomar's full preflight pipeline (source requirements, formalization.yaml contract,
+    comparator across all 17 theorems with permitted_axioms: ["propext"] for Lean Init's
+    exported Nat.land/Nat.lor/Nat.xor primitives while all 17 theorems use literal [] axioms,
+    and independent external kernel replays). No independent external human peer review has
+    taken place yet.
+
+alignment:
+  namespace: "BarbaDyadic"
+  statements:
+    - source: "Theorem 1: Universal upper bound M(n) ≤ n + 1 for every dimension n ≥ 8 divisible by 4."
+      lean: "BarbaDyadic.upper"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 2: Canonical row-switching Barba completion [diag(rowSwitch) X | rowParity] for every extremal (n + 1) × n packed frame (n ≥ 8, 4 ∣ n)."
+      lean: "BarbaDyadic.completion"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 3: Exact rigidity identities r² = 2 n + 1, column-Gram Xᵀ X = n I + v vᵀ, and row-score squares s_i² = 2(n + 1) - 2 p_i r."
+      lean: "BarbaDyadic.rigidity"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 4: Exact ↔ uniqueness of row-switched Barba completion up to two independent global signs (s₁ · rowSwitch, s₂ · rowParity)."
+      lean: "BarbaDyadic.unique_completion"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 5: Necessary odd-square obstruction 2 n + 1 = r² and parameterisation n = 2 q (q + 1) whenever an (n + 1) × n packed frame exists."
+      lean: "BarbaDyadic.necessary_square"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 6: Exact extremal equivalence Sharp n (n + 1) ↔ HasBarba n for n ≥ 8 divisible by 4."
+      lean: "BarbaDyadic.sharp_iff_barba"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 7: Non-square upper bound drop M(n) ≤ n whenever 2 n + 1 is not a square (n ≥ 8, 4 ∣ n)."
+      lean: "BarbaDyadic.nonsquare_upper"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 8: Dyadic odd-square obstruction 2 · 2^t + 1 ≠ r² for every t ≥ 3 and r ∈ ℤ."
+      lean: "BarbaDyadic.dyadic_nonsquare"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 9: Dyadic extremal law M(2^t) = 2^t for every t ≥ 3."
+      lean: "BarbaDyadic.sharp_dyadic"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 10: Sharpness of n ≥ 8 and t ≥ 3 at n = 4: M(4) = 8."
+      lean: "BarbaDyadic.sharp_four"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 11: Boundary completion obstruction at n = 4: boundaryMatrix is a 5 × 4 packed frame admitting no Barba completion under any row switching despite HasBarba 4."
+      lean: "BarbaDyadic.boundary_obstruction"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 12: General conference-matrix / affine-plane realisation at n = 2 q (q + 1), sharp for all q ≥ 2."
+      lean: "BarbaDyadic.design_realizes"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 13: Separate certified extremal witness M(12) = 13 (q = 2); not an instance of design_realizes, whose conference-matrix hypotheses fail at q = 2 (two sign rows of length 2 in W have even inner product and cannot equal -1)."
+      lean: "BarbaDyadic.sharp_12"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 14: Certified extremal witness M(24) = 25 (q = 3)."
+      lean: "BarbaDyadic.sharp_24"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 15: Certified extremal witness M(112) = 113 (q = 7)."
+      lean: "BarbaDyadic.sharp_112"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 16: Certified extremal witness M(264) = 265 (q = 11)."
+      lean: "BarbaDyadic.sharp_264"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 17: Certified extremal witness M(760) = 761 (q = 19)."
+      lean: "BarbaDyadic.sharp_760"
+      module: "Solution"
+      status: "proved"
+
+acknowledgements: >-
+  Lean 4 (v4.36.0); Guido Barba (1933), J. J. Sylvester (1867), M. R. Best, A. E. Brouwer,
+  F. J. MacWilliams, A. M. Odlyzko, and N. J. A. Sloane (1978), and A. E. Brouwer (1983).

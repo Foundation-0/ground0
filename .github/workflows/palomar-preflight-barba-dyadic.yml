@@ -1,0 +1,22 @@
+name: Palomar preflight (barba-dyadic)
+
+on:
+  push:
+    branches:
+      - palomar/barba-dyadic
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: preflight002
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"theorems/barba-completion-dyadic-extremal","comparator_config_path":"theorems/barba-completion-dyadic-extremal/comparator.json","formalization_metadata_path":"theorems/barba-completion-dyadic-extremal/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
