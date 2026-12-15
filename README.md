@@ -2,15 +2,9 @@
 
 **A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
 
-<<<<<<< HEAD
-**13,706 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,663 hosted in `packages/`.**
+**14,106 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 8,063 hosted in `packages/`.**
 
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `36` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`55` modules, `7,663` public theorems + `91` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,706` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
-=======
-**13,991 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,948 hosted in `packages/`.**
-
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `35` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`58` modules, `7,948` public theorems + `65` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,991` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
->>>>>>> origin/main
+Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `37` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`60` modules, `8,063` public theorems + `91` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `14,106` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
 
 ## At a glance
 

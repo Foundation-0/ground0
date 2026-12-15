@@ -55,10 +55,6 @@ for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
   PYTHONDONTWRITEBYTECODE=1 python3 $flags scripts/verify_lean_packages.py
 done
 
-<<<<<<< HEAD
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 36 packages:
-=======
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 35 packages:
->>>>>>> origin/main
+# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 37 packages:
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
 ```
