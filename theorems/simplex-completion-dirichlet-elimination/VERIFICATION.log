@@ -1,0 +1,80 @@
+Building Arithmetic
+✔ [2/3] Built Arithmetic (4.9s)
+Build completed successfully (3 jobs).
+rc=0 peak_rss=554140 KiB
+Building Branches
+✔ [4/5] Built Branches (1.3s)
+Build completed successfully (5 jobs).
+rc=0 peak_rss=498264 KiB
+Building Gram
+✔ [4/5] Built Gram (16s)
+Build completed successfully (5 jobs).
+rc=0 peak_rss=626280 KiB
+Building Dimension
+✔ [6/7] Built Dimension (2.2s)
+Build completed successfully (7 jobs).
+rc=0 peak_rss=504908 KiB
+Building Witnesses
+✔ [8/9] Built Witnesses (1.9s)
+Build completed successfully (9 jobs).
+rc=0 peak_rss=497152 KiB
+Building EdgeSplit
+✔ [4/5] Built EdgeSplit (4.4s)
+Build completed successfully (5 jobs).
+rc=0 peak_rss=523256 KiB
+Building Counts
+✔ [4/5] Built Counts (1.3s)
+Build completed successfully (5 jobs).
+rc=0 peak_rss=491772 KiB
+Building Counterexample
+✔ [4/5] Built Counterexample (2.7s)
+Build completed successfully (5 jobs).
+rc=0 peak_rss=499596 KiB
+Building DirichletElimination
+✔ [6/7] Built DirichletElimination (6.1s)
+Build completed successfully (7 jobs).
+rc=0 peak_rss=515792 KiB
+Default build
+✔ [20/22] Built SimplexCompletion (1.3s)
+Build completed successfully (22 jobs).
+rc=0 peak_rss=492872 KiB
+Fresh kernel replay
+replaying SimplexCompletion with --fresh
+rc=0 peak_rss=608860 KiB
+Compiled environment audit
+Arithmetic 178 theorems
+Branches 33 theorems
+Gram 23 theorems
+Dimension 26 theorems
+Witnesses 19 theorems
+EdgeSplit 47 theorems
+Counts 14 theorems
+Counterexample 19 theorems
+DirichletElimination 25 theorems
+SimplexCompletion 4 theorems
+965 declarations, 388 theorems, axioms [], 223 Prop binders, 0 unused
+'Simplex.schur' does not depend on any axioms
+'Simplex.completion' does not depend on any axioms
+'Simplex.Roots.two' does not depend on any axioms
+'Simplex.Support.fourRegular' does not depend on any axioms
+'Simplex.trial_zero' does not depend on any axioms
+'Simplex.infinitesimal_rigidity' does not depend on any axioms
+'Simplex.Roots.collapse' does not depend on any axioms
+'Simplex.Face.quadratic' does not depend on any axioms
+'Simplex.regularity' does not depend on any axioms
+'Simplex.FCC.distances' does not depend on any axioms
+'Simplex.Support.distances' does not depend on any axioms
+'Simplex.Lorentz.null_plane' does not depend on any axioms
+'EdgeSplit.split_squared' does not depend on any axioms
+'SimplexCompletion.Counts.branching' does not depend on any axioms
+'DirichletElimination.weightedVariance' does not depend on any axioms
+'DirichletElimination.uniqueOptimum' does not depend on any axioms
+'DirichletElimination.balancedProbe' does not depend on any axioms
+'DirichletElimination.cadBridge' does not depend on any axioms
+'DirichletElimination.FCC.bulkHypothesisEssential' does not depend on any axioms
+rc=0 peak_rss=585328 KiB
+Geometry PASS  placements=260 split charts=172  FCC={0,2} support={17,41} null={1,7,13}
+Dirichlet PASS  triples=194  9K=1056/1073 C66=176/3219
+Conditional counting PASS  parameter triples=125
+Mutation suite PASS  guards=48  killed=96/96 (100%)  survivors=0
+Python parity SHA-256 21b536dd58a6acbffcdf2dd07ec633491733a122efd944d66c0ea1068cd00806  -

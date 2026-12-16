@@ -290,7 +290,7 @@ def main():
 
         readme = (base / "README.md").read_text(encoding="utf-8")
         for x in te:
-            check_entry(x, rep, folder, allowed)
+            check_entry(x, rep, folder, set(homes or []))
             rep.check(x.get("topic_folder") == folder, "entry_topic_mismatch", x.get("slug"))
             for needle in (x.get("slug"), x.get("origin_commit_sha"),
                            x.get("original_published_utc"), x.get("preservation_tag")):

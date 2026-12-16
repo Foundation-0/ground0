@@ -181,7 +181,6 @@
     {
       "author_date_utc": "2026-11-27T17:11:18Z",
       "committer_date_utc": "2026-11-27T17:11:48Z",
-      "current_home": "Moissanite-Labs/sili-vertical/runtimes/siliqwen",
       "key_file_permalinks": [
         "https://github.com/Moissanite-Labs/siliqwen/blob/cc452cc68a2528f2cd0cf1c17060d9c9cdabe1e1/README.md"
       ],
@@ -318,7 +317,6 @@
     {
       "author_date_utc": "2026-11-28T11:48:08Z",
       "committer_date_utc": "2026-11-28T11:48:08Z",
-      "current_home": "Moissanite-Labs/silistack/layers/silitok",
       "key_file_permalinks": [
         "https://github.com/Moissanite-Labs/silitok/blob/28753d4af957db3ef771a5ac45272d9d7e56c5ee/README.md",
         "https://github.com/Moissanite-Labs/silitok/blob/28753d4af957db3ef771a5ac45272d9d7e56c5ee/include/silitok_contract.h",

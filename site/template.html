@@ -1,0 +1,112 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Ground Zero: a searchable showcase of preserved theorems, hosted Pure-Init Lean packages and theorem dossiers, each pinned to its originating commit.">
+<title>Ground Zero &middot; Verified theorems</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#catalog">Skip to the catalog</a>
+<header class="masthead">
+  <a class="wordmark" href="#top"><span class="wordmark-mark">G0</span> Ground Zero</a>
+  <nav aria-label="Sections">
+    <a href="#topics">Topics</a>
+    <a href="#catalog">Catalog</a>
+    <a href="https://github.com/Foundation-0/ground0">Repository</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <h1 class="kicker">A preservation ledger of verified theorems</h1>
+    <p class="hero-copy">Ground Zero preserves verified mathematics and machine-checked Lean proofs at the exact commits that first published them. Search the whole ledger below, or narrow it by topic, oracle and novelty tier.</p>
+    <div class="stats">
+<!--STATS-->
+    </div>
+    <p class="stats-note"><!--STATS_NOTE--></p>
+  </section>
+
+  <section class="topics" id="topics" aria-labelledby="topics-title">
+    <div class="section-head">
+      <h2 id="topics-title">Topics</h2>
+      <p>From polytopes and lattices to inference kernels, audits and bio-digital swarms.</p>
+    </div>
+    <div class="topic-grid">
+<!--TOPICS-->
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+    <div class="section-head">
+      <h2 id="catalog-title">Catalog</h2>
+      <p>Search titles, summaries, scopes, packages and dossiers. Every record links back to its pinned source.</p>
+    </div>
+    <div class="toolbar" role="search">
+      <label class="field search-field">
+        <span class="field-label">Search</span>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try &ldquo;attention&rdquo;, &ldquo;sphere&rdquo;, &ldquo;exact rational&rdquo;, a slug&hellip;">
+      </label>
+      <div class="tabs" aria-label="Kinds">
+<!--TABS-->
+      </div>
+      <div class="filters">
+        <label class="field">
+          <span class="field-label">Topic</span>
+          <select id="topic">
+<!--TOPIC_OPTIONS-->
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">Oracle</span>
+          <select id="oracle">
+<!--ORACLE_OPTIONS-->
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">Tier</span>
+          <select id="tier">
+<!--TIER_OPTIONS-->
+          </select>
+        </label>
+        <button id="reset" class="reset" type="button" hidden>Reset</button>
+      </div>
+    </div>
+    <p class="result-line" id="result-line" aria-live="polite">Showing all <!--RECORD_COUNT--> records.</p>
+    <noscript><p class="noscript">Search and filters need JavaScript. Every record is still listed and expandable below.</p></noscript>
+    <div id="results">
+<!--CATALOG-->
+    </div>
+    <p class="empty" id="empty" hidden>No records match those filters. Try a broader term or <button type="button" id="empty-reset">reset everything</button>.</p>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+    <div class="section-head">
+      <h2 id="how-title">Using a result</h2>
+      <p>Each record carries enough provenance to inspect, replay and cite the exact artifact.</p>
+    </div>
+    <div class="how-grid">
+      <div>
+        <h3>Read the pinned source</h3>
+        <p>Every entry links to its originating commit, preservation tag and key files, so you can see exactly what was published.</p>
+      </div>
+      <div>
+        <h3>Replay the check</h3>
+        <p>Oracles are exact rational certificates, Lean closures or reproducible empirical pipelines. Each README states what is and is not in scope.</p>
+      </div>
+      <div>
+        <h3>Cite it</h3>
+        <p>Open a record and copy its citation. The slug, commit and date identify the artifact unambiguously.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <p><strong>Ground Zero</strong> &middot; preservation-critical ledger of <a href="https://github.com/Foundation-0/ground0">Foundation-0/ground0</a>.</p>
+  <p>Generated from the repository&rsquo;s own provenance records. No trackers, external fonts or cookies.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

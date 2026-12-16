@@ -1,0 +1,5 @@
+name = "rewrite_holonomy"
+defaultTargets = ["RewriteHolonomyCert"]
+
+[[lean_lib]]
+name = "RewriteHolonomyCert"

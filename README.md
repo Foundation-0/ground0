@@ -2,9 +2,15 @@
 
 **A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
 
+<<<<<<< HEAD
+**13,706 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,663 hosted in `packages/`.**
+
+Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `36` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`55` modules, `7,663` public theorems + `91` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,706` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
+=======
 **13,991 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,948 hosted in `packages/`.**
 
 Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `35` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`58` modules, `7,948` public theorems + `65` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,991` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
+>>>>>>> origin/main
 
 ## At a glance
 
@@ -12,8 +18,8 @@ Ground Zero combines two complementary layers: a provenance preservation ledger 
 | --- | ---: |
 | Verified public breakthroughs indexed (ledger) | **100** |
 | Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **35** (`58` modules, **7,948** public theorems + `65` private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **13,991** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **37** (`60` modules, **8,063** public theorems + `91` private helpers) |
+| Combined verified declarations (ledger + hosted packages) | **14,106** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
@@ -22,7 +28,7 @@ Ground Zero combines two complementary layers: a provenance preservation ledger 
 
 ## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
 
-Thirty-five standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`) now live directly under [`packages/`](packages/README.md) (`7,164 []`, `212 [propext]`, `5 [Quot.sound]`, `567 [propext, Quot.sound]`, `0` disallowed axioms; `71/71` baseline `leanchecker --fresh` passes plus CI kernel replay across all 35 hosted packages). They include:
+Thirty-seven standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`) now live directly under [`packages/`](packages/README.md) (`7,279 []`, `212 [propext]`, `5 [Quot.sound]`, `567 [propext, Quot.sound]`, `0` disallowed axioms; `71/71` baseline `leanchecker --fresh` passes plus CI kernel replay across all 37 hosted packages). They include:
 
 - **Sum-vs-OR wire record (`N1`):** [`sum-or-gap-148-q149-lean`](packages/sum-or-gap-148-q149-lean/README.md) (`306/306 []`), tightening the 24-rectangle disjoint partition of $B \otimes B$ to `|P| + |Q| = 63 + 85 = 148 < 154 < 157` so the constructive projective-plane separation triggers at prime `q = 149` ($N = 22{,}351$: unequal `83,771,548 < 83,816,250`, equal `1,872,377,869,348 < 1,873,377,003,750`).
 - **Pure mathematics & classical exactness:** [`sum-or-gap-ulas18-lean`](packages/sum-or-gap-ulas18-lean/README.md) (`331`), [`alkashi-iterative-cert-lean`](packages/alkashi-iterative-cert-lean/README.md) (`295 []`), [`incentre-cwc-bridge-lean`](packages/incentre-cwc-bridge-lean/README.md) (`243 []`), [`f4-octonion-cert-lean`](packages/f4-octonion-cert-lean/README.md) (`168 []`), and [`open-math-probformer-holonomy-lean`](packages/open-math-probformer-holonomy-lean/README.md) (`703 []` across `OpenMathLifts`, `ProbFormerShift`, and `WeightSpaceHolonomy`).
@@ -35,6 +41,7 @@ Thirty-five standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, ze
 - [**Exact certificate foundations**](packages/exact-cert-foundations-lean/README.md) (`400/400 []`) covers symplectic maps, ultrametric balls and Hensel lifting, transport and speculative decoding, parity obstructions and information loss, and exact attention with a sharp cache eviction bound.
 - **Verified compilers, quantization, and sequence/DAG algebras:** [`ws-compiler-cert-lean`](packages/ws-compiler-cert-lean/README.md) (`119 []`), [`cwc-siliquant-cert-lean`](packages/cwc-siliquant-cert-lean/README.md) (`162 []`), [`ssm-lambda0-cert-lean`](packages/ssm-lambda0-cert-lean/README.md) (`101 []`), [`bf16-bitpack-feistel-lean`](packages/bf16-bitpack-feistel-lean/README.md) (`47` public + `30` private), [`chantless-feistel-cert-lean`](packages/chantless-feistel-cert-lean/README.md) (`142`), [`orth-gate-white-cert-lean`](packages/orth-gate-white-cert-lean/README.md) (`148`), [`mla-spec-obstruction-cert-lean`](packages/mla-spec-obstruction-cert-lean/README.md) (`190`), [`pr-collapse-whitening-cert-lean`](packages/pr-collapse-whitening-cert-lean/README.md) (`264`), [`dag-guard-cert-lean`](packages/dag-guard-cert-lean/README.md) (`118 []`), and [`swa-yarn-qknorm-cert-lean`](packages/swa-yarn-qknorm-cert-lean/README.md) (`180`).
 - **Relativistic $O^+(1,d)$ Minkowski invariants & neural weight-space gauge quotients (`236 []` public + `35 []` private):** [`relativistic-verge-causalgram-lean`](packages/relativistic-verge-causalgram-lean/README.md) (`181 []` across `CausalGramArithmetic`–`CausalGramFrames` and `RelativisticVerge`) and [`gauge-quotient-weightspace-lean`](packages/gauge-quotient-weightspace-lean/README.md) (`55` public + `35` private `[]` across `GaugeMatrix`, `GaugeOrbit`, `GaugeTraces`, and `GaugeExamples`).
+- **All-dimension multi-stiffness elasticity & primal–dual `GF(7)` Delsarte LP sharpness (`115 []` public + `26 []` private):** [`incentre-elastic-all-n-lean`](packages/incentre-elastic-all-n-lean/README.md) (`71` public + `13` private `[]` in `IncentreElasticAllN`, companion to [`Foundation-0/incentre-lattices#118`](https://github.com/Foundation-0/incentre-lattices/pull/118)) and [`gf7-delsarte-sharpness-lean`](packages/gf7-delsarte-sharpness-lean/README.md) (`44` public + `13` private `[]` in `GF7DelsarteSharpness`, companion to [`Foundation-0/gfq-codes#21`](https://github.com/Foundation-0/gfq-codes/pull/21)).
 
 See [`packages/README.md`](packages/README.md) for the complete package table, axiom breakdowns, honest scope boundaries, and upstream pull-request links.
 
@@ -46,6 +53,11 @@ Standalone mathematical theorems, Pure-`Init` Lean `4.36.0` closures, exact deri
 - **Relativistic $O^+(1, d)$ invariants & signature obstructions:** [`relativistic-verge-invariants`](theorems/relativistic-verge-invariants/README.md) (`121/121` exact-$\mathbb{Q}$ directed causal queries, zero Casimir drift, boost recovery vs. Euclidean $SO(3)$ breakdown).
 - **Exact gauge quotients & width-4 PTE collision:** [`gauge-quotient-pte-obstruction`](theorems/gauge-quotient-pte-obstruction/README.md) (`(1, 5, 8, 12)` vs. `(2, 3, 10, 11)` collision at `(26, 234, 2366)`, width-8 parity collision, and Faddeev–LeVerrier traces).
 - **Exact Farkas tropical ReLU folding & GL merge nilpotence law (`(D - I)^2 = 0`):** [`tropical-farkas-and-gl-merge`](theorems/tropical-farkas-and-gl-merge/README.md) (`27` dual Farkas proof bundles and `2,012` exact `Fraction` equalities).
+- **Split four-cube antipodal sphere cover (`L >= 34961521/63245986 > 11/20 > 67/130`, endpoint `1 - 1/sqrt(5)`):** [`split-four-cube-sphere-cover`](theorems/split-four-cube-sphere-cover/README.md) (locally verified: `1,179,648` 4D + `2,359,296` 8D exact rational/$\mathbb{Z}[\sqrt{5}]$ checks at `C_8 = 29/40` and `m=6,8` obstructions; provisional upstream summary from open `incentre-lattices#121`: repetition & `SmolLM2-135M` readout).
+- **Robust cut-rank (`thm:robust-cut-rank`) & modular-wrap $\kappa^*$ thresholds:** [`robust-cut-rank-modular-wrap`](theorems/robust-cut-rank-modular-wrap/README.md) (locally verified in Python: `20/24` $I_{12}$ hits, `0` violations, exact $\kappa^*$ sweep, iso-moment regrouping counterexample, and Python codec/matvec parity; full-model `SmolLM2-135M` readout marked provisional/unpinned here).
+- **Classical rational operators (1877 Zolotarev, 1812 Gauss LNS32, collapsed Padé):** [`zolotarev-lns-pade-classical-operators`](theorems/zolotarev-lns-pade-classical-operators/README.md) (locally verified: exact rational `Z2` alternant, Gauss 1812 table enclosures, and Lambert continuant parity; CPU timing/ULP and real-Hessian numbers provisional from open `hist0ria#6` and `siliquant#154`).
+- **Matched-byte `PC-WSC-W` GGUF & joint centered 2-bit KV + `GT-Thorp-192` braid:** [`siliquant-pcwsc-braid-joint-kv`](theorems/siliquant-pcwsc-braid-joint-kv/README.md) (locally verified: exact $H_3$ involution, `GT-Thorp-192` orthogonality with `1/12` 1-sweep / `7/24` 2-sweep $e_0$ bounds, ridge hypotheses $a>0, \operatorname{tr}(H)>0$, and `303/128` bpe wire arithmetic; `SmolLM2-135M` scores provisional pending open `siliquant#153`/`#154` review).
+- **Constructive exponential, Hoffman MZV, shared-index cut-rank & bivariate jet engines:** [`exponential-mzv-tensor-jet-engines`](theorems/exponential-mzv-tensor-jet-engines/README.md) (locally verified: exact Krawczyk isolation, Zagier/duality through weight `12`, `r=32` cut-rank attainment, and `21/21` two-fault jet recovery vs. `0/21` Reed–Solomon; full C11/GMP sweeps from merged `math0#91`).
 
 ## Lean theorem entries in the ledger
 
@@ -192,4 +204,4 @@ python3 -I -B scripts/verify_lean_packages.py
 sha256sum -c SHA256SUMS
 ```
 
-The ledger verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. The package verifier audits all `35` hosted libraries and their `7,948` public theorems; its optional `--build` pass runs isolated `lake build`, `VerifyAxioms`, and `leanchecker --fresh`. These checks run in CI on every push and pull request.
+The ledger verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. The package verifier audits all `37` hosted libraries and their `8,063` public theorems; its optional `--build` pass runs isolated `lake build`, `VerifyAxioms`, and `leanchecker --fresh`. These checks run in CI on every push and pull request.

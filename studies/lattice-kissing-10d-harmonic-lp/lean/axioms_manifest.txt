@@ -1,0 +1,33 @@
+'LatticeKissing10D.P4_d10_eq_P10' depends on axioms: [propext]
+'LatticeKissing10D.P10_even' depends on axioms: [propext]
+'LatticeKissing10D.P10_normalization' depends on axioms: [propext]
+'LatticeKissing10D.P10_key_values' does not depend on any axioms
+'LatticeKissing10D.P10_global_min_identity' depends on axioms: [propext]
+'LatticeKissing10D.P10_global_min_bound' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.P4_global_min_identity' depends on axioms: [propext]
+'LatticeKissing10D.P4_global_min_bound' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.T4_trace_zero' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.T4_gram_identity' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.P4_gram_sum_nonneg' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.lemma610_unconditional_psd' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.G6_at_4_scaled_pos' does not depend on any axioms
+'LatticeKissing10D.G_at_2_scaled_pos_all' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.F_scaled_bernstein_pos' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.Fh_pos_on_2_3' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.Fh_pos_on_3_4' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.nL_exact_cancellation' does not depend on any axioms
+'LatticeKissing10D.thm14_quadratic_bound' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.thm14_quadratic_tight' does not depend on any axioms
+'LatticeKissing10D.thm14_coset_aggregation' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.inL336_zero' does not depend on any axioms
+'LatticeKissing10D.inL336_add' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.inL336_neg' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.inL336_sub' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.inE8_min_norm' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.L336_min_norm_ge_8' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.L336_distinct_minimal_angle' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.lambda10_kissing_lower_bound_336' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.deg4_antipodal_parametric_d3_to_9' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.deg4_farkas_obstruction_all_d_ge_10' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.P4_half_reflection_and_wall_d_ge_18' depends on axioms: [propext, Quot.sound]
+'LatticeKissing10D.deg6_farkas_obstruction_all_d_ge_18' depends on axioms: [propext, Quot.sound]
