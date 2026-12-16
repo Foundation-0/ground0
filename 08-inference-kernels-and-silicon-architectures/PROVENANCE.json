@@ -449,12 +449,54 @@
       "title": "Pure-Init persistent GPU work-queue safety, bounded EF epoch-drain liveness, 6/6 reachable protocol mutations, and Ampere sm_86 static SASS/PTX auditor (152 pure-Init Lean 4.36.0 declarations)",
       "topic_folder": "08-inference-kernels-and-silicon-architectures",
       "verification_summary": "Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean executes a live 1-to-1 #print axioms sweep across all 152 public declarations (31 axiom-free, 91 [propext], 30 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit (423/423 constants, 0 forbidden). sm_86_sass_audit.py --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (23/23 R5 controls, O_NOFOLLOW ancestor-walked I/O, strict JSON, 6/6 broken mutations caught and proved reachable). Pinned at open pull-request head Foundation-0/continuum#36 (e3486ec1455e4f202a0cbda199dd8d47241e261a); pending merge."
+    },
+    {
+      "author_date_utc": "2026-12-16T00:06:18Z",
+      "committer_date_utc": "2026-12-16T00:06:18Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/LICENSE",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/README.md",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/CrossArchGaugeIntertwiner.lean",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/VerifyAxioms.lean",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lake-manifest.json",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lakefile.toml",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lean-toolchain"
+      ],
+      "key_files": [
+        "LICENSE",
+        "studies/cross-arch-gauge-intertwiner/README.md",
+        "studies/cross-arch-gauge-intertwiner/lean/CrossArchGaugeIntertwiner.lean",
+        "studies/cross-arch-gauge-intertwiner/lean/VerifyAxioms.lean",
+        "studies/cross-arch-gauge-intertwiner/lean/lake-manifest.json",
+        "studies/cross-arch-gauge-intertwiner/lean/lakefile.toml",
+        "studies/cross-arch-gauge-intertwiner/lean/lean-toolchain"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "The identities use exact arithmetic. The soft-cap bounds concern rational functions before rounding. Tier N1 records the formal result without a priority claim.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "fc90dfcade494c94a0f0e2301bb11f20d4207d47",
+      "origin_commit_url": "https://github.com/Foundation-0/continuum/commit/fc90dfcade494c94a0f0e2301bb11f20d4207d47",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/continuum",
+      "original_published_utc": "2026-12-16T00:06:18Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/cross-arch-gauge-intertwiner",
+      "preservation_tag_url": "https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/cross-arch-gauge-intertwiner",
+      "pull_request_url": null,
+      "slug": "cross-arch-gauge-intertwiner",
+      "summary": "Positive diagonal rescaling cancels across a ReLU layer when the next matrix applies the inverse scale. Rational planar rotations preserve dot products. The proof also identifies the gain that restores a normalized residual branch.",
+      "theorem_count": 136,
+      "title": "Exact gauge and rotary intertwiners",
+      "topic_folder": "08-inference-kernels-and-silicon-architectures",
+      "verification_summary": "All 136 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms."
     }
   ],
-  "entry_count": 12,
+  "entry_count": 13,
   "ledger_repo": "Foundation-0/ground0",
   "schema": "ground0-topic-provenance/1",
-  "theorem_count_total": 152,
+  "theorem_count_total": 288,
   "topic_folder": "08-inference-kernels-and-silicon-architectures",
   "topic_title": "Inference Kernels and Silicon Architectures"
 }

@@ -2,33 +2,31 @@
 
 **A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
 
-<<<<<<< HEAD
-**13,706 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,663 hosted in `packages/`.**
+**14,553 verified Pure-`Init` Lean 4.36.0 public declarations.**
 
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `36` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`55` modules, `7,663` public theorems + `91` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,706` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
-=======
-**13,991 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,948 hosted in `packages/`.**
-
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `35` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`58` modules, `7,948` public theorems + `65` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,991` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
->>>>>>> origin/main
+The ledger pins 103 entries across 56 public repositories to full commit hashes and UTC timestamps. Its 6,490 indexed theorems and the 8,510 hosted in [40 standalone packages](packages/README.md) overlap by 447. The combined count includes those theorems once.
 
 ## At a glance
 
 | Measure | Count |
 | --- | ---: |
-| Verified public breakthroughs indexed (ledger) | **100** |
-| Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,043** |
-| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **37** (`60` modules, **8,063** public theorems + `91` private helpers) |
-| Combined verified declarations (ledger + hosted packages) | **14,106** |
+| Verified public breakthroughs indexed (ledger) | **103** |
+| Externally anchored Pure-Init Lean 4.36.0 theorems (ledger) | **6,490** |
+| Directly hosted Pure-Init Lean 4.36.0 packages ([`packages/`](packages/README.md)) | **40** (`63` modules, **8,510** public theorems + `91` private helpers) |
+| Combined verified declarations (ledger + hosted packages − 447 shared) | **14,553** |
 | Topic directories | 11 |
 | Originating public repositories | 56 |
 | Originating organizations | 6 |
-| Annotated preservation tags | 92 created, 8 to be created (see below) |
-| Novelty tiers | `N1` x 87, `N2` x 13 |
+| Annotated preservation tags | 92 created, 11 to be created (see below) |
+| Novelty tiers | `N1` x 90, `N2` x 13 |
 
 ## Hosted Pure-`Init` Lean `4.36.0` packages (`packages/`)
 
-Thirty-seven standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`) now live directly under [`packages/`](packages/README.md) (`7,279 []`, `212 [propext]`, `5 [Quot.sound]`, `567 [propext, Quot.sound]`, `0` disallowed axioms; `71/71` baseline `leanchecker --fresh` passes plus CI kernel replay across all 37 hosted packages). They include:
+Forty standalone Lean `4.36.0` packages (`packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`) now live directly under [`packages/`](packages/README.md) (`7,726 []`, `212 [propext]`, `5 [Quot.sound]`, `567 [propext, Quot.sound]`, `0` disallowed axioms; `71/71` baseline `leanchecker --fresh` passes plus CI kernel replay across all 40 hosted packages). They include:
+
+- [Two singleton blocks in equitable partitions of H(3,4)](packages/hamming-h34-equitable-partition-lean/README.md) (`188 []`)
+- [Dyadic Haar energy and sharp spherical designs](packages/haar-spherical-designs-lean/README.md) (`123 []`)
+- [Exact gauge and rotary intertwiners](packages/cross-arch-gauge-intertwiner-lean/README.md) (`136 []`)
 
 - **Sum-vs-OR wire record (`N1`):** [`sum-or-gap-148-q149-lean`](packages/sum-or-gap-148-q149-lean/README.md) (`306/306 []`), tightening the 24-rectangle disjoint partition of $B \otimes B$ to `|P| + |Q| = 63 + 85 = 148 < 154 < 157` so the constructive projective-plane separation triggers at prime `q = 149` ($N = 22{,}351$: unequal `83,771,548 < 83,816,250`, equal `1,872,377,869,348 < 1,873,377,003,750`).
 - **Pure mathematics & classical exactness:** [`sum-or-gap-ulas18-lean`](packages/sum-or-gap-ulas18-lean/README.md) (`331`), [`alkashi-iterative-cert-lean`](packages/alkashi-iterative-cert-lean/README.md) (`295 []`), [`incentre-cwc-bridge-lean`](packages/incentre-cwc-bridge-lean/README.md) (`243 []`), [`f4-octonion-cert-lean`](packages/f4-octonion-cert-lean/README.md) (`168 []`), and [`open-math-probformer-holonomy-lean`](packages/open-math-probformer-holonomy-lean/README.md) (`703 []` across `OpenMathLifts`, `ProbFormerShift`, and `WeightSpaceHolonomy`).
@@ -61,7 +59,7 @@ Standalone mathematical theorems, Pure-`Init` Lean `4.36.0` closures, exact deri
 
 ## Lean theorem entries in the ledger
 
-The ledger indexes `100` entries. Nineteen of them carry the `6,043` kernel-checked Lean `4.36.0` declarations counted here; the other `81` entries have no declarations in this total. Every counted declaration is checked with **no Mathlib and no external Lake packages**, depends on at most `[propext, Quot.sound]`, and has zero `sorryAx` and zero `Classical.choice`:
+The ledger indexes `103` entries. Twenty-two of them carry the `6,490` kernel-checked Lean `4.36.0` declarations counted here; the other `81` entries have no declarations in this total. Every counted declaration is checked with **no Mathlib and no external Lake packages**, depends on at most `[propext, Quot.sound]`, and has zero `sorryAx` and zero `Classical.choice`:
 
 - **212** - [`boltzmann-lumpability-metashield`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/formal-claims-audit`
 - **444** - [`continuum-core-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md) in `Foundation-0/continuum` (pending merge)
@@ -82,10 +80,13 @@ The ledger indexes `100` entries. Nineteen of them carry the `6,043` kernel-chec
 - **191** - [`transverse-dag-smooth-theory`](05-strassen-tensors-open-systems-and-lumpability/README.md) in `Foundation-0/continuum` (pending merge)
 - **702** - [`trig-creal-niven-engine`](02-continuum-foundations-and-constructive-limits/README.md) in `Foundation-0/continuum` (pending merge)
 - **228** - [`wall-breaker-adelic-dtn`](02-continuum-foundations-and-constructive-limits/README.md) in `Foundation-0/continuum` (pending merge)
+- **188** - [Two singleton blocks in equitable partitions of H(3,4)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#hamming-h34-equitable-partition) in `Foundation-0/math0`
+- **123** - [Dyadic Haar energy and sharp spherical designs](01-pi-base-polytopes-and-lattices/README.md#haar-spherical-designs) in `Foundation-0/math0`
+- **136** - [Exact gauge and rotary intertwiners](08-inference-kernels-and-silicon-architectures/README.md#cross-arch-gauge-intertwiner) in `Foundation-0/continuum`
 
 ### Publication state of the theorem packages
 
-Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in their originating repositories, each anchored at its merged `main` commit. Fourteen additional theorem entries (`4,840` net distinct declarations; `trig-creal-niven-engine` incorporates and supersedes the earlier 416-declaration Pisot-period baseline with zero double-counting, and `lattice-isotropy-v120-four-design` + `schur-lattice-creal-upgrade` exclude their read-only `deps/` upstream mirrors) are anchored at their audited **open pull-request heads** (`pull-request-head-pending-merge`) with Layer 2 annotated tags and Layer 3 anchor comments in place. Overall, 81 of 100 entries are published on `main` and 19 are pinned at open pull-request heads. The eight entries registered on 2 December 2026 complete that count: three are on `main` and five are pinned at open pull-request heads.
+Eight theorem packages (`1,650` declarations) are **merged to `main`** in their originating repositories, each anchored at its merged `main` commit. Fourteen additional theorem entries (`4,840` net distinct declarations; `trig-creal-niven-engine` incorporates and supersedes the earlier 416-declaration Pisot-period baseline with zero double-counting, and `lattice-isotropy-v120-four-design` + `schur-lattice-creal-upgrade` exclude their read-only `deps/` upstream mirrors) are anchored at their audited **open pull-request heads** (`pull-request-head-pending-merge`) with Layer 2 annotated tags and Layer 3 anchor comments in place. Overall, 84 of 103 entries are published on `main` and 19 are pinned at open pull-request heads.
 
 | Package | Pull request | Anchored commit | State |
 | --- | --- | --- | --- |
@@ -108,8 +109,13 @@ Five theorem packages (`1,203` declarations) are **squash-merged to `main`** in 
 | `transverse-dag-smooth-theory` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
 | `trig-creal-niven-engine` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
 | `wall-breaker-adelic-dtn` | [Foundation-0/continuum#33](https://github.com/Foundation-0/continuum/pull/33) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | pending (`pull/33/head`) |
+| `hamming-h34-equitable-partition` | [Foundation-0/math0#103](https://github.com/Foundation-0/math0/pull/103) | [`1016e868de63e993e8df8ddeacae1fd8064da43a`](https://github.com/Foundation-0/math0/commit/1016e868de63e993e8df8ddeacae1fd8064da43a) | on `main` |
+| `haar-spherical-designs` | [Foundation-0/math0#127](https://github.com/Foundation-0/math0/pull/127) | [`52b29b822e1686343e7609341caa39dd9e1227ca`](https://github.com/Foundation-0/math0/commit/52b29b822e1686343e7609341caa39dd9e1227ca) | on `main` |
+| `cross-arch-gauge-intertwiner` | [Foundation-0/continuum#78](https://github.com/Foundation-0/continuum/pull/78) | [`fc90dfcade494c94a0f0e2301bb11f20d4207d47`](https://github.com/Foundation-0/continuum/commit/fc90dfcade494c94a0f0e2301bb11f20d4207d47) | on `main` |
 
-Each merged package landed by squash, so its annotated `preserve/ground0/<slug>` tag pins the merged `main` commit recorded above; the fourteen pending theorem entries are pinned at their audited pull-request heads and carry annotated `preserve/ground0/<slug>` tags and `PRESERVATION ANCHOR` commit comments so their permalinks remain permanently recoverable.
+For each of the first five merged packages, the annotated `preserve/ground0/<slug>` tag pins the merged `main` commit recorded above. The fourteen pending theorem entries are pinned at their audited pull-request heads and carry annotated `preserve/ground0/<slug>` tags and `PRESERVATION ANCHOR` commit comments so their permalinks remain permanently recoverable.
+
+The three December accruals above are pinned at merged commits. Their preservation tags and commit comments remain pending.
 
 ### Entries registered on 2 December 2026; external preservation anchors still pending
 
@@ -132,27 +138,27 @@ Each of these entries is tier `N1`, the floor tier, set at registration from the
 
 | Topic | Scope | Entries | Theorems |
 | --- | --- | ---: | ---: |
-| [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md)<br>**Pi-Base Polytopes and Lattices** | Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate. | 10 | 907 |
+| [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md)<br>**Pi-Base Polytopes and Lattices** | Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate. | 11 | 1,030 |
 | [`02-continuum-foundations-and-constructive-limits`](02-continuum-foundations-and-constructive-limits/README.md)<br>**Continuum Foundations and Constructive Limits** | Foundational continuum results and their constructive limits: invariant tables, shadow dualities, curvature-triad crossovers and exact positive-definiteness certificates. | 8 | 1,374 |
 | [`03-steklov-schur-and-spectral-galois-descent`](03-steklov-schur-and-spectral-galois-descent/README.md)<br>**Steklov-Schur and Spectral Galois Descent** | Steklov and Schur-complement analysis, spectral inertia envelopes, and the algebraic Galois-descent classification of odd-harmonic coupling rings. | 8 | 420 |
 | [`04-kahler-geometry-bregman-and-pt-krein`](04-kahler-geometry-bregman-and-pt-krein/README.md)<br>**Kahler Geometry, Bregman and PT-Krein** | Kahler and Bregman geometry, exact Hermitian positivity certificates, and PT-symmetric Krein-space phase structure. | 2 | 266 |
 | [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tensors-open-systems-and-lumpability/README.md)<br>**Strassen Tensors, Open Systems and Lumpability** | Tensor and asymptotic-spectrum certificates, open-system and lumpability obstructions, recurrent loop dynamics, and exact weight-space invariants. | 9 | 1,916 |
-| [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md)<br>**Combinatorics, Quotient LP and Formal Mathematics** | Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora. | 19 | 1,008 |
+| [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md)<br>**Combinatorics, Quotient LP and Formal Mathematics** | Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora. | 20 | 1,196 |
 | [`07-hyperspheric-geometry-and-quantization`](07-hyperspheric-geometry-and-quantization/README.md)<br>**Hyperspheric Geometry and Quantization** | Spherical and hyperspherical equilibrium geometry, charge certification, lattice quantization and rotation parameterizations. | 6 | - |
-| [`08-inference-kernels-and-silicon-architectures`](08-inference-kernels-and-silicon-architectures/README.md)<br>**Inference Kernels and Silicon Architectures** | Measured inference kernels, quantized model releases, verified compilers and the silicon and telemetry constraints that bound them. | 12 | 152 |
+| [`08-inference-kernels-and-silicon-architectures`](08-inference-kernels-and-silicon-architectures/README.md)<br>**Inference Kernels and Silicon Architectures** | Measured inference kernels, quantized model releases, verified compilers and the silicon and telemetry constraints that bound them. | 13 | 288 |
 | [`09-verification-epistemology-and-audit-methods`](09-verification-epistemology-and-audit-methods/README.md)<br>**Verification Epistemology and Audit Methods** | The verification method itself: claim ledgers, adversarial audit protocols, certificate compilers and honest novelty accounting. | 11 | - |
 | [`10-historical-mathematics-and-heritage-bridges`](10-historical-mathematics-and-heritage-bridges/README.md)<br>**Historical Mathematics and Heritage Bridges** | Exact structural reconstructions of historical mathematics and classical heritage operator traditions, treated as mathematics rather than as attribution claims. | 2 | - |
 | [`11-bio-digital-swarms-and-collaborative-fabrics`](11-bio-digital-swarms-and-collaborative-fabrics/README.md)<br>**Bio-Digital Swarms and Collaborative Fabrics** | Biological and bio-hybrid measurement, identifiability proofs, structural engineering certificates, and the agent and collaboration substrates that carry the work. | 13 | - |
 
 ## The 4-layer Commit Preservation Protocol
 
-The protocol has four independent layers. Layers 1 and 4 cover every entry; Layers 2 and 3 are complete for `92` entries and pending for the eight registered on 2 December 2026. Losing any one completed layer still leaves the result recoverable from the other three.
+The protocol has four independent layers. Layers 1 and 4 cover every entry; Layers 2 and 3 are complete for `92` entries and pending for the eight registered on 2 December 2026 and the three December accruals. Losing any one completed layer still leaves the result recoverable from the other three.
 
 **Layer 1 - The immutable originating commit.** Each entry records the full 40-character SHA of the commit that first published the result, together with its author and committer timestamps in ISO-8601 UTC. All permalinks resolve against that SHA, never against a moving branch name.
 
-**Layer 2 - The annotated preservation tag.** For each entry whose anchor is complete, a Git tag object `preserve/ground0/<slug>` is created through the GitHub Git Data API and pointed at that exact commit. Being annotated, it carries its own message, tagger and date, and it keeps the commit reachable even if every branch that contained it is deleted or rewritten. The eight entries registered on 2 December 2026 are still awaiting theirs.
+**Layer 2 - The annotated preservation tag.** For each entry whose anchor is complete, a Git tag object `preserve/ground0/<slug>` is created through the GitHub Git Data API and pointed at that exact commit. Being annotated, it carries its own message, tagger and date, and it keeps the commit reachable even if every branch that contained it is deleted or rewritten. Eleven entries await tags.
 
-**Layer 3 - Repository-level signalling.** Repositories with completed anchors carry the `preservation-critical` label (`#B60205`), and anchored commits carry a `PRESERVATION ANCHOR` comment naming this ledger and the tags that depend on it. A maintainer rewriting history sees the warning at the point of action. The four repositories new to the ledger on 2 December 2026 still need the label, and those eight entries still need their commit comments.
+**Layer 3 - Repository-level signalling.** Repositories with completed anchors carry the `preservation-critical` label (`#B60205`), and anchored commits carry a `PRESERVATION ANCHOR` comment naming this ledger and the tags that depend on it. A maintainer rewriting history sees the warning at the point of action. The four repositories new to the ledger on 2 December 2026 still need the label, and eleven entries still need their commit comments.
 
 **Layer 4 - This ledger, content-addressed.** `PROVENANCE_MANIFEST.json` and the per-topic `PROVENANCE.json` files hold the machine-readable record; `SHA256SUMS` fixes the bytes of every tracked file; and `scripts/verify_ground0.py` re-checks the whole structure deterministically in CI. Any drift - a changed timestamp, a truncated SHA, a broken parity - fails the build.
 
@@ -161,7 +167,7 @@ See [`PRESERVATION_POLICY.md`](PRESERVATION_POLICY.md) for the full policy and t
 ## Reading the record
 
 - [`INDEX.md`](INDEX.md) - master chronological and topical index.
-- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 100 entries.
+- [`PROVENANCE_MANIFEST.json`](PROVENANCE_MANIFEST.json) - canonical sorted union of all 103 entries.
 - `<topic>/PROVENANCE.json` - per-topic machine-readable metadata.
 - `<topic>/README.md` - per-result narrative, verification detail and key-file permalinks.
 
@@ -194,7 +200,7 @@ The Ground Zero ledger itself - its index text, metadata and verification toolin
 - `UNDECLARED` - GitHub reports no license for the originating repository. No reuse permission is implied; consult the repository and its authors.
 - `NOASSERTION` - GitHub detected a license file it could not map to a single SPDX identifier. Read the file at the pinned commit.
 
-The nineteen indexed theorem entries ship their own `LICENSE` inside their package directories, and the first four also ship an `ATTRIBUTION.md`; those files, pinned at the originating commit, govern the packages.
+The original nineteen indexed theorem entries ship their own `LICENSE` inside their package directories, and the first four also ship an `ATTRIBUTION.md`; those files, pinned at the originating commit, govern the packages.
 
 ## Verification
 
@@ -204,4 +210,4 @@ python3 -I -B scripts/verify_lean_packages.py
 sha256sum -c SHA256SUMS
 ```
 
-The ledger verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. The package verifier audits all `37` hosted libraries and their `8,063` public theorems; its optional `--build` pass runs isolated `lake build`, `VerifyAxioms`, and `leanchecker --fresh`. These checks run in CI on every push and pull request.
+The ledger verifier is stdlib-only, contains no bare `assert`, and emits byte-identical output under `-I -B`, `-I -O -B` and `-I -B -W error`. It checks topic structure, ISO-8601 UTC timestamps, 40-character hex SHAs, tag and permalink consistency, manifest/topic parity, checksum parity, and that every referenced GitHub repository appears in the vetted public allowlist. The package verifier audits all `40` hosted libraries and their `8,510` public theorems; its optional `--build` pass runs isolated `lake build`, `VerifyAxioms`, and `leanchecker --fresh`. These checks run in CI on every push and pull request.

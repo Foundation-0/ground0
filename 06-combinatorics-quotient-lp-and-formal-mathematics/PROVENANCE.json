@@ -727,12 +727,54 @@
       "title": "Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations)",
       "topic_folder": "06-combinatorics-quotient-lp-and-formal-mathematics",
       "verification_summary": "Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean runs a live 1-to-1 #print axioms sweep across all 542 public declarations (58 axiom-free, 11 [propext], 7 [Quot.sound], 466 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit via env.constants.fold (906/906 constants, 0 unaudited, 0 unexpected, 0 forbidden) and 31/31 live kernel-pinned milestone type signatures. verify_isp_pure_init.py --standalone --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (3/3 exact-Q scientific oracles, 4/4 R5 scientific controls, 27/27 negative/tamper controls = 31/31, 0 floats, 0 bare asserts). Pinned at open pull-request head Foundation-0/continuum#40 (774595ab27b5b74457477d387fa7394bbfe6c49f); pending merge."
+    },
+    {
+      "author_date_utc": "2026-12-13T16:10:26Z",
+      "committer_date_utc": "2026-12-13T16:10:26Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/LICENSE",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/HammingH34Equitable.lean",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/README.md",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/VerifyAxioms.lean",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lake-manifest.json",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lakefile.toml",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lean-toolchain"
+      ],
+      "key_files": [
+        "LICENSE",
+        "studies/hamming-h34-equitable-partition/HammingH34Equitable.lean",
+        "studies/hamming-h34-equitable-partition/README.md",
+        "studies/hamming-h34-equitable-partition/VerifyAxioms.lean",
+        "studies/hamming-h34-equitable-partition/lake-manifest.json",
+        "studies/hamming-h34-equitable-partition/lakefile.toml",
+        "studies/hamming-h34-equitable-partition/lean-toolchain"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "The obstruction depends on the block sizes. A separate construction gives an equitable partition with 21 blocks and four singletons. Tier N1 records the formal result without a priority claim.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "1016e868de63e993e8df8ddeacae1fd8064da43a",
+      "origin_commit_url": "https://github.com/Foundation-0/math0/commit/1016e868de63e993e8df8ddeacae1fd8064da43a",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/math0",
+      "original_published_utc": "2026-12-13T16:10:26Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/hamming-h34-equitable-partition",
+      "preservation_tag_url": "https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/hamming-h34-equitable-partition",
+      "pull_request_url": null,
+      "slug": "hamming-h34-equitable-partition",
+      "summary": "Two singleton blocks force at least 48 of the 64 vertices into blocks of size divisible by three. The standard genetic code has only 24 such vertices, ruling out every equitable partition with its block sizes.",
+      "theorem_count": 188,
+      "title": "Two singleton blocks in equitable partitions of H(3,4)",
+      "topic_folder": "06-combinatorics-quotient-lp-and-formal-mathematics",
+      "verification_summary": "All 188 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms."
     }
   ],
-  "entry_count": 19,
+  "entry_count": 20,
   "ledger_repo": "Foundation-0/ground0",
   "schema": "ground0-topic-provenance/1",
-  "theorem_count_total": 1008,
+  "theorem_count_total": 1196,
   "topic_folder": "06-combinatorics-quotient-lp-and-formal-mathematics",
   "topic_title": "Combinatorics, Quotient LP and Formal Mathematics"
 }

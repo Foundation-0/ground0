@@ -1,12 +1,12 @@
 # Inference Kernels and Silicon Architectures
 
-> Topic `08-inference-kernels-and-silicon-architectures` of [Ground Zero](https://github.com/Foundation-0/ground0). 12 verified public entries.
+> Topic `08-inference-kernels-and-silicon-architectures` of [Ground Zero](https://github.com/Foundation-0/ground0). 13 verified public entries.
 
 Measured inference kernels, quantized model releases, verified compilers and the silicon and telemetry constraints that bound them.
 
-Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
+Every result below is published in its own originating public repository. Ground Zero records the originating commit and links to a local package when one is available.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 152.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 288.**
 
 ## Contents
 
@@ -24,6 +24,7 @@ Every result below is published in its own originating public repository. Ground
 | 10 | [Fail-closed tokenizer contracts and 262K CPU-PLE DMA](#silitok-fail-closed-contracts) | `2026-11-28T11:48:08Z` | `N1` | `C11` |
 | 11 | [Moissanite Labs stack reproducibility manifest and DAG planner](#silistack-reproducibility-dag) | `2026-11-28T12:00:46Z` | `N1` | `methodology` |
 | 12 | [Pure-Init persistent GPU work-queue safety, bounded EF epoch-drain liveness, 6/6 reachable protocol mutations, and Ampere sm_86 static SASS/PTX auditor (152 pure-Init Lean 4.36.0 declarations)](#sm86-workqueue-verifier) (pending merge) | `2026-12-02T21:41:44Z` | `N1` | `Lean4` |
+| 13 | [Exact gauge and rotary intertwiners](#cross-arch-gauge-intertwiner) | `2026-12-16T00:06:18Z` | `N1` | `Lean4` |
 
 ---
 
@@ -370,6 +371,38 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/sm86-workqueue-verifier/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/lakefile.toml)
 - [`packages/sm86-workqueue-verifier/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/lean/lean-toolchain)
 - [`packages/sm86-workqueue-verifier/sm_86_sass_audit.py`](https://github.com/Foundation-0/continuum/blob/e3486ec1455e4f202a0cbda199dd8d47241e261a/packages/sm86-workqueue-verifier/sm_86_sass_audit.py)
+
+---
+
+<a id="cross-arch-gauge-intertwiner"></a>
+## Exact gauge and rotary intertwiners
+
+- **Slug:** `cross-arch-gauge-intertwiner`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-16T00:06:18Z`
+- **Author date (UTC):** `2026-12-16T00:06:18Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-16T00:06:18Z`
+- **Originating commit:** [`fc90dfcade494c94a0f0e2301bb11f20d4207d47`](https://github.com/Foundation-0/continuum/commit/fc90dfcade494c94a0f0e2301bb11f20d4207d47)
+- **Preservation tag:** [`preserve/ground0/cross-arch-gauge-intertwiner`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/cross-arch-gauge-intertwiner) (not yet created)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) (public)
+- **Publication state:** published on `main`
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4`
+
+**Discovery.** Positive diagonal rescaling cancels across a ReLU layer when the next matrix applies the inverse scale. Rational planar rotations preserve dot products. The proof also identifies the gain that restores a normalized residual branch.
+
+**Verification.** All 136 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms. [Hosted package](../packages/cross-arch-gauge-intertwiner-lean/README.md).
+
+**Law-4 novelty and scope.** The identities use exact arithmetic. The soft-cap bounds concern rational functions before rounding. Tier N1 records the formal result without a priority claim.
+
+**Key files at the originating commit.**
+
+- [`LICENSE`](https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/LICENSE)
+- [`studies/cross-arch-gauge-intertwiner/README.md`](https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/README.md)
+- [`studies/cross-arch-gauge-intertwiner/lean/CrossArchGaugeIntertwiner.lean`](https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/CrossArchGaugeIntertwiner.lean)
+- [`studies/cross-arch-gauge-intertwiner/lean/VerifyAxioms.lean`](https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/VerifyAxioms.lean)
+- [`studies/cross-arch-gauge-intertwiner/lean/lake-manifest.json`](https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lake-manifest.json)
+- [`studies/cross-arch-gauge-intertwiner/lean/lakefile.toml`](https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lakefile.toml)
+- [`studies/cross-arch-gauge-intertwiner/lean/lean-toolchain`](https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lean-toolchain)
 
 ---
 

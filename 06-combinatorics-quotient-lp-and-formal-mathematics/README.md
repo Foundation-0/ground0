@@ -1,12 +1,12 @@
 # Combinatorics, Quotient LP and Formal Mathematics
 
-> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 19 verified public entries.
+> Topic `06-combinatorics-quotient-lp-and-formal-mathematics` of [Ground Zero](https://github.com/Foundation-0/ground0). 20 verified public entries.
 
 Certified combinatorial bounds, quotient and Delsarte linear programs, code bounds, and kernel-checked formal mathematics corpora.
 
-Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
+Every result below is published in its own originating public repository. Ground Zero records the originating commit and links to a local package when one is available.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 1,008.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 1,196.**
 
 ## Contents
 
@@ -31,6 +31,7 @@ Every result below is published in its own originating public repository. Ground
 | 17 | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems)](#series-parallel-resistance-lean) (pending merge) | `2026-12-02T16:09:16Z` | `N1` | `Lean4` |
 | 18 | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations)](#nimbus-sheaf-lean) (pending merge) | `2026-12-02T23:56:51Z` | `N1` | `Lean4` |
 | 19 | [Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations)](#isp-pure-init) (pending merge) | `2026-12-03T00:42:26Z` | `N1` | `Lean4` |
+| 20 | [Two singleton blocks in equitable partitions of H(3,4)](#hamming-h34-equitable-partition) | `2026-12-13T16:10:26Z` | `N1` | `Lean4` |
 
 ---
 
@@ -590,9 +591,36 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/isp-pure-init/verify_isp_pure_init.py`](https://github.com/Foundation-0/continuum/blob/774595ab27b5b74457477d387fa7394bbfe6c49f/packages/isp-pure-init/verify_isp_pure_init.py)
 
 ---
-Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
-Back to the [master index](../INDEX.md).
+<a id="hamming-h34-equitable-partition"></a>
+## Two singleton blocks in equitable partitions of H(3,4)
+
+- **Slug:** `hamming-h34-equitable-partition`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-13T16:10:26Z`
+- **Author date (UTC):** `2026-12-13T16:10:26Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-13T16:10:26Z`
+- **Originating commit:** [`1016e868de63e993e8df8ddeacae1fd8064da43a`](https://github.com/Foundation-0/math0/commit/1016e868de63e993e8df8ddeacae1fd8064da43a)
+- **Preservation tag:** [`preserve/ground0/hamming-h34-equitable-partition`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/hamming-h34-equitable-partition) (not yet created)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/math0`](https://github.com/Foundation-0/math0) (public)
+- **Publication state:** published on `main`
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4`
+
+**Discovery.** Two singleton blocks force at least 48 of the 64 vertices into blocks of size divisible by three. The standard genetic code has only 24 such vertices, ruling out every equitable partition with its block sizes.
+
+**Verification.** All 188 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms. [Hosted package](../packages/hamming-h34-equitable-partition-lean/README.md).
+
+**Law-4 novelty and scope.** The obstruction depends on the block sizes. A separate construction gives an equitable partition with 21 blocks and four singletons. Tier N1 records the formal result without a priority claim.
+
+**Key files at the originating commit.**
+
+- [`LICENSE`](https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/LICENSE)
+- [`studies/hamming-h34-equitable-partition/HammingH34Equitable.lean`](https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/HammingH34Equitable.lean)
+- [`studies/hamming-h34-equitable-partition/README.md`](https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/README.md)
+- [`studies/hamming-h34-equitable-partition/VerifyAxioms.lean`](https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/VerifyAxioms.lean)
+- [`studies/hamming-h34-equitable-partition/lake-manifest.json`](https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lake-manifest.json)
+- [`studies/hamming-h34-equitable-partition/lakefile.toml`](https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lakefile.toml)
+- [`studies/hamming-h34-equitable-partition/lean-toolchain`](https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lean-toolchain)
 
 ---
 
