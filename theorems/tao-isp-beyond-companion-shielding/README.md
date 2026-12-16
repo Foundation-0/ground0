@@ -3,7 +3,7 @@
 
 Which constraint does an optimal finite extension of Tao's cyclic chain actually spend dimension on? With arbitrary nonzero links the sharp leading constant is $2/4^M$, not $2$. Fixing every link still beats $2$. At $d=6$, $\varepsilon=1/2$ with exact anchors, the algebraic core needs $8$ slots, Tao's strong pair $11$ and the whole-row test of §15 needs $13$, while the closed scalar disk still costs $38$. At $d=9$ we bracket $554\le D^*(9)\le558$, the sequence of disk optima does not continue geometrically, and at fixed radius the scalar disk mass obeys $\varepsilon^{2M}W^*(M,\varepsilon)\to2/(1-\varepsilon^4)$.
 
-**Originating public study (open):** [`Foundation-0/math0#135`](https://github.com/Foundation-0/math0/pull/135) at [`e0f3d6e239562ca2340baf8896d6c123b906e033`](https://github.com/Foundation-0/math0/commit/e0f3d6e239562ca2340baf8896d6c123b906e033) ([`studies/tao-isp-fejer-riesz-companion/`](https://github.com/Foundation-0/math0/tree/e0f3d6e239562ca2340baf8896d6c123b906e033/studies/tao-isp-fejer-riesz-companion), with the targets below in `beyond-companion/` and the fixed-radius limit in `DISK_LIMIT.md`). The source is §§14–15 of Terence Tao, *A motivated explanation of the negative solution to the invariant subspace problem* ([arXiv:2612.21477v1](https://arxiv.org/abs/2612.21477v1)).
+**Originating public study (open):** [`Foundation-0/math0#135`](https://github.com/Foundation-0/math0/pull/135) at [`d70fe5942a4621fac3a168fe167dfb0880168986`](https://github.com/Foundation-0/math0/commit/d70fe5942a4621fac3a168fe167dfb0880168986) ([`studies/tao-isp-fejer-riesz-companion/`](https://github.com/Foundation-0/math0/tree/d70fe5942a4621fac3a168fe167dfb0880168986/studies/tao-isp-fejer-riesz-companion), with the targets below in `beyond-companion/` and the fixed-radius limit in `DISK_LIMIT.md`). The source is §§14–15 of Terence Tao, *A motivated explanation of the negative solution to the invariant subspace problem* ([arXiv:2612.21477v1](https://arxiv.org/abs/2612.21477v1)).
 
 Write $d$ for the truncation, $n$ for the number of middle slots, $D=n+2$, $M=\lfloor(d-1)/2\rfloor$, $B=2\varepsilon$ and $r=\varepsilon^{-2}$. The scope is uniform nilpotent contractions with a commuting cyclic $Y$.
 
@@ -80,4 +80,4 @@ sha256sum -c SHA256SUMS
 | `TAO_AUTOPEEL_CROSSFAMILY_CERT.json` | `3c2d6753c05c327a0c0afd13512af1ccca148967fe2ec11e15d87243fbaac0fe` |
 | `DISK_LIMIT_CERT.json` | `a736219a33bd1cafc0369df0d52d8a827da0be82c41a7ac8880ffc4966e4a7ee` |
 
-All seven files are byte-identical to the `math0` study head above.
+All seven files are byte-identical to the `math0` study head above, whose review update touched only the study README, a verifier not shipped here and its CI.

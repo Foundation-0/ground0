@@ -3,7 +3,7 @@
 
 Three independent results with one exact verifier. For the carry sums $V(N,m,s)$ at $m=p^h-1$, the primes $3,5,11,13,19,23$ are walls, while $7$ has exactly the exceptional steps $s=4,5,6$ and $17$ the steps $9$ through $16$. An equal-charge disphenoid holds its central minimum exactly above $\alpha_{\mathrm{crit}}=\max(H,2/H-1)$, $H=h^2$, and a pyramid is isotropic on the curve $2Ht^2+3t=1$. Five **unit** charges at $(3,0),(2,\pm4),(-2,\pm2)$ have at least three strict Coulomb minima.
 
-**Originating public study (open):** [`Foundation-0/math0#140`](https://github.com/Foundation-0/math0/pull/140) at [`42fb1472b75378341d1f6bc1636a661454ba4ced`](https://github.com/Foundation-0/math0/commit/42fb1472b75378341d1f6bc1636a661454ba4ced) ([`studies/convex-pentagons-disphenoid-carry-walls/`](https://github.com/Foundation-0/math0/tree/42fb1472b75378341d1f6bc1636a661454ba4ced/studies/convex-pentagons-disphenoid-carry-walls)).
+**Originating public study (open):** [`Foundation-0/math0#140`](https://github.com/Foundation-0/math0/pull/140) at [`f13f00925464c4058c4fb0176b68b9a302c6ac4c`](https://github.com/Foundation-0/math0/commit/f13f00925464c4058c4fb0176b68b9a302c6ac4c) ([`studies/convex-pentagons-disphenoid-carry-walls/`](https://github.com/Foundation-0/math0/tree/f13f00925464c4058c4fb0176b68b9a302c6ac4c/studies/convex-pentagons-disphenoid-carry-walls)).
 
 ## Where the carry sum vanishes
 
@@ -64,6 +64,8 @@ For a trifferent code of size $M$ and $b_i=2^{-d_i}$ in increasing order of dist
 ## Scope
 
 The limiting, symmetry, Newton-polygon and projection arguments are proofs on paper in the originating study; the verifier checks the interval inclusions, the limiting quartic, the polynomial identities on grids exceeding their degrees, the carry and valuation tables, all admissible dyadic rows of two through eight entries, and extremal codes of sizes three through twenty. A fixed universal pentagon for all small $\alpha$, the unrestricted four-site question, and continuation between the two certified intervals of the last pentagon row are open.
+
+The pentagon table, the simplex thresholds and the carry orders are self-contained. The equal-charge small-exponent construction uses the five-site construction of `math0#137` (pinned upstream at `e0c88edb`, unchanged at that PR's head), and the distance-row recurrence is re-derived here while the stronger component bound at $t=1/2$ is credited to `math0#139`; see [`riesz-tao-transcendental-folds-convex-polygons`](../riesz-tao-transcendental-folds-convex-polygons/README.md) and [`cerny-connected-swap-and-trifference-lp`](../cerny-connected-swap-and-trifference-lp/README.md).
 
 ## Verification
 

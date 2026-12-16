@@ -3,7 +3,7 @@
 
 At a rational exponent the equilibrium equation on a regular simplex is a polynomial, so why should the exponent at which two equilibria coalesce be algebraic? The degree of that polynomial changes with the exponent while the logarithmic derivative stays quartic, and the answer is that it is not. **Every equal-weight interior fold threshold $\sigma_m$ is transcendental** for $2\le m<(D+1)/2$. In the plane, for **every** $\alpha>0$, a strictly convex pentagon with positive charges has at least three nearby strict minima, and a strictly convex heptagon or octagon has at least four. More generally, $2m-1$ positively charged vertices on the unit circle hold $m$ strict minima inside an arbitrarily small ball, for every $m\ge3$ and every $\alpha>0$.
 
-**Originating public study (open):** [`Foundation-0/math0#137`](https://github.com/Foundation-0/math0/pull/137) at [`623918c5a3b3162be417097053e7bec425a81817`](https://github.com/Foundation-0/math0/commit/623918c5a3b3162be417097053e7bec425a81817) ([`studies/riesz-tao-braid-transcendence/`](https://github.com/Foundation-0/math0/tree/623918c5a3b3162be417097053e7bec425a81817/studies/riesz-tao-braid-transcendence)). It applies the companion construction from [`tao-isp-beyond-companion-shielding`](../tao-isp-beyond-companion-shielding/README.md) to the simplex rays of [`riesz-convex-minima-and-simplex-rays`](../riesz-convex-minima-and-simplex-rays/README.md).
+**Originating public study (open):** [`Foundation-0/math0#137`](https://github.com/Foundation-0/math0/pull/137) at [`6555ba0d40fa231efbc10a746e1197d09f18d683`](https://github.com/Foundation-0/math0/commit/6555ba0d40fa231efbc10a746e1197d09f18d683) ([`studies/riesz-tao-braid-transcendence/`](https://github.com/Foundation-0/math0/tree/6555ba0d40fa231efbc10a746e1197d09f18d683/studies/riesz-tao-braid-transcendence)). It applies the companion construction from [`tao-isp-beyond-companion-shielding`](../tao-isp-beyond-companion-shielding/README.md) to the simplex rays of [`riesz-convex-minima-and-simplex-rays`](../riesz-convex-minima-and-simplex-rays/README.md).
 
 Notation: $U(p)=\sum_i q_i|p-a_i|^{-\alpha}$ with positive charges, $s=\alpha+2=2d$, $h=(d-1)/d$.
 
@@ -43,7 +43,7 @@ The literal Kac–Murdock–Szegő progression fails at the quartic. A positive 
 
 ## Scope
 
-The analytic and Galois arguments are proofs on paper in the originating study; the verifiers check their finite and algebraic inputs. The transcendence theorem covers equal weights only. The $246$ cross-polytope and cube folds are excluded from small denominators, not proved transcendental.
+The analytic and Galois arguments are proofs on paper in the originating study; the verifiers check their finite and algebraic inputs. The transcendence theorem covers equal weights only. The $246$ cross-polytope and cube folds are excluded from small denominators, not proved transcendental. The main arguments have had no peer review and no formal verification; only the finite arithmetic below is machine-checked upstream.
 
 `FoldArithmetic.lean` holds the finite denominator sieve and the eight nonzero modular obstructions as three Pure-`Init` declarations (`cutoff`, `sieve`, `exclusions`) with `#print axioms` lines. The originating study reports it checked with `lean` 4.37.0 and empty axiom lists. **It was not compiled for this dossier** (status `uncompiled_source`), it is not a hosted package, and the `packages/` Lean CI does not build it.
 
