@@ -3,7 +3,7 @@
 
 At a rational exponent the equilibrium equation on a regular simplex is a polynomial, so why should the exponent at which two equilibria coalesce be algebraic? The degree of that polynomial changes with the exponent while the logarithmic derivative stays quartic, and the answer is that it is not. **Every equal-weight interior fold threshold $\sigma_m$ is transcendental** for $2\le m<(D+1)/2$. In the plane, for **every** $\alpha>0$, a strictly convex pentagon with positive charges has at least three nearby strict minima, and a strictly convex heptagon or octagon has at least four. More generally, $2m-1$ positively charged vertices on the unit circle hold $m$ strict minima inside an arbitrarily small ball, for every $m\ge3$ and every $\alpha>0$.
 
-**Originating public study (open):** [`Foundation-0/math0#137`](https://github.com/Foundation-0/math0/pull/137) at [`6555ba0d40fa231efbc10a746e1197d09f18d683`](https://github.com/Foundation-0/math0/commit/6555ba0d40fa231efbc10a746e1197d09f18d683) ([`studies/riesz-tao-braid-transcendence/`](https://github.com/Foundation-0/math0/tree/6555ba0d40fa231efbc10a746e1197d09f18d683/studies/riesz-tao-braid-transcendence)). It applies the companion construction from [`tao-isp-beyond-companion-shielding`](../tao-isp-beyond-companion-shielding/README.md) to the simplex rays of [`riesz-convex-minima-and-simplex-rays`](../riesz-convex-minima-and-simplex-rays/README.md).
+**Originating public study (merged):** [`Foundation-0/math0#137`](https://github.com/Foundation-0/math0/pull/137), merged as [`60c34953f8cd5479a45019046795a085d952edd4`](https://github.com/Foundation-0/math0/commit/60c34953f8cd5479a45019046795a085d952edd4) ([`studies/riesz-tao-braid-transcendence/`](https://github.com/Foundation-0/math0/tree/60c34953f8cd5479a45019046795a085d952edd4/studies/riesz-tao-braid-transcendence)). It applies the companion construction from [`tao-isp-beyond-companion-shielding`](../tao-isp-beyond-companion-shielding/README.md) to the simplex rays of [`riesz-convex-minima-and-simplex-rays`](../riesz-convex-minima-and-simplex-rays/README.md).
 
 Notation: $U(p)=\sum_i q_i|p-a_i|^{-\alpha}$ with positive charges, $s=\alpha+2=2d$, $h=(d-1)/d$.
 
@@ -67,4 +67,4 @@ sha256sum -c SHA256SUMS
 | `FOLDS_AND_POLYGONS_CERT.json` | `4043d753188291c23538fd458cb1d20ed223cb656b6e78c35e8e16cc7ab2a0f6` |
 | `CONVEX_POLYGONS_CERT.json` | `6c56f9dd209e822382a8904cd6202bcb3258a90ebb28a9799b9bf6436dd5be2e` |
 
-All seven files are byte-identical to the `math0` study head above.
+All seven files are byte-identical to the merged `math0` study above (its tree equals the reviewed head `6555ba0d`).

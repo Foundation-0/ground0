@@ -3,7 +3,7 @@
 
 In the triangle coding of the Ackerman–Freer–Knight construction a new test is possible from a listing exactly when four Hall cuts hold, so a test of pattern size $k$ needs $2(k-1)\le n$ slots and one fixed mask for a whole family costs exactly $4m-2r+\lfloor s/2\rfloor$. Under the three local laws diameter two collapses the graph to a single owner, yet adjoining one apex gives a diameter-two coding that keeps decidability, smallness, elementarity and thinness. For a compact five-block $Q\simeq S^2\cup_7e^3$ in five-space $H_1(\partial Q)=\mathbb Z/7$, and on a finite boundary connected sum of such blocks the homeomorphism action on $H_2$ is monomial, so no shear is realised there; the open glued space and the dimension-ten count stay open.
 
-**Originating public study (open):** [`Foundation-0/math0#141`](https://github.com/Foundation-0/math0/pull/141) at [`668cfbf15c8bdcfd48c700d74fbcce00c0649c2a`](https://github.com/Foundation-0/math0/commit/668cfbf15c8bdcfd48c700d74fbcce00c0649c2a) ([`studies/t3-capacity-mask-and-vaught-obstructions/`](https://github.com/Foundation-0/math0/tree/668cfbf15c8bdcfd48c700d74fbcce00c0649c2a/studies/t3-capacity-mask-and-vaught-obstructions)). The graph laws, the T3 extension and the decidable counterexample are those of `cameronfreer/vc-simpler` at `b5ffa7c7427a4cfd79a63b049972025a714e5cb6` (`VCSimpler/FO/Triangle*.lean`, `DecidableFirstOrderCounterexample.lean`); the dimension question is §§2–6 of *Smoothings and Vaught* v1.3 in `elliotglazer/astra-6-3-math` at `52b88b2a1b00d7c1859ed19c401edaa1e5c9b090`. The originating study links each at those commits.
+**Originating public study (merged):** [`Foundation-0/math0#141`](https://github.com/Foundation-0/math0/pull/141), merged as [`acdce3e18aceb5f9293c40966a08f4e90152cb42`](https://github.com/Foundation-0/math0/commit/acdce3e18aceb5f9293c40966a08f4e90152cb42) ([`studies/t3-capacity-mask-and-vaught-obstructions/`](https://github.com/Foundation-0/math0/tree/acdce3e18aceb5f9293c40966a08f4e90152cb42/studies/t3-capacity-mask-and-vaught-obstructions)). The graph laws, the T3 extension and the decidable counterexample are those of `cameronfreer/vc-simpler` at `b5ffa7c7427a4cfd79a63b049972025a714e5cb6` (`VCSimpler/FO/Triangle*.lean`, `DecidableFirstOrderCounterexample.lean`); the dimension question is §§2–6 of *Smoothings and Vaught* v1.3 in `elliotglazer/astra-6-3-math` at `52b88b2a1b00d7c1859ed19c401edaa1e5c9b090`. The originating study links each at those commits.
 
 ## Four cuts decide the mask
 
@@ -52,4 +52,4 @@ done
 sha256sum -c SHA256SUMS
 ```
 
-`CERT.json` SHA-256: `79b93512f4f29c4104670bfebde968b94097246082724c5960bda66422bbe6de`. Both files are byte-identical to the `math0` study head above.
+`CERT.json` SHA-256: `79b93512f4f29c4104670bfebde968b94097246082724c5960bda66422bbe6de`. Both files are byte-identical to the merged `math0` study above (its tree equals the reviewed head `668cfbf1`).

@@ -3,7 +3,7 @@
 
 Three independent results with one exact verifier. For the carry sums $V(N,m,s)$ at $m=p^h-1$, the primes $3,5,11,13,19,23$ are walls, while $7$ has exactly the exceptional steps $s=4,5,6$ and $17$ the steps $9$ through $16$. An equal-charge disphenoid holds its central minimum exactly above $\alpha_{\mathrm{crit}}=\max(H,2/H-1)$, $H=h^2$, and a pyramid is isotropic on the curve $2Ht^2+3t=1$. Five **unit** charges at $(3,0),(2,\pm4),(-2,\pm2)$ have at least three strict Coulomb minima.
 
-**Originating public study (open):** [`Foundation-0/math0#140`](https://github.com/Foundation-0/math0/pull/140) at [`f13f00925464c4058c4fb0176b68b9a302c6ac4c`](https://github.com/Foundation-0/math0/commit/f13f00925464c4058c4fb0176b68b9a302c6ac4c) ([`studies/convex-pentagons-disphenoid-carry-walls/`](https://github.com/Foundation-0/math0/tree/f13f00925464c4058c4fb0176b68b9a302c6ac4c/studies/convex-pentagons-disphenoid-carry-walls)).
+**Originating public study (merged):** [`Foundation-0/math0#140`](https://github.com/Foundation-0/math0/pull/140), merged as [`d3f7a644b668e11f0db31276a99ee0fef39b4544`](https://github.com/Foundation-0/math0/commit/d3f7a644b668e11f0db31276a99ee0fef39b4544) ([`studies/convex-pentagons-disphenoid-carry-walls/`](https://github.com/Foundation-0/math0/tree/d3f7a644b668e11f0db31276a99ee0fef39b4544/studies/convex-pentagons-disphenoid-carry-walls)).
 
 ## Where the carry sum vanishes
 
@@ -79,4 +79,4 @@ done
 sha256sum -c SHA256SUMS
 ```
 
-`CERT.json` SHA-256: `61c4580761a858bf1546f0f754b3731f425581a678db7b653972a97c76022d33`. Both files are byte-identical to the `math0` study head above.
+`CERT.json` SHA-256: `61c4580761a858bf1546f0f754b3731f425581a678db7b653972a97c76022d33`. Both files are byte-identical to the merged `math0` study above (its tree equals the reviewed head `f13f0092`).
