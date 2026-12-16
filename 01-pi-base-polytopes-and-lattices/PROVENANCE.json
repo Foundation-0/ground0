@@ -431,12 +431,54 @@
       "title": "Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations)",
       "topic_folder": "01-pi-base-polytopes-and-lattices",
       "verification_summary": "Lean 4.36.0 pure Init (lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (55/55 jobs, 0 errors, 0 warnings). VerifyAxioms.lean runs a live 1-for-1 #print axioms sweep across all 449 LatticeIsotropy public declarations: 247 axiom-free, 40 [propext], 1 [Quot.sound], and 161 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). verify_lattice_isotropy.py --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (19,625 AST nodes with 0 floats and 0 bare asserts, 14/14 deep negative controls rejected, 5/5 zero-arg pytest groups passing, 16/16 deps/ mirrors SHA-256 verified and excluded from the 449 count). Pinned at open pull-request head Foundation-0/continuum#35 (ec784af154808d1e60025fa59396956e346e78ea); pending merge."
+    },
+    {
+      "author_date_utc": "2026-12-15T23:12:46Z",
+      "committer_date_utc": "2026-12-15T23:12:46Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/LICENSE",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/README.md",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/HaarSphericalDesigns.lean",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/VerifyAxioms.lean",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lake-manifest.json",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lakefile.toml",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lean-toolchain"
+      ],
+      "key_files": [
+        "LICENSE",
+        "studies/haar-spherical-designs/README.md",
+        "studies/haar-spherical-designs/lean/HaarSphericalDesigns.lean",
+        "studies/haar-spherical-designs/lean/VerifyAxioms.lean",
+        "studies/haar-spherical-designs/lean/lake-manifest.json",
+        "studies/haar-spherical-designs/lean/lakefile.toml",
+        "studies/haar-spherical-designs/lean/lean-toolchain"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "The proof checks the algebraic moment formula on explicit vertices. Integration lies outside the formalization. Tier N1 records the formal result without a priority claim.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "52b29b822e1686343e7609341caa39dd9e1227ca",
+      "origin_commit_url": "https://github.com/Foundation-0/math0/commit/52b29b822e1686343e7609341caa39dd9e1227ca",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/math0",
+      "original_published_utc": "2026-12-15T23:12:46Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/haar-spherical-designs",
+      "preservation_tag_url": "https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/haar-spherical-designs",
+      "pull_request_url": null,
+      "slug": "haar-spherical-designs",
+      "summary": "The dyadic Haar identity accounts for all centered energy. On the unit 3-sphere the 24-cell matches moments through degree 5 and fails at 6. The 600-cell matches through degree 11 and fails at 12.",
+      "theorem_count": 123,
+      "title": "Dyadic Haar energy and sharp spherical designs",
+      "topic_folder": "01-pi-base-polytopes-and-lattices",
+      "verification_summary": "All 123 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms."
     }
   ],
-  "entry_count": 10,
+  "entry_count": 11,
   "ledger_repo": "Foundation-0/ground0",
   "schema": "ground0-topic-provenance/1",
-  "theorem_count_total": 907,
+  "theorem_count_total": 1030,
   "topic_folder": "01-pi-base-polytopes-and-lattices",
   "topic_title": "Pi-Base Polytopes and Lattices"
 }

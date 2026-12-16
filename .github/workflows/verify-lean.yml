@@ -88,6 +88,9 @@ jobs:
           - exact-cert-foundations-lean
           - incentre-elastic-all-n-lean
           - gf7-delsarte-sharpness-lean
+          - cross-arch-gauge-intertwiner-lean
+          - haar-spherical-designs-lean
+          - hamming-h34-equitable-partition-lean
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:

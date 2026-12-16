@@ -1,10 +1,10 @@
 # Ground Zero - Master Index
 
-100 verified public entries - 6,043 pure-Init Lean 4.36.0 theorems - 56 originating public repositories.
+103 verified public entries - 6,490 pure-Init Lean 4.36.0 theorems - 56 originating public repositories.
 
 All timestamps are the originating commit's author date in ISO-8601 UTC, which is the first-publication timestamp recorded for the result. Committer dates are preserved separately in the provenance metadata. Every commit link below is a full 40-character SHA.
 
-81 of the 100 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 19 are pinned at open pull-request heads and marked pending merge.
+84 of the 103 entries are anchored on their originating repository's `main` branch (including the first five squash-merged theorem packages); the other 19 are pinned at open pull-request heads and marked pending merge.
 
 ## Chronological index
 
@@ -110,12 +110,15 @@ All timestamps are the originating commit's author date in ISO-8601 UTC, which i
 | `2026-12-02T23:27:14Z` | [Pure-Init non-ergodic belief-simplex regrouping, affine-bias SAE collapse, prefix-KV attention bypass, and periodic harmonic quantization warp (400 pure-Init Lean 4.36.0 declarations) (pending merge)](05-strassen-tensors-open-systems-and-lumpability/README.md#polymer-lean) | [`05`](05-strassen-tensors-open-systems-and-lumpability/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`963f68850683ffd0dfed56f55f84a14731adff23`](https://github.com/Foundation-0/continuum/commit/963f68850683ffd0dfed56f55f84a14731adff23) | [`preserve/ground0/polymer-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/polymer-lean) | `N1` | `Lean4` | pending - pull/38/head |
 | `2026-12-02T23:56:51Z` | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#nimbus-sheaf-lean) | [`06`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`63d879bc9f5f831979c5395be2a6a6c1e9ffd991`](https://github.com/Foundation-0/continuum/commit/63d879bc9f5f831979c5395be2a6a6c1e9ffd991) | [`preserve/ground0/nimbus-sheaf-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/nimbus-sheaf-lean) | `N1` | `Lean4` | pending - pull/39/head |
 | `2026-12-03T00:42:26Z` | [Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#isp-pure-init) | [`06`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`774595ab27b5b74457477d387fa7394bbfe6c49f`](https://github.com/Foundation-0/continuum/commit/774595ab27b5b74457477d387fa7394bbfe6c49f) | [`preserve/ground0/isp-pure-init`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/isp-pure-init) | `N1` | `Lean4` | pending - pull/40/head |
+| `2026-12-13T16:10:26Z` | [Two singleton blocks in equitable partitions of H(3,4)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#hamming-h34-equitable-partition) | [`06`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`1016e868de63e993e8df8ddeacae1fd8064da43a`](https://github.com/Foundation-0/math0/commit/1016e868de63e993e8df8ddeacae1fd8064da43a) | [`preserve/ground0/hamming-h34-equitable-partition`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/hamming-h34-equitable-partition) (not yet created) | `N1` | `Lean4` | main |
+| `2026-12-15T23:12:46Z` | [Dyadic Haar energy and sharp spherical designs](01-pi-base-polytopes-and-lattices/README.md#haar-spherical-designs) | [`01`](01-pi-base-polytopes-and-lattices/README.md) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`52b29b822e1686343e7609341caa39dd9e1227ca`](https://github.com/Foundation-0/math0/commit/52b29b822e1686343e7609341caa39dd9e1227ca) | [`preserve/ground0/haar-spherical-designs`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/haar-spherical-designs) (not yet created) | `N1` | `Lean4` | main |
+| `2026-12-16T00:06:18Z` | [Exact gauge and rotary intertwiners](08-inference-kernels-and-silicon-architectures/README.md#cross-arch-gauge-intertwiner) | [`08`](08-inference-kernels-and-silicon-architectures/README.md) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`fc90dfcade494c94a0f0e2301bb11f20d4207d47`](https://github.com/Foundation-0/continuum/commit/fc90dfcade494c94a0f0e2301bb11f20d4207d47) | [`preserve/ground0/cross-arch-gauge-intertwiner`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/cross-arch-gauge-intertwiner) (not yet created) | `N1` | `Lean4` | main |
 
 ## Topical index
 
 ### 01 - Pi-Base Polytopes and Lattices
 
-Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md) - 10 entries, 907 pure-Init Lean 4.36.0 theorems.
+Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattices/README.md) - 11 entries, 1,030 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -129,6 +132,7 @@ Directory: [`01-pi-base-polytopes-and-lattices`](01-pi-base-polytopes-and-lattic
 | `2026-12-01T10:02:47Z` | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](01-pi-base-polytopes-and-lattices/README.md#pi-packing-covering-dichotomy) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`d02c95b9885e0f3af26aae043f353433c181da2f`](https://github.com/Foundation-0/continuum/commit/d02c95b9885e0f3af26aae043f353433c181da2f) | [`preserve/ground0/pi-packing-covering-dichotomy`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/pi-packing-covering-dichotomy) | `N1` | `Lean4` |
 | `2026-12-02T16:09:06Z` | [Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations) (pending merge)](01-pi-base-polytopes-and-lattices/README.md#coxeter-pi-dichotomy-nonade) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`0994c4c7fe93b0b28c472fd537c94f9ef9f7736c`](https://github.com/Foundation-0/continuum/commit/0994c4c7fe93b0b28c472fd537c94f9ef9f7736c) | [`preserve/ground0/coxeter-pi-dichotomy-nonade`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/coxeter-pi-dichotomy-nonade) | `N1` | `Lean4` |
 | `2026-12-02T17:45:52Z` | [Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations) (pending merge)](01-pi-base-polytopes-and-lattices/README.md#lattice-isotropy-v120-four-design) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`ec784af154808d1e60025fa59396956e346e78ea`](https://github.com/Foundation-0/continuum/commit/ec784af154808d1e60025fa59396956e346e78ea) | [`preserve/ground0/lattice-isotropy-v120-four-design`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/lattice-isotropy-v120-four-design) | `N1` | `Lean4` |
+| `2026-12-15T23:12:46Z` | [Dyadic Haar energy and sharp spherical designs](01-pi-base-polytopes-and-lattices/README.md#haar-spherical-designs) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`52b29b822e1686343e7609341caa39dd9e1227ca`](https://github.com/Foundation-0/math0/commit/52b29b822e1686343e7609341caa39dd9e1227ca) | [`preserve/ground0/haar-spherical-designs`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/haar-spherical-designs) (not yet created) | `N1` | `Lean4` |
 
 ### 02 - Continuum Foundations and Constructive Limits
 
@@ -187,7 +191,7 @@ Directory: [`05-strassen-tensors-open-systems-and-lumpability`](05-strassen-tens
 
 ### 06 - Combinatorics, Quotient LP and Formal Mathematics
 
-Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) - 19 entries, 1,008 pure-Init Lean 4.36.0 theorems.
+Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinatorics-quotient-lp-and-formal-mathematics/README.md) - 20 entries, 1,196 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -210,6 +214,7 @@ Directory: [`06-combinatorics-quotient-lp-and-formal-mathematics`](06-combinator
 | `2026-12-02T16:09:16Z` | [Pure-Init exact positive-rational series-parallel effective resistance and Physarum descent (31 pure-Init Lean 4.36.0 theorems) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#series-parallel-resistance-lean) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`4b6a0cca23e8a88b92fae69f5203f6d035671904`](https://github.com/Foundation-0/math0/commit/4b6a0cca23e8a88b92fae69f5203f6d035671904) | [`preserve/ground0/series-parallel-resistance-lean`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/series-parallel-resistance-lean) | `N1` | `Lean4` |
 | `2026-12-02T23:56:51Z` | [Pure-Init Vieta Bezier-simplex collapse, cellular sheaf Laplacian normality vs. Henrici non-normality, and finite Hodge-Cauchy Weil determinant positivity (435 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#nimbus-sheaf-lean) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`63d879bc9f5f831979c5395be2a6a6c1e9ffd991`](https://github.com/Foundation-0/continuum/commit/63d879bc9f5f831979c5395be2a6a6c1e9ffd991) | [`preserve/ground0/nimbus-sheaf-lean`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/nimbus-sheaf-lean) | `N1` | `Lean4` |
 | `2026-12-03T00:42:26Z` | [Pure-Init constructive invariant-subspace lattice, Krylov/Jordan unichain obstruction, and c_00(Q) unilateral shift theory (542 pure-Init Lean 4.36.0 declarations) (pending merge)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#isp-pure-init) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`774595ab27b5b74457477d387fa7394bbfe6c49f`](https://github.com/Foundation-0/continuum/commit/774595ab27b5b74457477d387fa7394bbfe6c49f) | [`preserve/ground0/isp-pure-init`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/isp-pure-init) | `N1` | `Lean4` |
+| `2026-12-13T16:10:26Z` | [Two singleton blocks in equitable partitions of H(3,4)](06-combinatorics-quotient-lp-and-formal-mathematics/README.md#hamming-h34-equitable-partition) | [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | [`1016e868de63e993e8df8ddeacae1fd8064da43a`](https://github.com/Foundation-0/math0/commit/1016e868de63e993e8df8ddeacae1fd8064da43a) | [`preserve/ground0/hamming-h34-equitable-partition`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/hamming-h34-equitable-partition) (not yet created) | `N1` | `Lean4` |
 
 ### 07 - Hyperspheric Geometry and Quantization
 
@@ -226,7 +231,7 @@ Directory: [`07-hyperspheric-geometry-and-quantization`](07-hyperspheric-geometr
 
 ### 08 - Inference Kernels and Silicon Architectures
 
-Directory: [`08-inference-kernels-and-silicon-architectures`](08-inference-kernels-and-silicon-architectures/README.md) - 12 entries, 152 pure-Init Lean 4.36.0 theorems.
+Directory: [`08-inference-kernels-and-silicon-architectures`](08-inference-kernels-and-silicon-architectures/README.md) - 13 entries, 288 pure-Init Lean 4.36.0 theorems.
 
 | First published (UTC) | Result | Origin repository | Originating commit | Preservation tag | Tier | Oracle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -242,6 +247,7 @@ Directory: [`08-inference-kernels-and-silicon-architectures`](08-inference-kerne
 | `2026-11-28T11:48:08Z` | [Fail-closed tokenizer contracts and 262K CPU-PLE DMA](08-inference-kernels-and-silicon-architectures/README.md#silitok-fail-closed-contracts) | [`Moissanite-Labs/silitok`](https://github.com/Moissanite-Labs/silitok) | [`28753d4af957db3ef771a5ac45272d9d7e56c5ee`](https://github.com/Moissanite-Labs/silitok/commit/28753d4af957db3ef771a5ac45272d9d7e56c5ee) | [`preserve/ground0/silitok-fail-closed-contracts`](https://github.com/Moissanite-Labs/silitok/releases/tag/preserve/ground0/silitok-fail-closed-contracts) | `N1` | `C11` |
 | `2026-11-28T12:00:46Z` | [Moissanite Labs stack reproducibility manifest and DAG planner](08-inference-kernels-and-silicon-architectures/README.md#silistack-reproducibility-dag) | [`Moissanite-Labs/silistack`](https://github.com/Moissanite-Labs/silistack) | [`73b70049564d00f7f6e738a3158a56ddc7077eb1`](https://github.com/Moissanite-Labs/silistack/commit/73b70049564d00f7f6e738a3158a56ddc7077eb1) | [`preserve/ground0/silistack-reproducibility-dag`](https://github.com/Moissanite-Labs/silistack/releases/tag/preserve/ground0/silistack-reproducibility-dag) | `N1` | `methodology` |
 | `2026-12-02T21:41:44Z` | [Pure-Init persistent GPU work-queue safety, bounded EF epoch-drain liveness, 6/6 reachable protocol mutations, and Ampere sm_86 static SASS/PTX auditor (152 pure-Init Lean 4.36.0 declarations) (pending merge)](08-inference-kernels-and-silicon-architectures/README.md#sm86-workqueue-verifier) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`e3486ec1455e4f202a0cbda199dd8d47241e261a`](https://github.com/Foundation-0/continuum/commit/e3486ec1455e4f202a0cbda199dd8d47241e261a) | [`preserve/ground0/sm86-workqueue-verifier`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/sm86-workqueue-verifier) | `N1` | `Lean4` |
+| `2026-12-16T00:06:18Z` | [Exact gauge and rotary intertwiners](08-inference-kernels-and-silicon-architectures/README.md#cross-arch-gauge-intertwiner) | [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | [`fc90dfcade494c94a0f0e2301bb11f20d4207d47`](https://github.com/Foundation-0/continuum/commit/fc90dfcade494c94a0f0e2301bb11f20d4207d47) | [`preserve/ground0/cross-arch-gauge-intertwiner`](https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/cross-arch-gauge-intertwiner) (not yet created) | `N1` | `Lean4` |
 
 ### 09 - Verification Epistemology and Audit Methods
 
@@ -299,7 +305,7 @@ All 56 repositories below were confirmed public (`isPrivate == false`) before be
 | [`Foundation-0/aletheia`](https://github.com/Foundation-0/aletheia) | 1 | 1 |
 | [`Foundation-0/bayt-al-hikma`](https://github.com/Foundation-0/bayt-al-hikma) | 1 | 1 |
 | [`Foundation-0/cave-expedition`](https://github.com/Foundation-0/cave-expedition) | 4 | 4 |
-| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 24 | 24 |
+| [`Foundation-0/continuum`](https://github.com/Foundation-0/continuum) | 25 | 24 |
 | [`Foundation-0/exoplanets-frontier`](https://github.com/Foundation-0/exoplanets-frontier) | 1 | 1 |
 | [`Foundation-0/f0`](https://github.com/Foundation-0/f0) | 1 | 1 |
 | [`Foundation-0/finite-state-proofs`](https://github.com/Foundation-0/finite-state-proofs) | 2 | 1 |
@@ -307,7 +313,7 @@ All 56 repositories below were confirmed public (`isPrivate == false`) before be
 | [`Foundation-0/gfq-codes`](https://github.com/Foundation-0/gfq-codes) | 2 | 1 |
 | [`Foundation-0/gravity`](https://github.com/Foundation-0/gravity) | 1 | 1 |
 | [`Foundation-0/incentre-lattices`](https://github.com/Foundation-0/incentre-lattices) | 4 | 3 |
-| [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | 6 | 6 |
+| [`Foundation-0/math0`](https://github.com/Foundation-0/math0) | 8 | 6 |
 | [`Foundation-0/nhanes-bioimpedance`](https://github.com/Foundation-0/nhanes-bioimpedance) | 1 | 1 |
 | [`Foundation-0/overdue-data`](https://github.com/Foundation-0/overdue-data) | 1 | 1 |
 | [`Foundation-0/permutation-sums`](https://github.com/Foundation-0/permutation-sums) | 1 | 1 |

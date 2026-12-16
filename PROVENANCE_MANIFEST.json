@@ -433,6 +433,48 @@
       "verification_summary": "Lean 4.36.0 pure Init (lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (55/55 jobs, 0 errors, 0 warnings). VerifyAxioms.lean runs a live 1-for-1 #print axioms sweep across all 449 LatticeIsotropy public declarations: 247 axiom-free, 40 [propext], 1 [Quot.sound], and 161 [propext, Quot.sound] (0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms). verify_lattice_isotropy.py --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (19,625 AST nodes with 0 floats and 0 bare asserts, 14/14 deep negative controls rejected, 5/5 zero-arg pytest groups passing, 16/16 deps/ mirrors SHA-256 verified and excluded from the 449 count). Pinned at open pull-request head Foundation-0/continuum#35 (ec784af154808d1e60025fa59396956e346e78ea); pending merge."
     },
     {
+      "author_date_utc": "2026-12-15T23:12:46Z",
+      "committer_date_utc": "2026-12-15T23:12:46Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/LICENSE",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/README.md",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/HaarSphericalDesigns.lean",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/VerifyAxioms.lean",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lake-manifest.json",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lakefile.toml",
+        "https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lean-toolchain"
+      ],
+      "key_files": [
+        "LICENSE",
+        "studies/haar-spherical-designs/README.md",
+        "studies/haar-spherical-designs/lean/HaarSphericalDesigns.lean",
+        "studies/haar-spherical-designs/lean/VerifyAxioms.lean",
+        "studies/haar-spherical-designs/lean/lake-manifest.json",
+        "studies/haar-spherical-designs/lean/lakefile.toml",
+        "studies/haar-spherical-designs/lean/lean-toolchain"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "The proof checks the algebraic moment formula on explicit vertices. Integration lies outside the formalization. Tier N1 records the formal result without a priority claim.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "52b29b822e1686343e7609341caa39dd9e1227ca",
+      "origin_commit_url": "https://github.com/Foundation-0/math0/commit/52b29b822e1686343e7609341caa39dd9e1227ca",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/math0",
+      "original_published_utc": "2026-12-15T23:12:46Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/haar-spherical-designs",
+      "preservation_tag_url": "https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/haar-spherical-designs",
+      "pull_request_url": null,
+      "slug": "haar-spherical-designs",
+      "summary": "The dyadic Haar identity accounts for all centered energy. On the unit 3-sphere the 24-cell matches moments through degree 5 and fails at 6. The 600-cell matches through degree 11 and fails at 12.",
+      "theorem_count": 123,
+      "title": "Dyadic Haar energy and sharp spherical designs",
+      "topic_folder": "01-pi-base-polytopes-and-lattices",
+      "verification_summary": "All 123 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms."
+    },
+    {
       "author_date_utc": "2026-11-21T09:34:12Z",
       "committer_date_utc": "2026-11-21T09:34:12Z",
       "key_file_permalinks": [
@@ -2461,6 +2503,48 @@
       "verification_summary": "Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean runs a live 1-to-1 #print axioms sweep across all 542 public declarations (58 axiom-free, 11 [propext], 7 [Quot.sound], 466 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit via env.constants.fold (906/906 constants, 0 unaudited, 0 unexpected, 0 forbidden) and 31/31 live kernel-pinned milestone type signatures. verify_isp_pure_init.py --standalone --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (3/3 exact-Q scientific oracles, 4/4 R5 scientific controls, 27/27 negative/tamper controls = 31/31, 0 floats, 0 bare asserts). Pinned at open pull-request head Foundation-0/continuum#40 (774595ab27b5b74457477d387fa7394bbfe6c49f); pending merge."
     },
     {
+      "author_date_utc": "2026-12-13T16:10:26Z",
+      "committer_date_utc": "2026-12-13T16:10:26Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/LICENSE",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/HammingH34Equitable.lean",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/README.md",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/VerifyAxioms.lean",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lake-manifest.json",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lakefile.toml",
+        "https://github.com/Foundation-0/math0/blob/1016e868de63e993e8df8ddeacae1fd8064da43a/studies/hamming-h34-equitable-partition/lean-toolchain"
+      ],
+      "key_files": [
+        "LICENSE",
+        "studies/hamming-h34-equitable-partition/HammingH34Equitable.lean",
+        "studies/hamming-h34-equitable-partition/README.md",
+        "studies/hamming-h34-equitable-partition/VerifyAxioms.lean",
+        "studies/hamming-h34-equitable-partition/lake-manifest.json",
+        "studies/hamming-h34-equitable-partition/lakefile.toml",
+        "studies/hamming-h34-equitable-partition/lean-toolchain"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "The obstruction depends on the block sizes. A separate construction gives an equitable partition with 21 blocks and four singletons. Tier N1 records the formal result without a priority claim.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "1016e868de63e993e8df8ddeacae1fd8064da43a",
+      "origin_commit_url": "https://github.com/Foundation-0/math0/commit/1016e868de63e993e8df8ddeacae1fd8064da43a",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/math0",
+      "original_published_utc": "2026-12-13T16:10:26Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/hamming-h34-equitable-partition",
+      "preservation_tag_url": "https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/hamming-h34-equitable-partition",
+      "pull_request_url": null,
+      "slug": "hamming-h34-equitable-partition",
+      "summary": "Two singleton blocks force at least 48 of the 64 vertices into blocks of size divisible by three. The standard genetic code has only 24 such vertices, ruling out every equitable partition with its block sizes.",
+      "theorem_count": 188,
+      "title": "Two singleton blocks in equitable partitions of H(3,4)",
+      "topic_folder": "06-combinatorics-quotient-lp-and-formal-mathematics",
+      "verification_summary": "All 188 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms."
+    },
+    {
       "author_date_utc": "2026-10-18T19:26:45Z",
       "committer_date_utc": "2026-10-18T19:26:45Z",
       "key_file_permalinks": [
@@ -3133,6 +3217,48 @@
       "title": "Pure-Init persistent GPU work-queue safety, bounded EF epoch-drain liveness, 6/6 reachable protocol mutations, and Ampere sm_86 static SASS/PTX auditor (152 pure-Init Lean 4.36.0 declarations)",
       "topic_folder": "08-inference-kernels-and-silicon-architectures",
       "verification_summary": "Lean 4.36.0 pure Init (lean/lake-manifest.json packages: [], zero external requires, zero Mathlib); isolated temporary-directory lake build RC=0 (0 errors, 0 warnings). lean/VerifyAxioms.lean executes a live 1-to-1 #print axioms sweep across all 152 public declarations (31 axiom-free, 91 [propext], 30 [propext, Quot.sound]; 0 Classical.choice, 0 sorryAx, 0 compiler-trust axioms) plus full compiled-environment Lean.collectAxioms audit (423/423 constants, 0 forbidden). sm_86_sass_audit.py --check --test passes byte-identically across python3 -I -B, -I -O -B, and -I -B -W error (23/23 R5 controls, O_NOFOLLOW ancestor-walked I/O, strict JSON, 6/6 broken mutations caught and proved reachable). Pinned at open pull-request head Foundation-0/continuum#36 (e3486ec1455e4f202a0cbda199dd8d47241e261a); pending merge."
+    },
+    {
+      "author_date_utc": "2026-12-16T00:06:18Z",
+      "committer_date_utc": "2026-12-16T00:06:18Z",
+      "key_file_permalinks": [
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/LICENSE",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/README.md",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/CrossArchGaugeIntertwiner.lean",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/VerifyAxioms.lean",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lake-manifest.json",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lakefile.toml",
+        "https://github.com/Foundation-0/continuum/blob/fc90dfcade494c94a0f0e2301bb11f20d4207d47/studies/cross-arch-gauge-intertwiner/lean/lean-toolchain"
+      ],
+      "key_files": [
+        "LICENSE",
+        "studies/cross-arch-gauge-intertwiner/README.md",
+        "studies/cross-arch-gauge-intertwiner/lean/CrossArchGaugeIntertwiner.lean",
+        "studies/cross-arch-gauge-intertwiner/lean/VerifyAxioms.lean",
+        "studies/cross-arch-gauge-intertwiner/lean/lake-manifest.json",
+        "studies/cross-arch-gauge-intertwiner/lean/lakefile.toml",
+        "studies/cross-arch-gauge-intertwiner/lean/lean-toolchain"
+      ],
+      "license": "Apache-2.0",
+      "merge_status": "on-main",
+      "novelty_scope": "The identities use exact arithmetic. The soft-cap bounds concern rational functions before rounding. Tier N1 records the formal result without a priority claim.",
+      "novelty_tier": "N1",
+      "oracle_type": "Lean4",
+      "origin_commit_sha": "fc90dfcade494c94a0f0e2301bb11f20d4207d47",
+      "origin_commit_url": "https://github.com/Foundation-0/continuum/commit/fc90dfcade494c94a0f0e2301bb11f20d4207d47",
+      "origin_ref": "main",
+      "origin_repo": "Foundation-0/continuum",
+      "original_published_utc": "2026-12-16T00:06:18Z",
+      "preservation_label": "preservation-critical",
+      "preservation_tag": "preserve/ground0/cross-arch-gauge-intertwiner",
+      "preservation_tag_url": "https://github.com/Foundation-0/continuum/releases/tag/preserve/ground0/cross-arch-gauge-intertwiner",
+      "pull_request_url": null,
+      "slug": "cross-arch-gauge-intertwiner",
+      "summary": "Positive diagonal rescaling cancels across a ReLU layer when the next matrix applies the inverse scale. Rational planar rotations preserve dot products. The proof also identifies the gain that restores a normalized residual branch.",
+      "theorem_count": 136,
+      "title": "Exact gauge and rotary intertwiners",
+      "topic_folder": "08-inference-kernels-and-silicon-architectures",
+      "verification_summary": "All 136 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms."
     },
     {
       "author_date_utc": "2026-10-11T15:58:33Z",
@@ -3993,18 +4119,18 @@
       "verification_summary": "Records four empirical tomography and cave-shadow falsification arcs alongside exact zero-float Z/Q operators for natural-pattern error feedback. Verified by a CPU-only pure-stdlib offline verifier and receipt."
     }
   ],
-  "entry_count": 100,
-  "generated_at_utc": "2026-12-03T00:42:26Z",
+  "entry_count": 103,
+  "generated_at_utc": "2026-12-16T00:06:18Z",
   "ledger_license": "Apache-2.0",
   "ledger_repo": "Foundation-0/ground0",
   "novelty_tier_counts": {
-    "N1": 87,
+    "N1": 90,
     "N2": 13
   },
   "oracle_type_counts": {
     "C11": 4,
     "CUDA": 5,
-    "Lean4": 41,
+    "Lean4": 44,
     "empirical": 12,
     "exact-Q": 29,
     "methodology": 9
@@ -4076,13 +4202,13 @@
     "siliconcordat/mde"
   ],
   "schema": "ground0-provenance-manifest/1",
-  "theorem_count_total": 6043,
+  "theorem_count_total": 6490,
   "topic_count": 11,
   "topics": [
     {
-      "entry_count": 10,
+      "entry_count": 11,
       "folder": "01-pi-base-polytopes-and-lattices",
-      "theorem_count": 907,
+      "theorem_count": 1030,
       "title": "Pi-Base Polytopes and Lattices"
     },
     {
@@ -4110,9 +4236,9 @@
       "title": "Strassen Tensors, Open Systems and Lumpability"
     },
     {
-      "entry_count": 19,
+      "entry_count": 20,
       "folder": "06-combinatorics-quotient-lp-and-formal-mathematics",
-      "theorem_count": 1008,
+      "theorem_count": 1196,
       "title": "Combinatorics, Quotient LP and Formal Mathematics"
     },
     {
@@ -4122,9 +4248,9 @@
       "title": "Hyperspheric Geometry and Quantization"
     },
     {
-      "entry_count": 12,
+      "entry_count": 13,
       "folder": "08-inference-kernels-and-silicon-architectures",
-      "theorem_count": 152,
+      "theorem_count": 288,
       "title": "Inference Kernels and Silicon Architectures"
     },
     {

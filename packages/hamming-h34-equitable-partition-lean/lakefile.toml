@@ -1,0 +1,10 @@
+name = "HammingH34Equitable"
+version = "0.1.0"
+defaultTargets = ["HammingH34Equitable", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "HammingH34Equitable"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "VerifyAxioms"

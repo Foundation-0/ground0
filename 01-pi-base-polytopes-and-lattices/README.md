@@ -1,12 +1,12 @@
 # Pi-Base Polytopes and Lattices
 
-> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 10 verified public entries.
+> Topic `01-pi-base-polytopes-and-lattices` of [Ground Zero](https://github.com/Foundation-0/ground0). 11 verified public entries.
 
 Exact packing, rigidity and access-geometry results for polytopes, contact frameworks and lattice constructions, each pinned to a replayable certificate.
 
-Every result below is published in its own originating public repository. Ground Zero stores no copy of the research; it records the exact commit that first published it and the preservation tag that pins that commit permanently.
+Every result below is published in its own originating public repository. Ground Zero records the originating commit and links to a local package when one is available.
 
-**Pure-Init Lean 4.36.0 theorems in this topic: 907.**
+**Pure-Init Lean 4.36.0 theorems in this topic: 1,030.**
 
 ## Contents
 
@@ -22,6 +22,7 @@ Every result below is published in its own originating public repository. Ground
 | 8 | [Packing-versus-covering pi-rationality dichotomy (203 pure-Init Lean 4.36.0 theorems)](#pi-packing-covering-dichotomy) | `2026-12-01T10:02:47Z` | `N1` | `Lean4` |
 | 9 | [Unconditional constructive-real upgrade of pi-packing-covering-dichotomy and complete non-ADE finite Coxeter classification (255 pure-Init Lean 4.36.0 declarations)](#coxeter-pi-dichotomy-nonade) (pending merge) | `2026-12-02T16:09:06Z` | `N1` | `Lean4` |
 | 10 | [Pure-Init Z[phi,sqrt(2)] 4D V120/V600/V720 geometry, Cauchy-Born Zener 4-design isotropy, H4 chamber covering, and Chebyshev obstructions (449 pure-Init Lean 4.36.0 declarations)](#lattice-isotropy-v120-four-design) (pending merge) | `2026-12-02T17:45:52Z` | `N1` | `Lean4` |
+| 11 | [Dyadic Haar energy and sharp spherical designs](#haar-spherical-designs) | `2026-12-15T23:12:46Z` | `N1` | `Lean4` |
 
 ---
 
@@ -343,9 +344,36 @@ Every result below is published in its own originating public repository. Ground
 - [`packages/lattice-isotropy-upgrade/verify_lattice_isotropy.py`](https://github.com/Foundation-0/continuum/blob/ec784af154808d1e60025fa59396956e346e78ea/packages/lattice-isotropy-upgrade/verify_lattice_isotropy.py)
 
 ---
-Machine-readable metadata for every entry above: [`PROVENANCE.json`](PROVENANCE.json).
 
-Back to the [master index](../INDEX.md).
+<a id="haar-spherical-designs"></a>
+## Dyadic Haar energy and sharp spherical designs
+
+- **Slug:** `haar-spherical-designs`
+- **Original Published Date & Time (ISO-8601 UTC):** `2026-12-15T23:12:46Z`
+- **Author date (UTC):** `2026-12-15T23:12:46Z` &nbsp;|&nbsp; **Committer date (UTC):** `2026-12-15T23:12:46Z`
+- **Originating commit:** [`52b29b822e1686343e7609341caa39dd9e1227ca`](https://github.com/Foundation-0/math0/commit/52b29b822e1686343e7609341caa39dd9e1227ca)
+- **Preservation tag:** [`preserve/ground0/haar-spherical-designs`](https://github.com/Foundation-0/math0/releases/tag/preserve/ground0/haar-spherical-designs) (not yet created)
+- **Preservation label:** `preservation-critical` (`#B60205`)
+- **Origin repository:** [`Foundation-0/math0`](https://github.com/Foundation-0/math0) (public)
+- **Publication state:** published on `main`
+- **Originating license (SPDX):** `Apache-2.0`
+- **Novelty tier:** `N1` &nbsp;|&nbsp; **Oracle:** `Lean4`
+
+**Discovery.** The dyadic Haar identity accounts for all centered energy. On the unit 3-sphere the 24-cell matches moments through degree 5 and fails at 6. The 600-cell matches through degree 11 and fails at 12.
+
+**Verification.** All 123 public theorems have empty axiom sets (`[]`). Lean 4.36.0 imports only Init. Fresh kernel replay covers the proof module and VerifyAxioms. [Hosted package](../packages/haar-spherical-designs-lean/README.md).
+
+**Law-4 novelty and scope.** The proof checks the algebraic moment formula on explicit vertices. Integration lies outside the formalization. Tier N1 records the formal result without a priority claim.
+
+**Key files at the originating commit.**
+
+- [`LICENSE`](https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/LICENSE)
+- [`studies/haar-spherical-designs/README.md`](https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/README.md)
+- [`studies/haar-spherical-designs/lean/HaarSphericalDesigns.lean`](https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/HaarSphericalDesigns.lean)
+- [`studies/haar-spherical-designs/lean/VerifyAxioms.lean`](https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/VerifyAxioms.lean)
+- [`studies/haar-spherical-designs/lean/lake-manifest.json`](https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lake-manifest.json)
+- [`studies/haar-spherical-designs/lean/lakefile.toml`](https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lakefile.toml)
+- [`studies/haar-spherical-designs/lean/lean-toolchain`](https://github.com/Foundation-0/math0/blob/52b29b822e1686343e7609341caa39dd9e1227ca/studies/haar-spherical-designs/lean/lean-toolchain)
 
 ---
 

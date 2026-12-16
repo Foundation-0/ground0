@@ -1,0 +1,8 @@
+name = "haar-spherical-designs"
+defaultTargets = ["HaarSphericalDesigns", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "HaarSphericalDesigns"
+
+[[lean_lib]]
+name = "VerifyAxioms"
