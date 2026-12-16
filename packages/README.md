@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Pure-`Init` Lean `4.36.0` Theorem Packages
 
-Thirty-seven standalone Lean `4.36.0` packages (`60` proof modules, `8,063` public theorems plus `91` `private` internal helper theorems across `BF16BitPack`, `gauge-quotient-weightspace-lean`, `incentre-elastic-all-n-lean`, and `gf7-delsarte-sharpness-lean`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) audited under `Foundation-0/ground0` static purity and axiom-manifest parity (`71/71` `leanchecker --fresh` CI passes across the 32 baseline packages; the newly accrued packages carry `leanchecker --fresh` passes and are wired into CI matrix replay).
+Thirty-eight standalone Lean `4.36.0` packages (`64` proof modules, `8,193` public theorems plus `91` `private` internal helper theorems across `BF16BitPack`, `gauge-quotient-weightspace-lean`, `incentre-elastic-all-n-lean`, and `gf7-delsarte-sharpness-lean`, `packages = []`, zero Mathlib, zero `Classical.choice`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`) audited under `Foundation-0/ground0` static purity and axiom-manifest parity (`71/71` `leanchecker --fresh` CI passes across the 32 baseline packages; the newly accrued packages carry `leanchecker --fresh` passes and are wired into CI matrix replay).
 
-Across all `8,063` public theorems, `7,279` depend on no axioms at all (`[]`), `212` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `567` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
+Across all `8,193` public theorems, `7,289` depend on no axioms at all (`[]`), `257` depend only on `[propext]`, `5` depend only on `[Quot.sound]`, and `642` depend on `[propext, Quot.sound]`, with `0` disallowed axioms. Every package directory carries its own `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `VerifyAxioms.lean`, `axioms_manifest.txt`, `LICENSE`, and `README.md` stating exact scope boundaries and linking upstream pull requests where the same package also lives in a sibling public repository.
 
 ## Package Inventory
 
@@ -46,6 +46,7 @@ Across all `8,063` public theorems, `7,279` depend on no axioms at all (`[]`), `
 | [`exact-cert-foundations-lean`](exact-cert-foundations-lean/README.md) | `SymplecticCore`, `UltrametricCore`, `TransportCouplingCore`, `ContextualityInfoCore`, `AttentionMonoidCore` | `400` | `400 []` | Symplectic integration, polynomial Hensel lifting, optimal transport and residual sampling, parity and χ² contraction, tiled attention and sharp eviction bounds | — |
 | [`incentre-elastic-all-n-lean`](incentre-elastic-all-n-lean/README.md) | `IncentreElasticAllN` | `71` *(+13 priv)* | `71 []` | All-dimension $n \ge 2$ multi-stiffness bridged cross-polytope elasticity: affine Cauchy equality, internal relaxation eliminating geometric $t$ and zeroing $C_{44}^{\mathrm{rel}}$, Schur-complement SOS lower bound & attainment, two-stiffness anisotropy ratio, and signless-Laplacian $K_n$ shear dichotomy ($C' = 0 \iff n = 2$) | [`Foundation-0/incentre-lattices#118`](https://github.com/Foundation-0/incentre-lattices/pull/118) |
 | [`gf7-delsarte-sharpness-lean`](gf7-delsarte-sharpness-lean/README.md) | `GF7DelsarteSharpness` | `44` *(+13 priv)* | `44 []` | Universal discrete Fubini & Delsarte LP weak duality/impossibility wall, exact zero-duality-gap exclusion of `GF(7) [55, 10, 40]`, degree-55 sharpness wall $M_{\mathrm{LP}}(55, 7, 39) = 889630678664/277 > 7^{11}$, exact $49\times$ puncturing identity at $n = 53$, and companion `[56,10,41]`/`[56,11,40]`/`[57,11,41]` exclusions | [`Foundation-0/gfq-codes#21`](https://github.com/Foundation-0/gfq-codes/pull/21) |
+| [`frontier-math-certificates-lean`](frontier-math-certificates-lean/README.md) | `KissingDelsarteCert`, `BilinearMatMulCert`, `FarkasPrunerCert`, `ErdosStrausReductionCert` (`4`) | `130` | `10 []`, `45 [propext]`, `75 [propext, Quot.sound]` | Exact Delsarte–Gegenbauer kissing-number atlas ($d \in \{3..16, 24\}$, sharp $E_8$ `240` & Leech `196,560`), carry-free radix-64 $\mathbb{F}_2/\mathbb{Z}$ bilinear matrix-multiplication tensor verification (`9,513` entries incl. $\langle 4,4,4\rangle \le 47$), exact integer Farkas subtree soundness, and universal Erdős–Straus `834/840` mod-840 reduction + top-5 prime witnesses below $10^8$ | [`theorems/frontier-math-certificates/`](../theorems/frontier-math-certificates/README.md) |
 
 ## Verification
 
@@ -55,10 +56,6 @@ for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
   PYTHONDONTWRITEBYTECODE=1 python3 $flags scripts/verify_lean_packages.py
 done
 
-<<<<<<< HEAD
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 36 packages:
-=======
-# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 35 packages:
->>>>>>> origin/main
+# Full isolated lake build + VerifyAxioms + leanchecker --fresh across all 38 packages:
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B scripts/verify_lean_packages.py --build --jobs 1
 ```

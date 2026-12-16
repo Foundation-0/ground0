@@ -1,0 +1,75 @@
+{
+  "schema": "frontier-wave2-shard-manifest-v1",
+  "execution_mode": "dry_run_only_wave1",
+  "cloud_spend_usd_wave1": 0,
+  "target_backends": ["daytona-cpu-shard", "baseten-worker-shard"],
+  "verification_gate": "Every candidate emitted by a remote shard MUST pass local zero-float C11, exact Q Python, and Pure-Init Lean 4.36.0 + leanchecker --fresh replay before acceptance.",
+  "campaigns": [
+    {
+      "campaign_id": "kissing_higher_deg_d17_23",
+      "pillar": "A",
+      "description": "High-degree exact rational Delsarte LP + SDP rationalization sweeps across d in {17..23} (extending the d=3..16, 24 exact atlas).",
+      "num_shards": 7,
+      "shards": [
+        {"shard_id": 0, "dim": 17, "min_deg": 12, "max_deg": 20},
+        {"shard_id": 1, "dim": 18, "min_deg": 12, "max_deg": 20},
+        {"shard_id": 2, "dim": 19, "min_deg": 12, "max_deg": 20},
+        {"shard_id": 3, "dim": 20, "min_deg": 12, "max_deg": 20},
+        {"shard_id": 4, "dim": 21, "min_deg": 12, "max_deg": 20},
+        {"shard_id": 5, "dim": 22, "min_deg": 12, "max_deg": 20},
+        {"shard_id": 6, "dim": 23, "min_deg": 12, "max_deg": 20}
+      ],
+      "max_wall_sec_per_shard": 600,
+      "max_mem_mib_per_shard": 2048
+    },
+    {
+      "campaign_id": "flip_graph_444_455_f2",
+      "pillar": "B",
+      "description": "Parallel seed-sharded GF(2) flip-graph search targeting <4,4,4> <= 46, <3,4,4> <= 38, and <4,5,5> rank reductions.",
+      "num_shards": 8,
+      "shards": [
+        {"shard_id": 0, "format": [4, 4, 4], "seed_start": 10000, "seed_end": 10999, "target_rank": 46},
+        {"shard_id": 1, "format": [4, 4, 4], "seed_start": 11000, "seed_end": 11999, "target_rank": 46},
+        {"shard_id": 2, "format": [4, 4, 4], "seed_start": 12000, "seed_end": 12999, "target_rank": 46},
+        {"shard_id": 3, "format": [4, 4, 4], "seed_start": 13000, "seed_end": 13999, "target_rank": 46},
+        {"shard_id": 4, "format": [3, 4, 4], "seed_start": 20000, "seed_end": 20999, "target_rank": 38},
+        {"shard_id": 5, "format": [3, 4, 4], "seed_start": 21000, "seed_end": 21999, "target_rank": 38},
+        {"shard_id": 6, "format": [4, 5, 5], "seed_start": 30000, "seed_end": 30999, "target_rank": 74},
+        {"shard_id": 7, "format": [4, 5, 5], "seed_start": 31000, "seed_end": 31999, "target_rank": 74}
+      ],
+      "max_wall_sec_per_shard": 1800,
+      "max_mem_mib_per_shard": 512
+    },
+    {
+      "campaign_id": "farkas_bnb_subtree_shards",
+      "pillar": "B",
+      "description": "Depth-4 prefix-sharded exact rational Farkas B&B proof trees across hard 0/1 packing families.",
+      "num_shards": 16,
+      "prefix_depth": 4,
+      "max_wall_sec_per_shard": 900,
+      "max_mem_mib_per_shard": 1024
+    },
+    {
+      "campaign_id": "erdos_straus_1e8_to_1e10",
+      "pillar": "C",
+      "description": "Disjoint segmented prime-range shards checking the 6 open mod-840 residue classes on (10^8, 10^10] with exact __uint128_t witnesses.",
+      "range_start": 100000001,
+      "range_end": 10000000000,
+      "num_shards": 10,
+      "shards": [
+        {"shard_id": 0, "lo": 100000001, "hi": 1090000000},
+        {"shard_id": 1, "lo": 1090000001, "hi": 2080000000},
+        {"shard_id": 2, "lo": 2080000001, "hi": 3070000000},
+        {"shard_id": 3, "lo": 3070000001, "hi": 4060000000},
+        {"shard_id": 4, "lo": 4060000001, "hi": 5050000000},
+        {"shard_id": 5, "lo": 5050000001, "hi": 6040000000},
+        {"shard_id": 6, "lo": 6040000001, "hi": 7030000000},
+        {"shard_id": 7, "lo": 7030000001, "hi": 8020000000},
+        {"shard_id": 8, "lo": 8020000001, "hi": 9010000000},
+        {"shard_id": 9, "lo": 9010000001, "hi": 10000000000}
+      ],
+      "max_wall_sec_per_shard": 300,
+      "max_mem_mib_per_shard": 512
+    }
+  ]
+}
