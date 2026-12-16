@@ -24,8 +24,12 @@ project:
     sharpness of both threshold hypotheses n ≥ 8 and t ≥ 3 at n = 4 = 2² via M(4) = 8 and an
     explicit 5 × 4 packed frame admitting no Barba completion under any row switching despite
     HasBarba 4; and (7) a general conference-matrix / affine-plane realisation family at
-    n = 2 q (q + 1) (sharp for all q ≥ 2) instantiated constructively to certify M(n) = n + 1
-    at n ∈ {12, 24, 112, 264, 760}. All proofs live inside integer matrix arithmetic; the
+    n = 2 q (q + 1), which formalises A. E. Brouwer's 1983 construction (deleting one column of
+    his Barba matrix of order 2 q (q + 1) + 1 gives the packed frame) and is sharp for q ≥ 2
+    whenever its hypotheses hold, instantiated at n ∈ {24, 112, 264, 760}; M(12) = 13 is a
+    separate kernel-checked witness from the cyclic projective plane of order 3, since the
+    hypotheses fail at q = 2. Items (1)-(6) are this package's contribution; (7) is Brouwer's
+    construction, formalised. All proofs live inside integer matrix arithmetic; the
     informal translation to self-complementary binary codes A(n, n/2 - 1), Barba's real
     determinant inequality, and the rational two-point Krawtchouk LP comparison lie outside the
     Lean proofs (stated precisely in README.md and checked in exact arithmetic in verification/).
@@ -58,8 +62,10 @@ sources:
       parity/column-Gram/score rigidity, exact two-sign uniqueness, the odd-square obstruction
       2 n + 1 = r², the equivalence M(n) = n + 1 ↔ HasBarba n, the dyadic extremal theorem
       M(2^t) = 2^t (t ≥ 3), boundary sharpness at n = 4 (M(4) = 8 and a non-completable 5 × 4
-      frame despite HasBarba 4), and the conference-matrix / affine-plane realisation family
-      with witnesses at n ∈ {12, 24, 112, 264, 760}. No claim of mathematical priority beyond
+      frame despite HasBarba 4), and the separate witness M(12) = 13. The conference-matrix /
+      affine-plane realisation design_realizes and its witnesses at n ∈ {24, 112, 264, 760} are
+      a formalisation of Brouwer's 1983 construction (recorded as a separate source below), not
+      an original contribution. No claim of mathematical priority beyond
       this formal presentation is made without an exhaustive literature review.
   - title: "Intorno al teorema di Hadamard sui determinanti a valore massimo"
     authors:
@@ -94,11 +100,20 @@ sources:
     id: "Mathematisch Centrum Report ZW 202/83 (1983)"
     type: "paper"
     location: "Mathematisch Centrum, Amsterdam, Report ZW 202/83 (1983)"
-    relationship: "background"
+    relationship: "formalizes"
     author_endorsement: "not-contacted"
     note: >-
-      Classical construction of symmetric designs / Barba matrices at order 2 q (q + 1) + 1
-      from conference matrices and affine planes.
+      Substantive source for BarbaDyadic.design_realizes and sharp_24, sharp_112, sharp_264,
+      sharp_760. Brouwer builds symmetric designs, equivalently Barba matrices, of order
+      2 q (q + 1) + 1 from a conference matrix of order q + 1 and an affine plane of order q;
+      deleting one column gives the (2 q (q + 1) + 1) × 2 q (q + 1) packed frame that
+      design_realizes outputs. Its hypotheses encode his inputs: hc_* make C a conference matrix,
+      hw_* give the (q + 1) × q sign core W with distinct-row inner products -1 and row sums 1,
+      and hl_* make L a labelling of the q² affine points by q + 1 parallel classes with any two
+      points sharing exactly one class. Sharpness comes from BarbaDyadic.upper, not from the
+      construction. The completion, rigidity, uniqueness, odd-square, dyadic and n = 4 boundary
+      theorems do not depend on Brouwer. sharp_12 is not an instance: at q = 2 two length-2
+      sign rows have even inner product, never -1.
   - title: "Thoughts on inverse orthogonal matrices, simultaneous sign-successions, and tessellated pavements in two or more colours, with applications to Newton's rule, ornamental tile-work, and the theory of numbers"
     authors:
       - "J. J. Sylvester"
@@ -237,15 +252,30 @@ status:
 automation:
   methods:
     - method: "agent"
+      models:
+        - "gpt-6.3-astra"
+      framework: "OpenAI Codex CLI"
       tool_setup: >-
-        Automated mathematical proof engineering, pure-Init zero-axiom Lean 4.36.0
-        formalisation, pre-submission audit, and kernel/axiom verification conducted under the
-        direction of the human author.
+        Original development: the mathematical arguments and the Lean proofs (BarbaFrame and
+        CoreInit modules) were produced together in Codex sessions directed by the human
+        author. The arguments were not supplied to Codex in finished form.
+    - method: "agent"
+      framework: "Mistral Vibe"
+      tool_setup: >-
+        Port to Lean v4.36.0 modules and Palomar packaging: Challenge.lean, the Bridge layer,
+        the strengthened sharp_four and boundary_obstruction, and verification scripts.
+    - method: "agent"
+      framework: "Gemini (Antigravity CLI)"
+      tool_setup: "Repository descriptions and pre-submission audits."
+    - method: "agent"
+      models:
+        - "claude-opus-5-5"
+      framework: "Claude Code"
+      tool_setup: "README and metadata revisions answering the Palomar editorial review."
   notes: >-
-    Automated tools assisted with formal proof construction, zero-axiom constructive bridging,
-    sharpness strengthening, and pre-submission verification. Ahraz Arifuddin directed the
-    research, verified all theorem statements and scope boundaries, and assumes sole human
-    authorship and maintenance responsibility.
+    Ahraz Arifuddin chose the problem, directed the research and its scope, reviewed every
+    statement and result, and is the sole human author and maintainer. Correctness rests on the
+    Lean kernel and the independent checkers, not on any of the AI systems listed.
 
 fidelity:
   divergences: >-
@@ -341,11 +371,11 @@ alignment:
       lean: "BarbaDyadic.boundary_obstruction"
       module: "Solution"
       status: "proved"
-    - source: "Theorem 12: General conference-matrix / affine-plane realisation at n = 2 q (q + 1), sharp for all q ≥ 2."
+    - source: "Theorem 12: Brouwer's conference-matrix / affine-plane realisation at n = 2 q (q + 1) (formalised, not new), sharp for q ≥ 2 whenever its hypotheses hold."
       lean: "BarbaDyadic.design_realizes"
       module: "Solution"
       status: "proved"
-    - source: "Theorem 13: Certified extremal witness M(12) = 13 (q = 2)."
+    - source: "Theorem 13: Separate certified witness M(12) = 13 from the cyclic projective plane of order 3; not an instance of design_realizes, whose hypothesis hw_gram fails at q = 2."
       lean: "BarbaDyadic.sharp_12"
       module: "Solution"
       status: "proved"
