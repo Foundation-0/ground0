@@ -1,0 +1,833 @@
+{
+  "schema_version": "popper_escalation_v1",
+  "source_repo": "https://github.com/Foundation-0/f0",
+  "source_study_path": "studies/popper-machine/results/survivors_queue.json",
+  "lean_public_theorem_counts": {
+    "KissingD17To23": 25,
+    "PopperSurvivors": 56,
+    "total": 81
+  },
+  "proved_universal_survivors": [
+    {
+      "popper_ids": [
+        "sym_0004"
+      ],
+      "domain": "sym2_pd",
+      "statement": "tr^2 >= 4 * det",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym2_tr_sq_ge_four_det"
+    },
+    {
+      "popper_ids": [
+        "sym_0011"
+      ],
+      "domain": "sym2_pd",
+      "statement": "frob2 >= tr^2 / 2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym2_frob2_ge_half_tr_sq"
+    },
+    {
+      "popper_ids": [
+        "sym_0020"
+      ],
+      "domain": "sym2_pd",
+      "statement": "frob2 <= tr^2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym2_frob2_le_tr_sq"
+    },
+    {
+      "popper_ids": [
+        "sym_0025"
+      ],
+      "domain": "sym2_pd",
+      "statement": "frob2 >= 2 * det",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym2_frob2_ge_two_det"
+    },
+    {
+      "popper_ids": [
+        "sym_0033",
+        "sym_0039",
+        "sym_0088"
+      ],
+      "domain": "sym2_pd",
+      "statement": "tr*tr_inv >= 4, inv_diag_sum*tr >= 4, inv_diag_sum <= tr_inv",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym2_tr_inv_and_diag_bounds"
+    },
+    {
+      "popper_ids": [
+        "sym_0045",
+        "sym_0051"
+      ],
+      "domain": "sym2_pd",
+      "statement": "schur * diag_min <= det <= schur * diag_max",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym2_schur_diag_sandwich"
+    },
+    {
+      "popper_ids": [
+        "sym_0064"
+      ],
+      "domain": "sym2_pd",
+      "statement": "gersh_max < 5 * tr / 4",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym2_gersh_max_lt_five_fourths_tr"
+    },
+    {
+      "popper_ids": [
+        "sym_0100"
+      ],
+      "domain": "sym3_pd",
+      "statement": "tr^2 >= 3 * e2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym3_tr_sq_ge_three_e2"
+    },
+    {
+      "popper_ids": [
+        "sym_0208"
+      ],
+      "domain": "sym3_pd",
+      "statement": "schur_tr^2 >= 4 * schur_det",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym3_schur_tr_sq_ge_four_schur_det"
+    },
+    {
+      "popper_ids": [
+        "sym_0145"
+      ],
+      "domain": "sym3_pd",
+      "statement": "det <= diag_prod (Hadamard)",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym3_hadamard_det_le_diag_prod"
+    },
+    {
+      "popper_ids": [
+        "sym_0115"
+      ],
+      "domain": "sym3_pd",
+      "statement": "tr^3 >= 27 * det",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym3_tr_cube_ge_27_det"
+    },
+    {
+      "popper_ids": [
+        "sym_0107"
+      ],
+      "domain": "sym3_pd",
+      "statement": "e2^2 >= 3 * tr * det (via adjugate)",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym3_e2_sq_ge_3_tr_det"
+    },
+    {
+      "popper_ids": [
+        "sym_0150"
+      ],
+      "domain": "sym3_pd",
+      "statement": "tr * tr_inv >= 9",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym3_tr_mul_e2_ge_9_det"
+    },
+    {
+      "popper_ids": [
+        "sym_0121"
+      ],
+      "domain": "sym3_pd",
+      "statement": "e2^3 >= 27 * det^2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym3_e2_cube_ge_27_det_sq"
+    },
+    {
+      "popper_ids": [
+        "sym_0204"
+      ],
+      "domain": "sym3_pd",
+      "statement": "gersh_max < 3 * tr / 2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sym3_gersh_max_lt_three_halves_tr"
+    },
+    {
+      "popper_ids": [
+        "sym_0239",
+        "sym_0249",
+        "sym_0233"
+      ],
+      "domain": "m_matrix_3x3",
+      "statement": "tr >= 3*r, schur1 >= r, det >= r^3, Ostrowski A^{-1} >= 0",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.mmat3_margin_and_ostrowski"
+    },
+    {
+      "popper_ids": [
+        "sym_1525"
+      ],
+      "domain": "m_matrix_3x3",
+      "statement": "off_abs_sum^2 <= 2 * off_frob2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.mmat3_off_abs_sum_sq_le_two_off_frob2"
+    },
+    {
+      "popper_ids": [
+        "sym_0297",
+        "sym_0352"
+      ],
+      "domain": "kuramoto_3cycle_pos+indef",
+      "statement": "w_sum^2 >= 3 * lred_det",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.kuramoto_wsum_sq_ge_three_lred_det"
+    },
+    {
+      "popper_ids": [
+        "sym_0292",
+        "sym_0348"
+      ],
+      "domain": "kuramoto_3cycle_pos+indef",
+      "statement": "lap_tr^2 >= 4 * lap_e2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.kuramoto_lap_tr_sq_ge_four_lap_e2"
+    },
+    {
+      "popper_ids": [
+        "sym_0286"
+      ],
+      "domain": "kuramoto_3cycle_pos+indef",
+      "statement": "lred_tr^2 >= 4 * lred_det",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.kuramoto_lred_tr_sq_ge_four_lred_det"
+    },
+    {
+      "popper_ids": [
+        "sym_0313"
+      ],
+      "domain": "kuramoto_3cycle_pos",
+      "statement": "lred_det^3 >= 27 * (w12*w23*w31)^2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.kuramoto_lred_det_cube_ge_27_prod_sq"
+    },
+    {
+      "popper_ids": [
+        "sym_0317"
+      ],
+      "domain": "kuramoto_3cycle_pos",
+      "statement": "kron_num <= 3/2 * kron_den * w_max",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.kuramoto_kron_le_three_halves_wmax"
+    },
+    {
+      "popper_ids": [
+        "sym_0388"
+      ],
+      "domain": "kuramoto_3cycle_indef",
+      "statement": "w_min + 2 * w_max > 0",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.kuramoto_indef_wmin_plus_two_wmax_pos"
+    },
+    {
+      "popper_ids": [
+        "sym_0396"
+      ],
+      "domain": "fwht_general_n",
+      "statement": "x_l1^2 <= n * x_l2sq",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.list_cauchy_schwarz_l1"
+    },
+    {
+      "popper_ids": [
+        "sym_1554"
+      ],
+      "domain": "fwht_general_n",
+      "statement": "n * x_l4 >= x_l2sq^2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.list_cauchy_schwarz_l4"
+    },
+    {
+      "popper_ids": [
+        "sym_0445"
+      ],
+      "domain": "fwht_general_n",
+      "statement": "kurt_x <= crest_x_sq",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.list_l4_le_linf_sq_l2sq"
+    },
+    {
+      "popper_ids": [
+        "sym_2053",
+        "sym_0810"
+      ],
+      "domain": "fwht_general_n_mc",
+      "statement": "crest_x_sq <= n - 1 (mean-centered)",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.list_mc_crest_bound"
+    },
+    {
+      "popper_ids": [
+        "sym_0441"
+      ],
+      "domain": "fwht_h4",
+      "statement": "crest_x_sq + crest_y_sq <= 6",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.fwht4_crest_sum_le_six"
+    },
+    {
+      "popper_ids": [
+        "sym_2090",
+        "sym_0499",
+        "sym_0630",
+        "sym_0761",
+        "sym_0892",
+        "sym_0487",
+        "sym_0619",
+        "sym_0751"
+      ],
+      "domain": "fwht_general_n",
+      "statement": "196*q4_rel_mse <= ((n-1)/n)*crest^2 and q4_rel_mse <= (n-1)/(195+n)",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.q4_general_n_master"
+    },
+    {
+      "popper_ids": [
+        "sym_2150_repaired",
+        "sym_0888_repaired",
+        "external_llm_a_033_repaired"
+      ],
+      "domain": "fwht_general_n_mc",
+      "statement": "196*q4_rel_mse_y <= ((n-2)/n)*crest_y^2 and q4_rel_mse_y <= (n-2)/(194+n)",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.q4_zero_dc_sharp_master"
+    },
+    {
+      "popper_ids": [
+        "sym_1062"
+      ],
+      "domain": "nat_ge_2",
+      "statement": "4 * es_min_x > n and constructive 4/n for all n % 4 != 1",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.erdos_straus_four_x_gt_n"
+    },
+    {
+      "popper_ids": [
+        "external_llm_a_104",
+        "sym_0923"
+      ],
+      "domain": "nat_ge_2",
+      "statement": "phi(n) * sigma(n) < n^2 for all n >= 2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.factored_phi_mul_sigma_lt_sq"
+    },
+    {
+      "popper_ids": [
+        "sym_0934"
+      ],
+      "domain": "nat_ge_2",
+      "statement": "phi(n) + sigma(n) >= 2 * n for all n >= 2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.factored_phi_add_sigma_ge_two_n"
+    },
+    {
+      "popper_ids": [
+        "sym_1163",
+        "sym_1155",
+        "sym_1168"
+      ],
+      "domain": "sidon_set",
+      "statement": "k*(k-1) <= 2*span, k^2 <= 4*span, 2*sumset_size <= 3*(span+1)",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sidon_erdos_turan_bounds"
+    },
+    {
+      "popper_ids": [
+        "sym_1179",
+        "sym_1184"
+      ],
+      "domain": "sidon_set",
+      "statement": "gap_min*(k-1) <= span <= gap_max*(k-1)",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.sidon_gap_sandwich"
+    },
+    {
+      "popper_ids": [
+        "sym_1303"
+      ],
+      "domain": "f2_linear_code",
+      "statement": "2 * sum_wt = nz_cols * 2^k >= nz_cols * a_d",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.f2_plotkin_bound_sym_1303"
+    },
+    {
+      "popper_ids": [
+        "sym_1264_repaired",
+        "sym_2565_repaired"
+      ],
+      "domain": "f2_linear_code",
+      "statement": "For n >= 2: 2*(k+d) <= 3*n and 2*k*d <= n^2",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.f2_singleton_repaired_n_ge_2"
+    },
+    {
+      "popper_ids": [
+        "sym_1331",
+        "sym_1340",
+        "sym_2634",
+        "sym_1388"
+      ],
+      "domain": "f2_css_code",
+      "statement": "k+2d <= n+2, 4*dx*dz <= n^2 (Binary CSS Strict Singleton), (1-degen)*d <= stab_min",
+      "lean_theorem": "PopperLeanKissing.PopperSurvivors.css_singleton_and_degen_corollaries"
+    }
+  ],
+  "refuted_empirical_survivors": [
+    {
+      "id": "ref_fwht_spike_q4",
+      "refuted_popper_ids": [
+        "sym_2150",
+        "sym_0888",
+        "external_llm_a_033"
+      ],
+      "domains": [
+        "fwht_h16_mc",
+        "fwht_h16"
+      ],
+      "escape_class": "inside_original_box_adversarial_corner",
+      "witness_type": "fwht16_mc",
+      "x": [
+        14,
+        -7,
+        6,
+        -7,
+        6,
+        -7,
+        6,
+        -7,
+        6,
+        -7,
+        6,
+        -7,
+        6,
+        -7,
+        6,
+        -7
+      ],
+      "expected_y": [
+        0,
+        112,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "exact_ratios": {
+        "q4_rel_mse_y": "1/15",
+        "196_q4_rel_mse_y": "196/15",
+        "crest_y_sq": "224/15",
+        "three_quarters_crest_y_sq": "56/5",
+        "ratio_196_mse_over_crest": "7/8"
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_2150_sym_0888_external_llm_a_033",
+      "exact_repair": "q4_zero_dc_sharp_master: 196*q4_rel_mse_y <= ((n-2)/n)*crest_y_sq (7/8 at n=16) and q4_rel_mse_y <= (n-2)/(194+n) (1/15 at n=16)."
+    },
+    {
+      "id": "ref_fwht_selfdual_crest",
+      "refuted_popper_ids": [
+        "sym_0819",
+        "sym_0827",
+        "sym_1611"
+      ],
+      "domains": [
+        "fwht_h16_mc"
+      ],
+      "escape_class": "inside_original_box_adversarial_corner",
+      "witness_type": "fwht16_mc",
+      "x": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "exact_ratios": {
+        "crest_x_sq": "4/3",
+        "crest_y_sq": "4/3",
+        "crest_prod": "16/9",
+        "crest_sum": "8/3",
+        "kurt_x": "4/3",
+        "kurt_y": "4/3",
+        "kurt_prod": "16/9"
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_0819_sym_0827_sym_1611",
+      "exact_repair": "Flat mean-centered ternary eigenstate drops crest_x^2*crest_y^2 and kurt_x*kurt_y to 16/9 < 2 and crest_x^2+crest_y^2 to 8/3 < 3."
+    },
+    {
+      "id": "ref_nat_primorial_phi",
+      "refuted_popper_ids": [
+        "sym_0971"
+      ],
+      "domains": [
+        "nat_ge_2"
+      ],
+      "escape_class": "late_scale_beyond_N_100000",
+      "witness_type": "nat_factorization",
+      "n": 223092870,
+      "factors": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          1
+        ]
+      ],
+      "exact_values": {
+        "phi": 36495360,
+        "six_phi": 218972160
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_0971_primorial_23",
+      "exact_repair": "Mertens theorem: liminf phi(n)/n = 0 along primorials; no positive constant lower bound holds universally."
+    },
+    {
+      "id": "ref_nat_abundant_sigma_4_2",
+      "refuted_popper_ids": [
+        "sym_2369"
+      ],
+      "domains": [
+        "nat_ge_2"
+      ],
+      "escape_class": "late_scale_beyond_N_100000",
+      "witness_type": "nat_factorization",
+      "n": 720720,
+      "factors": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "exact_values": {
+        "sigma": 3249792,
+        "five_sigma": 16248960,
+        "twentyone_n": 15135120
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_2369_abundant_720720",
+      "exact_repair": "Gronwall theorem: limsup sigma(n)/(n log log n) = e^gamma; no constant upper bound sigma(n)/n <= C holds universally."
+    },
+    {
+      "id": "ref_nat_superabundant_sigma_5",
+      "refuted_popper_ids": [
+        "sym_0951",
+        "sym_0940"
+      ],
+      "domains": [
+        "nat_ge_2"
+      ],
+      "escape_class": "late_scale_beyond_N_100000",
+      "witness_type": "nat_factorization",
+      "n": 4658179125600,
+      "factors": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "exact_values": {
+        "sigma": 27214258176000,
+        "five_n": 23290895628000
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_0951_sym_0940_superabundant",
+      "exact_repair": "Gronwall unboundedness of sigma(n)/n refutes both sigma <= 5n and phi + sigma <= 5n."
+    },
+    {
+      "id": "ref_nat_erdos_straus_526681",
+      "refuted_popper_ids": [
+        "sym_2328",
+        "sym_1053"
+      ],
+      "domains": [
+        "nat_ge_2"
+      ],
+      "escape_class": "late_scale_beyond_N_100000",
+      "witness_type": "erdos_straus_min_x",
+      "n": 526681,
+      "es_min_x": 131682,
+      "es_y": 1475760162,
+      "es_z": 16194254137707,
+      "four_x_minus_n": 47,
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.erdos_straus_witness_526681",
+      "exact_repair": "Prime p = 526681 (1 mod 840) has no 3-unit-fraction decomposition for x in [131671..131681], breaking both <= 31 and <= 40."
+    },
+    {
+      "id": "ref_coprime_tau_1260",
+      "refuted_popper_ids": [
+        "sym_1130"
+      ],
+      "domains": [
+        "nat_pair_coprime"
+      ],
+      "escape_class": "inside_original_box_adversarial_corner",
+      "witness_type": "nat_pair_coprime",
+      "a": 1,
+      "b": 1259,
+      "c": 1260,
+      "exact_values": {
+        "tau_a": 1,
+        "tau_b": 2,
+        "tau_c": 36,
+        "rhs_16_tau_a_tau_b": 32
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_1130_sym_1120_sym_1087_coprime",
+      "exact_repair": "Highly composite c = p + 1 with prime p makes tau(c)/(tau(1)*tau(p)) unbounded."
+    },
+    {
+      "id": "ref_coprime_sigma_55440",
+      "refuted_popper_ids": [
+        "sym_1120"
+      ],
+      "domains": [
+        "nat_pair_coprime"
+      ],
+      "escape_class": "inside_original_box_adversarial_corner",
+      "witness_type": "nat_pair_coprime",
+      "a": 1,
+      "b": 55439,
+      "c": 55440,
+      "exact_values": {
+        "sigma_a": 1,
+        "sigma_b": 55440,
+        "sigma_c": 232128,
+        "rhs_4_sum": 221764
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_1130_sym_1120_sym_1087_coprime",
+      "exact_repair": "Abundant c = p + 1 with prime p breaks sigma(c) <= 4*(sigma(a) + sigma(b)) even inside N <= 100000."
+    },
+    {
+      "id": "ref_coprime_abc_reyssat",
+      "refuted_popper_ids": [
+        "sym_1087"
+      ],
+      "domains": [
+        "nat_pair_coprime"
+      ],
+      "escape_class": "late_scale_beyond_N_100000",
+      "witness_type": "nat_pair_coprime",
+      "a": 2,
+      "b": 6436341,
+      "c": 6436343,
+      "exact_values": {
+        "rad_abc": 15042,
+        "rhs_50_rad": 752100
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_1130_sym_1120_sym_1087_coprime",
+      "exact_repair": "Reyssat ABC triple (2, 3^10*109, 23^5) achieves c/rad(abc) = 427.89 > 50."
+    },
+    {
+      "id": "ref_sidon_shifted_3_4",
+      "refuted_popper_ids": [
+        "sym_1190"
+      ],
+      "domains": [
+        "sidon_set"
+      ],
+      "escape_class": "inside_original_box_adversarial_corner",
+      "witness_type": "sidon_set",
+      "elems": [
+        3,
+        4
+      ],
+      "exact_values": {
+        "k": 2,
+        "span": 1,
+        "sum_elems": 7,
+        "rhs_2_k_span": 4
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_1190_sidon_shifted",
+      "exact_repair": "Translation invariance shifts sum_elems by k*a_0 while leaving span fixed; holds if normalized to a_0 = 0 (where sum_elems <= k*span)."
+    },
+    {
+      "id": "ref_f2_linear_n1",
+      "refuted_popper_ids": [
+        "sym_1264",
+        "sym_2565"
+      ],
+      "domains": [
+        "f2_linear_code"
+      ],
+      "escape_class": "inside_original_box_adversarial_corner",
+      "witness_type": "f2_linear_code",
+      "n": 1,
+      "rows": [
+        1
+      ],
+      "exact_values": {
+        "k": 1,
+        "d": 1,
+        "two_kd": 2,
+        "n_sq": 1,
+        "ten_k_plus_d": 20,
+        "fifteen_n": 15
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_1264_sym_2565_f2_n1",
+      "exact_repair": "f2_singleton_repaired_n_ge_2: both inequalities hold universally for all n >= 2."
+    },
+    {
+      "id": "ref_css_hamming_31_21_3",
+      "refuted_popper_ids": [
+        "sym_1374",
+        "sym_2597",
+        "sym_1446"
+      ],
+      "domains": [
+        "f2_css_code"
+      ],
+      "escape_class": "late_scale_beyond_n_16",
+      "witness_type": "f2_css_code",
+      "n": 31,
+      "hx": [
+        1431655765,
+        1717986918,
+        2021161080,
+        2139127680,
+        2147450880
+      ],
+      "hz": [
+        1431655765,
+        1717986918,
+        2021161080,
+        2139127680,
+        2147450880
+      ],
+      "exact_values": {
+        "rx": 5,
+        "rz": 5,
+        "k": 21,
+        "dx": 3,
+        "dz": 3,
+        "d": 3,
+        "k_d2": 189,
+        "six_n": 186,
+        "two_kd": 126,
+        "three_n": 93
+      },
+      "lean_refutation": "PopperLeanKissing.PopperSurvivors.refutes_sym_1374_sym_2597_sym_1446_css_hamming31",
+      "exact_repair": "Quantum Hamming [[2^r-1, 2^r-1-2r, 3]] has k*d^2/n -> 9 and k*d/n -> 3 as r -> inf."
+    },
+    {
+      "id": "ref_css_surface_25_1_5",
+      "refuted_popper_ids": [
+        "sym_1379",
+        "sym_1385"
+      ],
+      "domains": [
+        "f2_css_code"
+      ],
+      "escape_class": "late_scale_beyond_n_16",
+      "witness_type": "f2_css_code",
+      "n": 25,
+      "hx": [
+        99,
+        396,
+        6336,
+        25344,
+        101376,
+        405504,
+        6488064,
+        25952256,
+        1056,
+        1081344,
+        528,
+        540672
+      ],
+      "hz": [
+        198,
+        792,
+        3168,
+        12672,
+        202752,
+        811008,
+        3244032,
+        12976128,
+        3,
+        12,
+        6291456,
+        25165824
+      ],
+      "exact_values": {
+        "rx": 12,
+        "rz": 12,
+        "k": 1,
+        "dx": 5,
+        "dz": 5,
+        "d": 5,
+        "w_max": 4,
+        "dx_stab_min": 2
+      },
+      "lean_refutation": null,
+      "exact_repair": "Rotated surface codes [[L^2, 1, L]] keep w_max = 4 and dx_stab_min = 2 while d = L grows without bound."
+    }
+  ]
+}

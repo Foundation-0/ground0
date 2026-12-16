@@ -538,6 +538,14 @@ static int verify_atlas_file(const char *path) {
         if (!(q = find_key_in_range(p, end, "U")) || !parse_i64_mat(&q, U, &ru, &cu)) { free(buf); return 1; }
         if (!(q = find_key_in_range(p, end, "V")) || !parse_i64_mat(&q, V, &rv, &cv)) { free(buf); return 1; }
         if (!(q = find_key_in_range(p, end, "W")) || !parse_i64_mat(&q, W, &rw, &cw)) { free(buf); return 1; }
+        if (dims[0] <= 0 || dims[1] <= 0 || dims[2] <= 0 ||
+            dims[0] > MAX_ENTRIES || dims[1] > MAX_ENTRIES || dims[2] > MAX_ENTRIES ||
+            dims[0] * dims[1] > MAX_ENTRIES || dims[1] * dims[2] > MAX_ENTRIES ||
+            dims[0] * dims[2] > MAX_ENTRIES) {
+            fprintf(stderr, "Invalid dimension in %s\n", name);
+            free(buf);
+            return 1;
+        }
         int m = (int)dims[0], n = (int)dims[1], pp = (int)dims[2];
         if (ru != rank || rv != rank || rw != rank || cu != m * n || cv != n * pp || cw != m * pp) {
             fprintf(stderr, "Dimension mismatch in %s\n", name);
@@ -586,6 +594,14 @@ static int verify_atlas_file(const char *path) {
             s.v[0][r] = (uint32_t)T[r][0];
             s.v[1][r] = (uint32_t)T[r][1];
             s.v[2][r] = (uint32_t)T[r][2];
+        }
+        if (dims[0] <= 0 || dims[1] <= 0 || dims[2] <= 0 ||
+            dims[0] > MAX_ENTRIES || dims[1] > MAX_ENTRIES || dims[2] > MAX_ENTRIES ||
+            dims[0] * dims[1] > MAX_ENTRIES || dims[1] * dims[2] > MAX_ENTRIES ||
+            dims[0] * dims[2] > MAX_ENTRIES) {
+            fprintf(stderr, "Invalid dimension in %s\n", name);
+            free(buf);
+            return 1;
         }
         int m = (int)dims[0], n = (int)dims[1], pp = (int)dims[2];
         int errs = verify_f2_exact(m, n, pp, &s);

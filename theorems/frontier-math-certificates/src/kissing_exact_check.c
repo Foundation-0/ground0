@@ -17,6 +17,7 @@
 #include <ctype.h>
 #include <stdint.h>
 #include <stdio.h>
+#include <limits.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -70,6 +71,15 @@ static BigInt bi_from_i64(int64_t v) {
     }
     bi_norm(&r);
     return r;
+}
+
+/* Convert a BigInt to a non-negative int, refusing negative, multi-limb or oversized values. */
+static int bi_to_int(const BigInt *a, int *out) {
+    if (a->sign < 0 || a->len > 1) return 0;
+    uint32_t v = (a->len == 1) ? a->d[0] : 0u;
+    if (v > (uint32_t)INT_MAX) return 0;
+    *out = (int)v;
+    return 1;
 }
 
 static int bi_cmp_abs(const BigInt *a, const BigInt *b) {
@@ -538,9 +548,13 @@ static int verify_one_cert(const char *obj_start, const char *obj_end) {
     if (!(q = find_key_range(obj_start, obj_end, "quads")) || !parse_quad_list(&q, qr, qs, &n_quads)) return 0;
     if (!(q = find_key_range(obj_start, obj_end, "R")) || !parse_rat_list(&q, R, MAX_DEG, &n_R)) return 0;
 
-    int d = (int)bi_d.d[0];
-    int deg = (int)bi_deg.d[0];
-    int64_t ub = (int64_t)bi_ub.d[0];
+    int d, deg;
+    if (!bi_to_int(&bi_d, &d) || !bi_to_int(&bi_deg, &deg) || d < 1) return 0;
+    if (bi_ub.sign < 0 || bi_ub.len > 2) return 0;
+    uint64_t ub_u = (bi_ub.len == 2) ? (((uint64_t)bi_ub.d[1] << 32) | bi_ub.d[0])
+                                    : (bi_ub.len == 1 ? (uint64_t)bi_ub.d[0] : 0u);
+    if (ub_u > (uint64_t)INT64_MAX) return 0;
+    int64_t ub = (int64_t)ub_u;
 
     /* 1. Verify c_0 = 1, c_k >= 0, sum c_k == f1_json < ub + 1 */
     BigRat one = br_from_i64(1, 1);
