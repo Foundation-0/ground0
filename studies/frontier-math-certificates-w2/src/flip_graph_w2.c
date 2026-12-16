@@ -1585,6 +1585,13 @@ static int verify_atlas_json(const char *path) {
                 }
                 if (*p != '}') { free(buf); return 1; }
                 p = skip_ws(p + 1);
+                if (fmt[0] <= 0 || fmt[1] <= 0 || fmt[2] <= 0 ||
+                    fmt[0] > MAX_ENTRIES || fmt[1] > MAX_ENTRIES || fmt[2] > MAX_ENTRIES ||
+                    fmt[0] * fmt[1] > MAX_ENTRIES || fmt[1] * fmt[2] > MAX_ENTRIES ||
+                    fmt[0] * fmt[2] > MAX_ENTRIES) {
+                    fprintf(stderr, "FAIL: Z scheme %s non-positive or out-of-range format\n", name);
+                    free(buf); return 1;
+                }
                 int m = (int)fmt[0], n = (int)fmt[1], q = (int)fmt[2];
                 if (ru != rank || rv != rank || rw != rank ||
                     cu != m * n || cv != n * q || cw != m * q) {
@@ -1653,6 +1660,11 @@ static int verify_atlas_json(const char *path) {
                 if (*p != '}') { free(dual_unres); free(dual_supp); free(buf); return 1; }
                 p = skip_ws(p + 1);
 
+                if (fmt[0] <= 0 || fmt[1] <= 0 || fmt[2] <= 0 ||
+                    fmt[0] > MAX_ENTRIES || fmt[1] > MAX_ENTRIES || fmt[2] > MAX_ENTRIES) {
+                    fprintf(stderr, "FAIL: F2 scheme %s non-positive or out-of-range format\n", name);
+                    free(dual_unres); free(dual_supp); free(buf); return 1;
+                }
                 sc.m = (int)fmt[0]; sc.n = (int)fmt[1]; sc.p = (int)fmt[2];
                 sc.R = got_r;
                 if (got_r != rank || sc.m * sc.n > MAX_ENTRIES ||
