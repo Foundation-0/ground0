@@ -2,15 +2,9 @@
 
 **A permanent, cryptographically anchored ledger of verified theorems, formal proofs, architectures and discoveries — together with directly hosted Pure-`Init` Lean `4.36.0` theorem packages.**
 
-<<<<<<< HEAD
-**13,706 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,663 hosted in `packages/`.**
+**14,106 verified Pure-`Init` Lean 4.36.0 public declarations** across the preservation ledger (6,043) and [hosted packages](packages/README.md) (8,063).
 
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `36` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`55` modules, `7,663` public theorems + `91` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,706` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
-=======
-**13,991 verified Pure-`Init` Lean 4.36.0 public declarations: 6,043 indexed in the ledger + 7,948 hosted in `packages/`.**
-
-Ground Zero combines two complementary layers: a provenance preservation ledger indexing work that is already public (`100` entries pinned to exact 40-character originating commit SHAs and UTC timestamps across `56` public repositories, with `92` annotated preservation tags and their repository-level anchors in place), and a directly buildable [`packages/`](packages/README.md) collection hosting `35` standalone Pure-`Init` Lean `4.36.0` theorem libraries (`58` modules, `7,948` public theorems + `65` private helpers, `0` Mathlib, `0` `sorry`, CI-wired `leanchecker --fresh` replay) — `13,991` verified Pure-`Init` Lean `4.36.0` public declarations combined across ledger and hosted packages.
->>>>>>> origin/main
+The ledger pins 100 entries from 56 public repositories to their originating commits and UTC timestamps. Of these, 92 have annotated preservation tags and repository anchors. The 37 hosted libraries contain 60 proof modules and 91 private helpers. The [theorem dossiers](theorems/README.md) carry their own derivations and replay instructions and are counted separately.
 
 ## At a glance
 
@@ -85,6 +79,9 @@ Standalone mathematical theorems, Pure-`Init` Lean `4.36.0` closures, exact deri
 - **Schur continuation and spectral damping for coupled edits** [`schur-spectral-consolidation`](theorems/schur-spectral-consolidation/README.md) (`3,435` rational checks and a separate `2,280`-row synthetic replay, open `transverse-interp#26`).
 - **Pointwise subspace shielding and the sign of a policy update** [`subspace-shielding-safe-advantage`](theorems/subspace-shielding-safe-advantage/README.md) (`271,315` reward entries and `160` independently replayed synthetic runs, open `transverse-interp#27`).
 - **Cancellation and resonance when a rounded weight is reused** [`looped-quant-resonance`](theorems/looped-quant-resonance/README.md) (`2,344` checks and four-mode replay of the certificate and synthetic panel, open `transverse-interp#28`).
+- **How many KV pages keep the last decode on time?** [`pd-disagg-tropical-kv`](theorems/pd-disagg-tropical-kv/README.md) (exact progress, deadline and no-wait capacities, `14,400` continuous split optima and `100,800` schedules replayed, open `f0#100`).
+- **Loop dropout, eigenbasis mismatch and integer water filling** [`neurips26-exact-operator-audits`](theorems/neurips26-exact-operator-audits/README.md) (sharp second-moment threshold, INT2 and FP4 determinant tests, `1,920` weighted allocations, open `f0#101`).
+- **Al-Kāshī's sine of one degree and the last sexagesimal place** [`kashi-radix-contraction`](theorems/kashi-radix-contraction/README.md) (cubic folds, guard digits, carry width, interpolation and the Ṭūsī couple, `13` tests, open `bayt-al-hikma#37`).
 
 ## Lean theorem entries in the ledger
 
