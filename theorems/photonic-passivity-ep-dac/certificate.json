@@ -1,0 +1,15 @@
+{
+  "cayley": [
+    "55/73",
+    "-48/73"
+  ],
+  "dimer_magnitude_squared": "8191/16777216",
+  "error_clipped_input": "450/257",
+  "error_passive_output": "4/257",
+  "power_int4_int8_binary16": [
+    "50/49",
+    "16272/16129",
+    "2097629/2097152"
+  ],
+  "trimer_magnitude": "1/16"
+}

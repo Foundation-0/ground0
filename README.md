@@ -82,6 +82,13 @@ Standalone mathematical theorems, Pure-`Init` Lean `4.36.0` closures, exact deri
 - **How many KV pages keep the last decode on time?** [`pd-disagg-tropical-kv`](theorems/pd-disagg-tropical-kv/README.md) (exact progress, deadline and no-wait capacities, `14,400` continuous split optima and `100,800` schedules replayed, open `f0#100`).
 - **Loop dropout, eigenbasis mismatch and integer water filling** [`neurips26-exact-operator-audits`](theorems/neurips26-exact-operator-audits/README.md) (sharp second-moment threshold, INT2 and FP4 determinant tests, `1,920` weighted allocations, open `f0#101`).
 - **Al-Kāshī's sine of one degree and the last sexagesimal place** [`kashi-radix-contraction`](theorems/kashi-radix-contraction/README.md) (cubic folds, guard digits, carry width, interpolation and the Ṭūsī couple, `13` tests, open `bayt-al-hikma#37`).
+- **When should a key take a bit from a value?** [`asym-kv-quant-pd-operator`](theorems/asym-kv-quant-pd-operator/README.md) (six-bit risk reversals and whole-page admission, open `f0#102`, `siliquant#196`, `siliquant#197`, `siliquant#198`).
+- **Does adding weight edits commute with rounding?** [`weight-edit-quant-commutator`](theorems/weight-edit-quant-commutator/README.md) (INT4 addition, protected edits and repeated powers, open `f0#103`, `transverse-interp#29`, `transverse-interp#30`).
+- **How far can a router move before the output jumps?** [`moe-router-quant-caustics`](theorems/moe-router-quant-caustics/README.md) (expert ties, capacity and the three-byte loss table, open `f0#104`, `siliquant#199`).
+- **When rounding changes the fixed point of a training step** [`quant-training-newton-schulz`](theorems/quant-training-newton-schulz/README.md) (two stationary laws and a quintic escape threshold, open `f0#105`).
+- **Packet loss, mean-square stability and Jordan transients** [`ncs-packet-drop-jordan-cliffs`](theorems/ncs-packet-drop-jordan-cliffs/README.md) (gain selection and a coupled threshold of `11/16`, open `works#45`).
+- **How rounding a lossless two-port can create gain** [`photonic-passivity-ep-dac`](theorems/photonic-passivity-ep-dac/README.md) (stored power, clipping and exceptional points, open `works#46`).
+- **Al-Ṭūsī’s cubic, Ibn al-Haytham’s mirror and al-Bīrūnī’s horizon** [`tusi-haytham-biruni-caustics`](theorems/tusi-haytham-biruni-caustics/README.md) (cubic folds, three Sturm chains and a 34-arcminute enclosure, open `bayt-al-hikma#38`).
 
 ## Lean theorem entries in the ledger
 
