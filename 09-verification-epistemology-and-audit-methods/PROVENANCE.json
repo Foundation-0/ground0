@@ -135,6 +135,7 @@
     {
       "author_date_utc": "2026-10-19T21:52:03Z",
       "committer_date_utc": "2026-10-19T21:52:03Z",
+      "current_home": "Foundation-0/astr0/projects/plate-novae",
       "key_file_permalinks": [
         "https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/README.md",
         "https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/pilot/erupt.py",

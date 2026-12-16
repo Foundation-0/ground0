@@ -2057,6 +2057,7 @@
     {
       "author_date_utc": "2026-11-20T11:25:04Z",
       "committer_date_utc": "2026-11-20T11:25:04Z",
+      "current_home": "Foundation-0/math0/projects/permutation-sums",
       "key_file_permalinks": [
         "https://github.com/Foundation-0/permutation-sums/blob/0281b7db578fdb9255e6697f6dbf2d27a578d61a/PROOF.md",
         "https://github.com/Foundation-0/permutation-sums/blob/0281b7db578fdb9255e6697f6dbf2d27a578d61a/results/certificate.json",
@@ -3269,6 +3270,7 @@
     {
       "author_date_utc": "2026-10-19T21:52:03Z",
       "committer_date_utc": "2026-10-19T21:52:03Z",
+      "current_home": "Foundation-0/astr0/projects/plate-novae",
       "key_file_permalinks": [
         "https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/README.md",
         "https://github.com/Foundation-0/plate-novae/blob/7ec7280963bc442c0daec416bd58bb009c413ab6/pilot/erupt.py",
@@ -3485,6 +3487,7 @@
     {
       "author_date_utc": "2026-11-21T09:11:33Z",
       "committer_date_utc": "2026-11-21T09:11:33Z",
+      "current_home": "Foundation-0/math0/projects/ramanujan",
       "key_file_permalinks": [
         "https://github.com/Foundation-0/ramanujan/blob/f78857748d2c19bb0e1d23f1265d21dfa2484a61/README.md"
       ],
@@ -4016,6 +4019,12 @@
     "ahrazzle",
     "aska-physical",
     "siliconcordat"
+  ],
+  "public_consolidated_homes": [
+    "Foundation-0/astr0",
+    "Foundation-0/math0",
+    "Moissanite-Labs/sili-vertical",
+    "Moissanite-Labs/silistack"
   ],
   "public_origin_repos": [
     "Foundation-0/aletheia",

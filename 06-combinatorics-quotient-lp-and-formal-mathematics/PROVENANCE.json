@@ -325,6 +325,7 @@
     {
       "author_date_utc": "2026-11-20T11:25:04Z",
       "committer_date_utc": "2026-11-20T11:25:04Z",
+      "current_home": "Foundation-0/math0/projects/permutation-sums",
       "key_file_permalinks": [
         "https://github.com/Foundation-0/permutation-sums/blob/0281b7db578fdb9255e6697f6dbf2d27a578d61a/PROOF.md",
         "https://github.com/Foundation-0/permutation-sums/blob/0281b7db578fdb9255e6697f6dbf2d27a578d61a/results/certificate.json",
