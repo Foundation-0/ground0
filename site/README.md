@@ -39,7 +39,7 @@ Then open port 8000 in a browser.
 `.github/workflows/pages.yml` builds the site on every pull request and deploys
 it on pushes to `main`. The repository's Pages source must be set to
 **GitHub Actions** (Settings, Pages). The published address is
-[foundation-0.github.io/ground0](https://foundation-0.github.io/ground0/).
+[ground0.fdn0.org](https://ground0.fdn0.org/).
 
 ## Structure
 
