@@ -49,4 +49,4 @@ done
 sha256sum -c SHA256SUMS
 ```
 
-`STORAGE_WALLS_CERT.json` SHA-256: `eb415b4d0cef5a77f104eecf5d6bd68f7fa7d6cb48b516d2e5564cabb9a97378`. It was built by the unmodified verifier with `--write --cert STORAGE_WALLS_CERT.json`, and every section in it equals the corresponding section of the study's `PEEL_CERT.json` (SHA-256 `5e4153245a0d9f2b7757d616775a58183e626d4e9e17953d0207d9e63da5482e`, 6,271 checks), which additionally carries `recorded_separators` and `results_payload_sha256`.
+`STORAGE_WALLS_CERT.json` SHA-256 is `eb415b4d0cef5a77f104eecf5d6bd68f7fa7d6cb48b516d2e5564cabb9a97378`. The unmodified verifier generated it with `--write --cert STORAGE_WALLS_CERT.json`. All five exact result sections match [`PEEL_CERT.json`](https://github.com/Foundation-0/f0/blob/1aaa69a015c722112d569c4731a812584c66288a/studies/vector4-wilkinson-cliffs/PEEL_CERT.json) (SHA-256 `5e4153245a0d9f2b7757d616775a58183e626d4e9e17953d0207d9e63da5482e`). The local `checks_passed` count is 6,259. The study includes 12 more comparisons against recorded experiments for 6,271 checks and adds `recorded_separators` and `results_payload_sha256`.
