@@ -1,0 +1,17 @@
+{
+  "coupled_determinant_at_3_over_4": "-99/1024",
+  "coupled_root": "11/16",
+  "fixed_and_optimal": [
+    "17/16",
+    "25/32"
+  ],
+  "minimax_tie": [
+    "5/9",
+    "5/9"
+  ],
+  "optimal_gain": "5/2",
+  "unbiased_at_quarter_and_half": [
+    "1",
+    "5/2"
+  ]
+}

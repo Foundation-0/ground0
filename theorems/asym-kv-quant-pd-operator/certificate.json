@@ -1,0 +1,34 @@
+{
+  "admitted_whole_nearest_floor": [
+    1,
+    2,
+    2
+  ],
+  "exchange_cases": 84,
+  "flat_best_split": [
+    2,
+    4
+  ],
+  "merged_best_split": [
+    4,
+    2
+  ],
+  "slots_at_448_bytes": [
+    1,
+    2
+  ],
+  "whole_pages_used": [
+    2,
+    4,
+    4
+  ],
+  "winners_three_two_bits": [
+    [
+      0,
+      1
+    ],
+    [
+      2
+    ]
+  ]
+}

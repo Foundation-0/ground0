@@ -1,0 +1,66 @@
+{
+  "by_test": {
+    "211 bracket and zero target": 2,
+    "Cayley square": 4,
+    "Sturm counts": 640,
+    "both sides and doubled target": 1,
+    "cospectral neighbours": 2,
+    "critical spin": 1,
+    "division": 47,
+    "divisor oracle": 640,
+    "double root": 5,
+    "extremal": 1,
+    "factorial count": 2,
+    "golden": 100,
+    "golden location": 1,
+    "horizon": 4,
+    "integral trace coefficient": 20,
+    "irrational horizon": 1,
+    "irreducible cofactor": 47,
+    "mod 9 descent": 27,
+    "negative rational root": 1,
+    "no fold for m <= n": 220,
+    "primitive cancellation": 8,
+    "quadratic domain": 36,
+    "quadratic elimination": 36,
+    "quadratic horizon roots": 3,
+    "reciprocal outside horizon": 1,
+    "resultant interpolation": 4,
+    "reversed target": 640,
+    "scaled fold Sturm": 1,
+    "third moment separation": 1,
+    "wrong rational part": 1
+  },
+  "checks": 2497,
+  "count_sums_q2_q3": {
+    "cycle": [
+      8,
+      16
+    ],
+    "star": [
+      8,
+      20
+    ]
+  },
+  "critical_chi_squared_1_2": "864/1225",
+  "extremal_examples": [
+    [
+      1,
+      1
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "grid": {
+    "0 positive, 0 rational": 258,
+    "0 positive, 1 rational": 9,
+    "2 positive, 0 rational": 335,
+    "2 positive, 1 rational": 38
+  }
+}

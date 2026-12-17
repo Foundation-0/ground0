@@ -7,13 +7,14 @@ dossiers, published to GitHub Pages.
 The page is generated from the repository's own records, so it cannot drift
 from the ledger:
 
-- `PROVENANCE_MANIFEST.json` supplies the 100 preserved entries, topics and
-  per-topic totals.
+- `PROVENANCE_MANIFEST.json` supplies the preserved entries, per-topic totals
+  and the indexed source PRs with their pinned commits and verification counts.
 - `packages/README.md` supplies the hosted Lean package inventory.
-- `theorems/README.md` supplies the theorem-dossier index.
+- `theorems/README.md` supplies the theorem-dossier index. The source PR table
+  and the root README dossier totals are generated from the inventory.
 
-No external fonts, scripts, images or trackers are used. All links are
-relative, so the site works from a repository subpath.
+No external fonts, scripts, images or trackers are used. Site assets use
+relative URLs, so the page works from a repository subpath.
 
 ## Build
 
@@ -21,8 +22,11 @@ relative, so the site works from a repository subpath.
 python3 -I -B site/build.py
 ```
 
-The output lands in `site/_site/` (ignored by git). The script fails loudly if
-the manifest totals or the package inventory disagree with the source tables.
+The output lands in `site/_site/` (ignored by git). The build checks the
+manifest, package inventory and generated Markdown against their source records.
+
+After editing the source PR inventory, run `python3 -I -B site/build.py --sync-dossiers`
+to refresh the dossier table and README totals before renewing checksums.
 
 ## Preview
 

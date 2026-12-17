@@ -61,7 +61,7 @@ The purpose is to put the warning where the decision is made. A maintainer about
 
 ## Layer 4 - the content-addressed ledger
 
-`PROVENANCE_MANIFEST.json` is the canonical sorted union of every per-topic `PROVENANCE.json`. `SHA256SUMS` records the SHA-256 of every tracked file except itself. `scripts/verify_ground0.py` re-derives and cross-checks all of it, and CI runs both the verifier and `sha256sum -c SHA256SUMS` on every push and pull request.
+The `entries` in `PROVENANCE_MANIFEST.json` form the canonical sorted union of every per-topic `PROVENANCE.json`. The `pull_request_dossiers` inventory records pinned sources and verification counts for dossiers outside the ledger entry totals. `SHA256SUMS` records the SHA-256 of every tracked file except itself. CI checks the ledger with `scripts/verify_ground0.py`, checks the file digests with `sha256sum -c SHA256SUMS`, and validates the generated dossier index during the Pages build.
 
 The verifier also enforces disclosure hygiene: it rejects internal tracking identifiers, personal filesystem paths, credential-shaped strings and local addresses, and it requires every referenced GitHub repository to appear in the manifest's vetted public allowlist. A repository that is not on that allowlist cannot be linked at all.
 

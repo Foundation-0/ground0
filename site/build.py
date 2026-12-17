@@ -6,7 +6,8 @@ The page is generated from the repository's own canonical records:
 
 * ``PROVENANCE_MANIFEST.json`` for the ledger entries and topic totals,
 * ``packages/README.md`` for the hosted Lean package inventory,
-* ``theorems/README.md`` for the theorem-dossier index.
+* ``theorems/README.md`` for the theorem-dossier index, including the
+  pull-request rows synced from the manifest.
 
 No external assets, fonts or scripts are used, so the output works offline
 and from any subpath. Generated files are never committed.
@@ -39,6 +40,14 @@ ORACLE_LABELS = {
 }
 ORACLE_ORDER = ("Lean4", "exact-Q", "empirical", "methodology", "C11", "CUDA")
 TIER_ORDER = ("N1", "N2")
+DOSSIER_INDEX = ROOT / "theorems/README.md"
+DOSSIER_CATEGORIES = {
+    "physics": "Physics, Mathematical Physics and Historical Science",
+    "ml": "AI/ML",
+}
+DOSSIER_ORGANIZATIONS = {"physics": "Foundation-0", "ml": "Moissanite-Labs"}
+INDEX_START = "<!-- SOURCE_PR_DOSSIERS_START -->"
+INDEX_END = "<!-- SOURCE_PR_DOSSIERS_END -->"
 
 
 def esc(value: object) -> str:
@@ -144,14 +153,117 @@ def parse_packages() -> list[dict]:
     return packages
 
 
-def parse_dossiers() -> list[dict]:
-    text = (ROOT / "theorems/README.md").read_text(encoding="utf-8")
+def dossier_count_label(record: dict) -> str:
+    label = "exact checks" if record["category"] == "physics" else "CPU tests"
+    return f"{record['verification_count']:,} {label}"
+
+
+def pull_request_rows(manifest: dict) -> dict[str, str]:
+    rows: dict[str, str] = {}
+    origins: set[str] = set()
+    for record in manifest["pull_request_dossiers"]:
+        slug = record["slug"]
+        repo = record["origin_repo"]
+        url = record["pull_request_url"]
+        category = record["category"]
+        if (
+            not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug)
+            or slug in rows
+            or url in origins
+            or repo not in manifest["public_origin_repos"]
+            or repo.partition("/")[0] != DOSSIER_ORGANIZATIONS.get(category)
+            or repo in {"Foundation-0/f0", "Foundation-0/silic0n"}
+            or not re.fullmatch(re.escape(f"{GITHUB}{repo}/pull/") + r"[1-9][0-9]*", url)
+            or not re.fullmatch(r"[0-9a-f]{40}", record["origin_commit_sha"])
+            or record["state"] not in ("OPEN", "MERGED", "CLOSED")
+            or not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", record["origin_committed_utc"])
+            or any(tier not in ("N0", *TIER_ORDER) for tier in record["novelty_tiers"])
+            or type(record["verification_count"]) is not int
+            or record["verification_count"] < 1
+        ):
+            raise SystemExit(f"invalid pull-request dossier metadata for {slug}")
+        origins.add(url)
+        base = DOSSIER_INDEX.parent / slug
+        if not (base / "README.md").is_file():
+            raise SystemExit(f"missing dossier README for {slug}")
+        artifacts = []
+        for name in record["artifacts"]:
+            if Path(name).is_absolute() or ".." in Path(name).parts or not (base / name).is_file():
+                raise SystemExit(f"missing or invalid dossier artifact for {slug}: {name}")
+            artifacts.append(f"[`{Path(name).name}`]({slug}/{name})")
+        if not artifacts:
+            raise SystemExit(f"missing dossier artifacts for {slug}")
+        pr = f"{repo}#{url.rsplit('/', 1)[1]}"
+        rows[slug] = (
+            f"| [`{slug}/`]({slug}/README.md) | {record['summary']} | "
+            + " & ".join(artifacts)
+            + f" ({dossier_count_label(record)}, {record['oracle']}) | "
+            + f"{record['scope']} ([`{pr}`]({url}), {record['state'].lower()}) |"
+        )
+    return rows
+
+
+def dossier_stats(manifest: dict) -> dict:
+    records = manifest["pull_request_dossiers"]
+    return {
+        "count": len(records),
+        "categories": {
+            category: sum(record["category"] == category for record in records)
+            for category in DOSSIER_CATEGORIES
+        },
+        "exact_checks": sum(
+            record["verification_count"] for record in records if record["category"] == "physics"
+        ),
+        "cpu_tests": sum(
+            record["verification_count"] for record in records if record["category"] == "ml"
+        ),
+        "latest": max(record["origin_committed_utc"] for record in records)[:10],
+    }
+
+
+def dossier_stats_text(stats: dict) -> str:
+    return (
+        f"{stats['count']} indexed source PRs "
+        f"({stats['categories']['physics']} physics and historical science, "
+        f"{stats['categories']['ml']} AI/ML) with {stats['exact_checks']:,} exact checks "
+        f"and {stats['cpu_tests']:,} CPU tests. The latest indexed source commit is dated {stats['latest']} UTC."
+    )
+
+
+def dossier_index_text(index: str, rows: dict[str, str]) -> str:
+    before, separator, rest = index.partition(INDEX_START)
+    after = rest.partition(INDEX_END)[2]
+    if not separator or INDEX_END not in rest:
+        raise SystemExit("missing source PR dossier markers in theorems/README.md")
+    return (
+        f"{before}{INDEX_START}\n"
+        "| Cluster | Domain | Formal / Oracle Artifacts | Scope & Novelty Note |\n"
+        "| --- | --- | --- | --- |\n" + "\n".join(rows.values()) + f"\n{INDEX_END}{after}"
+    )
+
+
+def dossier_readme_text(readme: str, count: int, stats: dict) -> str:
+    start = "<!-- DOSSIER_STATS_START -->"
+    end = "<!-- DOSSIER_STATS_END -->"
+    before, separator, rest = readme.partition(start)
+    after = rest.partition(end)[2]
+    if not separator or end not in rest:
+        raise SystemExit("missing dossier stats markers in README.md")
+    return (
+        f"{before}{start}\n"
+        f"The catalog contains **{count} theorem dossiers**. {dossier_stats_text(stats)}\n"
+        f"{end}{after}"
+    )
+
+
+def parse_dossiers(text: str, manifest: dict) -> list[dict]:
+    origins = {record["slug"]: record for record in manifest["pull_request_dossiers"]}
     dossiers: list[dict] = []
     for line in text.splitlines():
         if not line.startswith("| [`"):
             continue
         cells = split_table_row(line)
-        if len(cells) < 4:
+        if len(cells) != 4:
             raise SystemExit("unexpected dossier table row: %s" % line)
         cluster = re.match(r"\[`([^`]+)`\]\(([^)]+)\)", cells[0])
         if cluster is None:
@@ -179,6 +291,10 @@ def parse_dossiers() -> list[dict]:
                 "links": links,
             }
         )
+        if folder in origins:
+            dossiers[-1]["origin"] = origins[folder]
+    if len({dossier["folder"] for dossier in dossiers}) != len(dossiers):
+        raise SystemExit("duplicate dossier folder in index")
     return dossiers
 
 
@@ -198,7 +314,7 @@ def render_stats(manifest: dict, packages: list[dict]) -> str:
     )
 
 
-def render_stats_note(manifest: dict) -> str:
+def render_stats_note(manifest: dict, stats: dict) -> str:
     tiers: dict[str, int] = {}
     repos = set()
     for entry in manifest["entries"]:
@@ -207,10 +323,11 @@ def render_stats_note(manifest: dict) -> str:
     tier_text = " / ".join(
         f"{tier} {tiers.get(tier, 0)}" for tier in TIER_ORDER if tiers.get(tier)
     )
-    return "%d topics &middot; %d originating repositories &middot; %s novelty tiers" % (
+    return "%d topics &middot; %d ledger repositories &middot; %s novelty tiers. %s" % (
         manifest["topic_count"],
         len(repos),
         esc(tier_text),
+        esc(dossier_stats_text(stats)),
     )
 
 
@@ -461,12 +578,29 @@ def render_dossier(dossier: dict) -> str:
         "<dt>Artifact</dt><dd><a href=\"%s\">%s</a></dd>" % (esc(url), esc(label))
         for label, url in dossier["links"]
     )
+    facts = "<span>theorem dossier</span>"
+    if origin := dossier.get("origin"):
+        repo = origin["origin_repo"]
+        sha = origin["origin_commit_sha"]
+        commit_url = f"{GITHUB}{repo}/commit/{sha}"
+        number = origin["pull_request_url"].rsplit("/", 1)[1]
+        cite = f"{origin['title']}. {repo}#{number}, {sha}. {commit_url}"
+        facts = "".join(
+            f"<span>{esc(value)}</span>"
+            for value in (DOSSIER_CATEGORIES[origin["category"]], dossier_count_label(origin))
+        )
+        links += (
+            f'<dt>Source PR</dt><dd><a href="{esc(origin["pull_request_url"])}">'
+            f'{esc(repo)}#{number} · {esc(origin["title"])}</a>'
+            f' ({esc(origin["state"].lower())})</dd>'
+            f'<dt>Source commit</dt><dd><a href="{esc(commit_url)}">{esc(sha[:12])}</a></dd>'
+        )
     return """
 <details class="item" id="dossier-%(folder)s" data-kind="dossier" data-slug="%(folder)s" data-cite="%(cite)s">
   <summary>
     <span class="item-badge">Dossier</span>
     <span class="item-title">%(domain)s</span>
-    <span class="item-facts"><span>theorem dossier</span></span>
+    <span class="item-facts">%(facts)s</span>
   </summary>
   <div class="item-body">
     <p>%(artifacts)s</p>
@@ -491,6 +625,7 @@ def render_dossier(dossier: dict) -> str:
 </details>""" % {
         "folder": esc(dossier["folder"]),
         "cite": esc(cite),
+        "facts": facts,
         "domain": mathify(plain(dossier["domain"])),
         "artifacts": mathify(dossier["artifacts"]),
         "scope": mathify(dossier["scope"]),
@@ -550,10 +685,21 @@ def render_catalog(manifest: dict, packages: list[dict], dossiers: list[dict]) -
     return "\n".join(parts)
 
 
-def build(out_dir: Path) -> dict:
+def build(out_dir: Path, sync_dossiers: bool = False) -> dict:
     manifest = parse_manifest()
     packages = parse_packages()
-    dossiers = parse_dossiers()
+    index = DOSSIER_INDEX.read_text(encoding="utf-8")
+    expected_index = dossier_index_text(index, pull_request_rows(manifest))
+    dossiers = parse_dossiers(expected_index, manifest)
+    stats = dossier_stats(manifest)
+    readme_path = ROOT / "README.md"
+    readme = readme_path.read_text(encoding="utf-8")
+    expected_readme = dossier_readme_text(readme, len(dossiers), stats)
+    if sync_dossiers:
+        DOSSIER_INDEX.write_text(expected_index, encoding="utf-8")
+        readme_path.write_text(expected_readme, encoding="utf-8")
+    elif index != expected_index or readme != expected_readme:
+        raise SystemExit("dossier index or stats drift: run site/build.py --sync-dossiers")
 
     entries = manifest["entries"]
     if manifest["entry_count"] != len(entries):
@@ -572,7 +718,7 @@ def build(out_dir: Path) -> dict:
     template = (SITE_DIR / "template.html").read_text(encoding="utf-8")
     replacements = {
         "<!--STATS-->": render_stats(manifest, packages),
-        "<!--STATS_NOTE-->": render_stats_note(manifest),
+        "<!--STATS_NOTE-->": render_stats_note(manifest, stats),
         "<!--TOPICS-->": render_topic_cards(manifest),
         "<!--TABS-->": render_tabs(records),
         "<!--TOPIC_OPTIONS-->": render_topic_options(manifest),
@@ -604,11 +750,12 @@ def main() -> int:
         default=str(SITE_DIR / "_site"),
         help="output directory (default: site/_site)",
     )
+    parser.add_argument("--sync-dossiers", action="store_true", help="sync dossier rows and README stats")
     args = parser.parse_args()
     out_dir = Path(args.out)
     if not out_dir.is_absolute():
         out_dir = ROOT / out_dir
-    records = build(out_dir)
+    records = build(out_dir, sync_dossiers=args.sync_dossiers)
     print("built %s" % (out_dir / "index.html"))
     print(
         "records: %d (%d ledger, %d packages, %d dossiers)"
