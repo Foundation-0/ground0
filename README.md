@@ -6,6 +6,10 @@
 
 The ledger pins 100 entries from 56 public repositories to their originating commits and UTC timestamps. Of these, 92 have annotated preservation tags and repository anchors. The 37 hosted libraries contain 60 proof modules and 91 private helpers. The [theorem dossiers](theorems/README.md) carry their own derivations and replay instructions and are counted separately.
 
+<!-- DOSSIER_STATS_START -->
+The catalog contains **65 theorem dossiers**. 11 indexed source PRs (9 physics and historical science, 2 AI/ML) with 86,492 exact checks and 19 CPU tests. The latest indexed source commit is dated 2026-12-16 UTC.
+<!-- DOSSIER_STATS_END -->
+
 ## At a glance
 
 | Measure | Count |

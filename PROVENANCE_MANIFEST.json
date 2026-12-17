@@ -3994,7 +3994,7 @@
     }
   ],
   "entry_count": 100,
-  "generated_at_utc": "2026-12-03T00:42:26Z",
+  "generated_at_utc": "2026-12-17T00:52:39Z",
   "ledger_license": "Apache-2.0",
   "ledger_repo": "Foundation-0/ground0",
   "novelty_tier_counts": {
@@ -4026,6 +4026,7 @@
     "Foundation-0/f0",
     "Foundation-0/finite-state-proofs",
     "Foundation-0/formal-claims-audit",
+    "Foundation-0/fractals",
     "Foundation-0/gfq-codes",
     "Foundation-0/gravity",
     "Foundation-0/incentre-lattices",
@@ -4033,6 +4034,7 @@
     "Foundation-0/nhanes-bioimpedance",
     "Foundation-0/overdue-data",
     "Foundation-0/permutation-sums",
+    "Foundation-0/physics0",
     "Foundation-0/plate-eclipses",
     "Foundation-0/plate-novae",
     "Foundation-0/point-charges",
@@ -4077,6 +4079,247 @@
     "aska-physical/works",
     "siliconcordat/loom",
     "siliconcordat/mde"
+  ],
+  "pull_request_dossiers": [
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [
+        "N0"
+      ],
+      "oracle": "Exact rational and integer arithmetic",
+      "origin_commit_sha": "e884cf35d9338bdbc856e576bc8192a76dca58d2",
+      "origin_committed_utc": "2026-12-16T23:22:21Z",
+      "origin_repo": "Foundation-0/fractals",
+      "pull_request_url": "https://github.com/Foundation-0/fractals/pull/68",
+      "scope": "N0 for priority. The fold lies outside the hydrogenic labels of the leading-order model.",
+      "slug": "kerr-superradiance-caustic",
+      "state": "OPEN",
+      "summary": "Kerr threshold discriminant $n^6(32-27h^2)$, fold at $27h^2=32$, extremal golden root and an adjacency-spectrum moment obstruction",
+      "title": "Classify the roots and rational factors of the leading Kerr threshold",
+      "verification_count": 2497
+    },
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [
+        "N0",
+        "N1"
+      ],
+      "oracle": "Exact rational and integer arithmetic",
+      "origin_commit_sha": "aa38fc0492d4cfa784af524585162d8f0f0aa517",
+      "origin_committed_utc": "2026-12-16T23:39:01Z",
+      "origin_repo": "Foundation-0/fractals",
+      "pull_request_url": "https://github.com/Foundation-0/fractals/pull/69",
+      "scope": "N1 for replay of the shell balance and Legendre's identity. N0 for priority of the valuation results.",
+      "slug": "sabra-2adic-valuation",
+      "state": "OPEN",
+      "summary": "All-order Sabra valuations, resonance jumps, finite power sums and the matched ternary control",
+      "title": "Resolve 2-adic ties and finite power sums in the Sabra shell law",
+      "verification_count": 50473
+    },
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [
+        "N0"
+      ],
+      "oracle": "Exact arithmetic over Q and Q(√3)",
+      "origin_commit_sha": "5ff682eea469690af5b11d76e0f07009ba3bd8e9",
+      "origin_committed_utc": "2026-12-16T23:28:16Z",
+      "origin_repo": "Foundation-0/physics0",
+      "pull_request_url": "https://github.com/Foundation-0/physics0/pull/23",
+      "scope": "N0 for priority. The Pell optimality is for the stated rational direction family at unit visibility.",
+      "slug": "pell-tsirelson-chandrasekhar",
+      "state": "OPEN",
+      "summary": "Pell-optimal Tsirelson deficit $8-S^2=4/D^2$ and Chandrasekhar H-function quadrature defects",
+      "title": "Classify the Pell score gaps and derive discrete H-function moment errors",
+      "verification_count": 1240
+    },
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [
+        "N0",
+        "N1"
+      ],
+      "oracle": "Exact rational and polynomial arithmetic",
+      "origin_commit_sha": "56fe98241ec80919fba2bb7e9b4a9905b1e95d2f",
+      "origin_committed_utc": "2026-12-16T23:42:59Z",
+      "origin_repo": "Foundation-0/physics0",
+      "pull_request_url": "https://github.com/Foundation-0/physics0/pull/24",
+      "scope": "N1 for local algebraic certificates. N0 for priority of the percolation bounds. The exact thresholds and survey inference remain open.",
+      "slug": "darboux-ising-exact",
+      "state": "OPEN",
+      "summary": "Full-line Regge–Wheeler–Zerilli unitary equivalence, Ising–Pell dual gaps, CaB₆ bounds and galaxy calibration gauge",
+      "title": "Certify Schwarzschild parity, Ising dual gaps and CaB₆ percolation bounds",
+      "verification_count": 812
+    },
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [
+        "N0",
+        "N1"
+      ],
+      "oracle": "Exact arithmetic over Z, Q and Q(√3)",
+      "origin_commit_sha": "964c1d8a6bc9a412b6e7e3f805a37fdc2ab88789",
+      "origin_committed_utc": "2026-12-16T23:32:27Z",
+      "origin_repo": "Foundation-0/continuum",
+      "pull_request_url": "https://github.com/Foundation-0/continuum/pull/83",
+      "scope": "N1 for the classical identities and decision regions. N0 for priority of the realizability region and conditional tail bounds.",
+      "slug": "gain-realizability-hagedorn-tail",
+      "state": "OPEN",
+      "summary": "Sharp Frobenius enclosure rule, rank-one triangle universality and the bundle Gram determinant, Hagedorn reflection at $y_H=2-\\sqrt3$",
+      "title": "Exact gain realizability, the Hagedorn tail, and enclosure sign decisions",
+      "verification_count": 26361
+    },
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [
+        "N0",
+        "N1"
+      ],
+      "oracle": "Exact integer and rational arithmetic",
+      "origin_commit_sha": "1cc1db390e4a3828cbfbd5b7190f072d0de9ce7f",
+      "origin_committed_utc": "2026-12-16T23:43:01Z",
+      "origin_repo": "Foundation-0/continuum",
+      "pull_request_url": "https://github.com/Foundation-0/continuum/pull/84",
+      "scope": "N1 for the local certificate. The extremal orbit is known. N0 for priority of the moment proof.",
+      "slug": "leech-niven-covering-defect",
+      "state": "OPEN",
+      "summary": "Leech 11-design covering value $4\\cos^2\\theta_{\\rm cov}=3/2$, irrationality of $\\theta_{\\rm cov}/\\pi$, and a signed Kron–Foster control",
+      "title": "Derive the sharp Leech covering angle from transverse shell moments",
+      "verification_count": 574
+    },
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [],
+      "oracle": "Exact polynomial factorisation and root counts",
+      "origin_commit_sha": "df96ae66648bbd38317b7d59885479f68c57d231",
+      "origin_committed_utc": "2026-12-16T23:56:46Z",
+      "origin_repo": "Foundation-0/continuum",
+      "pull_request_url": "https://github.com/Foundation-0/continuum/pull/85",
+      "scope": "The theorem covers arbitrary nonempty multiplicities. The census has 49 one-vector contents and zero counterexamples.",
+      "slug": "hagedorn-free-field-units",
+      "state": "OPEN",
+      "summary": "Reciprocity exactly at one vector letter, algebraic-unit thermal roots and a 342-content census",
+      "title": "Classify reciprocal free-field Hagedorn polynomials",
+      "verification_count": 2499
+    },
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [
+        "N0",
+        "N1"
+      ],
+      "oracle": "Exact rational and Laurent polynomial arithmetic",
+      "origin_commit_sha": "6765c9408389480d88c02a975056e284a072191e",
+      "origin_committed_utc": "2026-12-16T23:38:59Z",
+      "origin_repo": "Foundation-0/gravity",
+      "pull_request_url": "https://github.com/Foundation-0/gravity/pull/40",
+      "scope": "N1 for the exact reduction certificate. N0 for priority of the sharp bound and derivative reconstruction.",
+      "slug": "aest-inertia-trichotomy",
+      "state": "OPEN",
+      "summary": "AeST inertia trichotomy, sharp $\\sup_{S\\ge0}R=66/65$, $\\det K=16a^4Bk^2$ and the post-caustic fold-stress obstruction",
+      "title": "Classify AeST charge inertia and bound the two-moment rank estimate",
+      "verification_count": 522
+    },
+    {
+      "artifacts": [
+        "CERT.json",
+        "verify.py"
+      ],
+      "category": "physics",
+      "license": "Apache-2.0",
+      "novelty_tiers": [],
+      "oracle": "Exact quadratic-field arithmetic and source identity checks",
+      "origin_commit_sha": "59fbe30361dec6c7329f563873f663283eabb91b",
+      "origin_committed_utc": "2026-12-16T23:56:46Z",
+      "origin_repo": "Foundation-0/bayt-al-hikma",
+      "pull_request_url": "https://github.com/Foundation-0/bayt-al-hikma/pull/39",
+      "scope": "The exact chord identity uses the acute-angle branch and recovers al-Bīrūnī’s dip chart.",
+      "slug": "chord-half-angle-units",
+      "state": "OPEN",
+      "summary": "Al-Kāshī’s chord half-angle operator, Ising $\\sqrt2-1$ of norm $-1$ and Hagedorn $2-\\sqrt3$ of norm $+1$",
+      "title": "Recover two quadratic units by chord halving",
+      "verification_count": 1514
+    },
+    {
+      "artifacts": [
+        "siliquant/lowrank_spectral_guards.py",
+        "tests/test_lowrank_spectral_guards.py"
+      ],
+      "category": "ml",
+      "license": "Apache-2.0",
+      "novelty_tiers": [],
+      "oracle": "Rational guards and CPU unit tests",
+      "origin_commit_sha": "21a68db623b75809cb69eb047698da04bb4db8fb",
+      "origin_committed_utc": "2026-12-16T22:23:39Z",
+      "origin_repo": "Moissanite-Labs/siliquant",
+      "pull_request_url": "https://github.com/Moissanite-Labs/siliquant/pull/203",
+      "scope": "Exact rational Gram and threshold checks, numerical entropy after normalisation, synthetic CPU inputs.",
+      "slug": "lowrank-spectral-guards",
+      "state": "OPEN",
+      "summary": "Scale-normalised entropy rank, exact two-QR squared spectra, centred residual factors and pre-rounding precision guards",
+      "title": "Add exact low-rank spectral and precision guards",
+      "verification_count": 10
+    },
+    {
+      "artifacts": [
+        "scripts/rollout_sign_d4_guards.py",
+        "tests/test_rollout_sign_d4_guards.py"
+      ],
+      "category": "ml",
+      "license": "MIT",
+      "novelty_tiers": [],
+      "oracle": "Exact rational guards and CPU unit tests",
+      "origin_commit_sha": "862dfab44437b48b4c3b84e27672d0cbc9c97605",
+      "origin_committed_utc": "2026-12-16T22:23:39Z",
+      "origin_repo": "Moissanite-Labs/transverse-interp",
+      "pull_request_url": "https://github.com/Moissanite-Labs/transverse-interp/pull/32",
+      "scope": "The CPU tests include a 12,288-case parity panel, with exact path probabilities for discrete alternatives.",
+      "slug": "rollout-sign-d4-guards",
+      "state": "OPEN",
+      "summary": "Exact $D_4$ product and Gram checks, mixed-state contraction, prefix-sign insertion and integer reachability",
+      "title": "Add exact rollout sign and signed-permutation guards",
+      "verification_count": 9
+    }
   ],
   "schema": "ground0-provenance-manifest/1",
   "theorem_count_total": 6043,
